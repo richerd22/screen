@@ -1,0 +1,122 @@
+[
+ {
+  "term": "VJ (club)",
+  "definition": "A video jockey who performs images live alongside a DJ; the word was coined at New York's Hurrah club by Merrill Aldighieri and a co-worker.",
+  "section": "vj",
+  "source_url": "https://www.howlarts.org/howl-happening/merrill-aldighieris-video-from-the-vj-diaries-premiere-party/"
+ },
+ {
+  "term": "VJ (television)",
+  "definition": "MTV's on-air hosts, who introduced videos and interviewed artists.",
+  "section": "vj",
+  "source_url": "https://www.aarp.org/entertainment/television/info-2021/original-mtv-vjs.html"
+ },
+ {
+  "term": "Media server",
+  "definition": "Hardware and software used for real-time manipulation and control of video content for projectors, displays, LED screens or fixtures.",
+  "section": "vj",
+  "source_url": "https://ac-et.com/articles/what-is-a-media-server"
+ },
+ {
+  "term": "Frame synchronizer",
+  "definition": "Circuitry in a video mixer, such as the Panasonic WJ-MX50's A-bus and B-bus synchronizers, that lines up incoming sources so they can be mixed.",
+  "section": "vj",
+  "source_url": "https://www.manualsdir.com/manuals/652668/panasonic-wj-mx50.html?page=3"
+ },
+ {
+  "term": "Tap tempo",
+  "definition": "Setting a BPM by tapping a button so transitions and effects land on the beat, as on the Edirol V-4.",
+  "section": "vj",
+  "source_url": "https://www.videomaker.com/article/9990-video-mixer-review-edirol-v-4/"
+ },
+ {
+  "term": "Audio analysis",
+  "definition": "Software reading incoming sound to drive visual parameters directly from the music.",
+  "section": "vj",
+  "source_url": "https://resolume.com/article/62"
+ },
+ {
+  "term": "Ableton Link",
+  "definition": "A protocol from Ableton that shares tempo and bar position between apps on a network.",
+  "section": "vj",
+  "source_url": "https://resolume.com/article/63"
+ },
+ {
+  "term": "SMPTE timecode",
+  "definition": "A clock signal, arriving as audio, that Resolume Arena can use to lock a clip's playhead to a track.",
+  "section": "vj",
+  "source_url": "https://resolume.com/article/46"
+ },
+ {
+  "term": "HAP",
+  "definition": "An open source, GPU-accelerated video codec for high-resolution playback, supported natively in VDMX.",
+  "section": "vj",
+  "source_url": "https://vidvox.net/"
+ },
+ {
+  "term": "ISF",
+  "definition": "Interactive Shader Format, a cross-platform format for writing GPU visual generators and effects.",
+  "section": "vj",
+  "source_url": "https://vidvox.net/"
+ },
+ {
+  "term": "DXV",
+  "definition": "Resolume's own video codec, used for its clip releases and supported by disguise servers.",
+  "section": "vj",
+  "source_url": "https://resolume.com/"
+ },
+ {
+  "term": "Hologauze",
+  "definition": "A lightweight, highly transparent scrim for large hologram effects, released by Holotronica in September 2014.",
+  "section": "vj",
+  "source_url": "https://vdmx.vidvox.net/blog/stuart-warren-hill-holotronica"
+ },
+ {
+  "term": "Real-time content",
+  "definition": "Visuals generated live by an engine such as Unreal or Notch instead of pre-rendered video files.",
+  "section": "content",
+  "source_url": "https://www.unrealengine.com/en-US/spotlights/moment-factory-redefines-live-concerts-with-real-time-visuals-for-phish-at-sphere"
+ },
+ {
+  "term": "Render node",
+  "definition": "A media server unit that generates content in real time, such as the disguise RX used on Hans Zimmer Live.",
+  "section": "content",
+  "source_url": "https://www.livedesignonline.com/concerts/peter-nigrini-creates-original-images-hans-zimmer-live"
+ },
+ {
+  "term": "Sockpuppet",
+  "definition": "A disguise feature that treats media server layers as lighting fixture personalities, so a lighting desk can control them.",
+  "section": "content",
+  "source_url": "https://www.disguise.one/en/insights/blog/three-creative-programming-essentials-for-large-scale-concerts"
+ },
+ {
+  "term": "CC BY-NC",
+  "definition": "A Creative Commons license requiring credit and permitting only noncommercial use.",
+  "section": "content",
+  "source_url": "https://creativecommons.org/share-your-work/cclicenses/"
+ },
+ {
+  "term": "Live cinema",
+  "definition": "Live audiovisual performance of film-like work, as practiced by The Light Surgeons.",
+  "section": "vj",
+  "source_url": "https://lightsurgeons.com/about/"
+ },
+ {
+  "term": "Content template",
+  "definition": "A flat image rendered from a screen's UV map that animators use as the background for building content, sized so its pixels stay square and match the projector or LED density.",
+  "section": "content",
+  "source_url": "https://help.disguise.one/workflows/3d-modelling/uv-mapping/uv-maps-as-content-templates"
+ },
+ {
+  "term": "NotchLC",
+  "definition": "A video codec that disguise places between HAP and lossless image sequences for quality and performance.",
+  "section": "content",
+  "source_url": "https://help.disguise.one/designer/getting-started/supported-file-formats"
+ },
+ {
+  "term": "RenderStream",
+  "definition": "A disguise protocol that lets real-time engines such as Unreal, Unity, TouchDesigner and Notch run under the control of a disguise media server.",
+  "section": "content",
+  "source_url": "https://help.disguise.one/glossary/glossary"
+ }
+]

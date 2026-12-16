@@ -1,0 +1,51 @@
+# The Screen: how screens and show visuals work - LED walls, projection mapping, VJing, liquid light shows, concert screens and the Sphere
+
+> An independent, cited field guide to screens and show visuals: how LED walls and projectors make light, magic lanterns to liquid light shows, VJ culture and software, the studios behind tour visuals, concert screens, projection mapping, virtual production, the Jumbotron and flicker safety.
+
+Independent cited field guide, 25,744 words, 324 sources, updated December 2026. Independent. Not affiliated with any company, artist, venue or brand. Shows, visuals and product names belong to their owners. General information, not legal advice.
+
+## Sections
+- [How a screen makes light](https://screen.cold.fyi/basics/): Every screen in a venue, from a phone to a stadium wall, builds its picture from red, green and blue light, mixed in tiny points called pixels. What separates them is how that light is made (a tube, a lamp through a chip, a laser on a phosphor, a diode), how bright it gets in nits or lumens, how fine the grid is, and how fast it switches. Those numbers decide where a screen works, how close you can stand, and whether a camera will see it the way your eye does.
+- [Magic lanterns to the movie screen](https://screen.cold.fyi/history/): People were throwing painted light onto walls for more than two centuries before anyone filmed a train. The magic lantern was working by 1659, it was scaring Paris with ghosts by the 1790s and cross-fading scenery on 25-foot screens in Victorian London, and on December 28, 1895, the Lumière brothers charged admission to watch moving pictures in a Paris café. From there the story is about light sources and screen size: carbon arcs to xenon to digital chips, and the curved giants of the 1950s.
+- [The liquid light show](https://screen.cold.fyi/lightshow/): A liquid light show is colored oil, water and dye squeezed between glass dishes on an overhead projector and played by hand like an instrument, usually with slides, film and color wheels on top. It started with an art professor's demonstration in San Francisco in 1952, became the house visual of the Avalon, the Fillmore, the Fillmore East and London's UFO club between 1966 and 1971, and never quite died: the Joshua Light Show came back in 2014, museums collect the films, and a few artists now film liquids for LED panels.
+- [VJs and the software](https://screen.cold.fyi/vj/): A VJ mixes moving pictures live to music, the way a DJ mixes records, and the word was coined in a New York club just before MTV gave it to its on-air hosts. The kit went from frame-synced hardware mixers and VHS decks to laptop software like Resolume, VDMX and Modul8, while big shows moved to media servers such as Hippotizer, Catalyst, Pandoras Box and disguise. Sync runs on tap tempo, audio analysis, MIDI, Ableton Link and SMPTE timecode.
+- [Who makes the visuals](https://screen.cold.fyi/content/): Behind every tour screen is a small credit list: a creative or show director, a video designer, a content studio of animators and 3D artists, and media server programmers who turn the files into a show that can be cued. Studios such as United Visual Artists and 59 Productions in London and Moment Factory and Silent Partners Studio in Montreal do much of that work, and some of them started with VJs. Some of it now renders live in engines like Notch, TouchDesigner and Unreal instead of being baked into video files.
+- [Screens on tour](https://screen.cold.fyi/stage/): Concert screens started as a way to show the back of the room what the front could see, then turned into the set itself. The line runs from Pink Floyd's circular projection screen in 1974 through U2's Zoo TV, PopMart and 360 tours, the LED pyramids and monoliths of the 2000s and 2010s, and ends, for now, inside the 16K bowl of the Sphere in Las Vegas. A small circle of designers and builders - Willie Williams, Es Devlin, Mark Fisher and the studio he founded, Stufish, and the fabricator Tait - turns up again and again in the credits.
+- [Projection mapping](https://screen.cold.fyi/projection/): Projection mapping fits a projected image to the shape of a real object, so a cathedral, a castle or a box of plywood becomes the screen. The trick is older than the name: Disney's Haunted Mansion was projecting a filmed face onto a blank head in 1969, and researchers formalized the idea in 2001. By 2010 a projector maker was calling it a new trend in urban events, and the record books now measure the biggest ones in tens of thousands of square meters.
+- [LED walls](https://screen.cold.fyi/led/): An LED wall is a grid of small, self-lit tiles, each carrying red, green and blue diodes, fed by a processor that slices the video and sends each tile its share over network cable to a receiver card inside it. LED video left the scoreboard for the road in the 1990s, once blue LEDs made full color possible, and pixel pitch has since shrunk from tens of millimeters to under one. Today's spec sheets talk as much about cameras, weight and power as about brightness.
+- [Virtual production and XR stages](https://screen.cold.fyi/xr/): Virtual production puts the background on a giant LED wall behind the actors and renders it live from the camera's point of view, so the shot is finished in the camera instead of in a green-screen composite. It is the digital heir to rear projection and front projection, which faked car rides and African plains for decades. ILM's StageCraft "Volume" for The Mandalorian made the approach famous, and the same toolkit of game engines, camera tracking and media servers now runs XR stages for music television and awards shows.
+- [The Jumbotron and the stadium screen](https://screen.cold.fyi/jumbotron/): The big screen at the ballgame grew out of light bulbs and telegraph wires, became full-color video at Dodger Stadium on July 8, 1980, when Mitsubishi's Diamond Vision switched on, and took its everyday name from a Sony screen built for the Tsukuba Expo in 1985. Today's boards are LED rings and ovals measured in tens of thousands of square feet, run by game-day crews that can top 60 people.
+- [Flicker, strobes and safety](https://screen.cold.fyi/flicker/): About 3 in 100 people with epilepsy can have seizures set off by flashing light or high-contrast patterns, most often at flash rates from a few per second into the 20s. Broadcasters and web standards cap flashing at three per second over large parts of the screen, and UK event safety guidance for strobes is four. Invisible LED flicker, blue light and nighttime brightness are separate questions with their own, weaker evidence.
+
+## Tools and data
+- Screen shows that made history: light shows, tours, mappings and the Sphere: https://screen.cold.fyi/shows/ (data https://screen.cold.fyi/shows.json)
+- Screen technologies: projectors, LED, plasma, MicroLED and more, with year and maker: https://screen.cold.fyi/tech/ (data https://screen.cold.fyi/tech.json)
+- VJ software, media servers and video mixers: the tools behind show visuals: https://screen.cold.fyi/tools/ (data https://screen.cold.fyi/tools.json)
+- Who makes show visuals: studios and artists behind tour and festival screens: https://screen.cold.fyi/studios/ (data https://screen.cold.fyi/studios.json)
+- https://screen.cold.fyi/sections.json, https://screen.cold.fyi/sources.json, https://screen.cold.fyi/timeline.json
+- Everything on one page: https://screen.cold.fyi/all/
+
+## Sister guides
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

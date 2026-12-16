@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Magic lantern",
+  "year": "1659",
+  "maker": "Christiaan Huygens (working lantern by November 1659)",
+  "how": "A flame, later limelight, arc or oil lamp, shines through a painted glass slide and a lens onto a wall or screen.",
+  "used_for": "Lantern shows, phantasmagoria, lectures",
+  "source_url": "https://magiclantern.org.uk/history/"
+ },
+ {
+  "name": "Pepper's ghost",
+  "year": "1862",
+  "maker": "Royal Polytechnic Institution, London (Pepper)",
+  "how": "A brightly lit figure hidden below the stage is reflected in a sheet of plate glass the audience cannot see.",
+  "used_for": "Theater illusions; first staged in Dickens's The Haunted Man",
+  "source_url": "https://recordsandarchives.westminster.ac.uk/ghosts-and-pantos-at-the-rpi"
+ },
+ {
+  "name": "Scophony mechanical projection",
+  "year": "1930s",
+  "maker": "Scophony",
+  "how": "A spinning drum at 39,690 rpm and light-modulating cells build a 441-line television image.",
+  "used_for": "Theater television screens up to 9 by 12 feet",
+  "source_url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from"
+ },
+ {
+  "name": "CRT projector (theater)",
+  "year": "1948",
+  "maker": "RCA",
+  "how": "A 15-inch cathode ray tube at 80 kV is projected through a Schmidt mirror.",
+  "used_for": "Theater television; about 100 installs by 1951",
+  "source_url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from"
+ },
+ {
+  "name": "Eidophor",
+  "year": "1958",
+  "maker": "Gretag (from Fritz Fischer's Zurich design)",
+  "how": "An electron beam ripples a thin oil film; schlieren bars and slits turn the ripples into light from a xenon lamp.",
+  "used_for": "Very large screens, up to about 40 by 50 feet",
+  "source_url": "https://earlytelevision.org/yanczer_eidophor.html"
+ },
+ {
+  "name": "Talaria light valve",
+  "year": "1958",
+  "maker": "General Electric",
+  "how": "An oil-film light valve projector; the three-valve 3LV version reached about 7,000 lumens.",
+  "used_for": "Large-screen projection, pilot-training simulators",
+  "source_url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from"
+ },
+ {
+  "name": "Plasma display panel",
+  "year": "1964",
+  "maker": "University of Illinois (Bitzer, Slottow, Willson)",
+  "how": "Each pixel is a tiny gas discharge cell that glows like a neon sign and holds its state.",
+  "used_for": "PLATO terminals, later flat-panel televisions",
+  "source_url": "https://ece.illinois.edu/about/history/hall-of-fame/plasmas"
+ },
+ {
+  "name": "Three-tube CRT video projector",
+  "year": "1972",
+  "maker": "Advent (VideoBeam), Sony (VPH series)",
+  "how": "Separate red, green and blue picture tubes, each with its own lens, converge on the screen.",
+  "used_for": "Home theater, boardrooms, events",
+  "source_url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from"
+ },
+ {
+  "name": "Diamond Vision",
+  "year": "1980",
+  "maker": "Mitsubishi Electric",
+  "how": "A matrix of small CRT lighting tubes, each a pixel with red, green, blue and green sub-pixels.",
+  "used_for": "Stadium video boards",
+  "source_url": "https://ethw.org/Milestones:Outdoor_large-scale_color_display_system%2C_1980"
+ },
+ {
+  "name": "OLED",
+  "year": "1987",
+  "maker": "Eastman Kodak (Ching Tang, Steven Van Slyke)",
+  "how": "Thin organic layers emit light directly, with no backlight.",
+  "used_for": "Phones, TVs, monitors",
+  "source_url": "https://rochester.edu/newscenter/?p=70712"
+ },
+ {
+  "name": "DLP (DMD)",
+  "year": "1987",
+  "maker": "Texas Instruments (Larry Hornbeck)",
+  "how": "Up to two million micromirrors, each narrower than a human hair, tilt thousands of times a second.",
+  "used_for": "Cinema, rental and office projectors",
+  "source_url": "https://lemelson.mit.edu/resources/larry-hornbeck"
+ },
+ {
+  "name": "3LCD projector",
+  "year": "1989",
+  "maker": "Seiko Epson (VPJ-700)",
+  "how": "Three transmissive polysilicon LCD panels, one each for red, green and blue, recombined into one picture.",
+  "used_for": "Video and data projection",
+  "source_url": "https://corporate-origin.epson.biz/en/about/history/milestone-products/1989-1-vpj700.html"
+ },
+ {
+  "name": "LED video wall (touring)",
+  "year": "1997",
+  "maker": "SACO Technologies (U2 PopMart)",
+  "how": "LED modules on 22 folding columns of aluminum tubes, spaced about 95 mm apart, eight LEDs per pixel.",
+  "used_for": "Stadium concert tours",
+  "source_url": "https://www.livedesignonline.com/u2-s-super-popmart-willie-williams-pushes-a-kitxchy-cart-full-pop-culture-icons-band-s-mega-tour"
+ },
+ {
+  "name": "D-ILA (LCoS)",
+  "year": "1997",
+  "maker": "JVC (now JVCKENWOOD)",
+  "how": "Liquid crystal sits over mirror-like pixel electrodes on a silicon chip with CMOS drive circuits.",
+  "used_for": "4K and 8K projectors",
+  "source_url": "https://www.jvckenwood.com/en/technology/dila-device/"
+ },
+ {
+  "name": "E-paper (electrophoretic)",
+  "year": "1997",
+  "maker": "E Ink (MIT Media Lab spin-out)",
+  "how": "Microcapsules of charged white and black particles in oil move under an electric field; emits no light.",
+  "used_for": "E-readers, signage",
+  "source_url": "https://www.sciencefriday.com/articles/how-electronic-ink-was-invented/"
+ },
+ {
+  "name": "Rental LED tile",
+  "year": "1998",
+  "maker": "Barco (Dlite)",
+  "how": "A robust LED tile aimed at fixed outdoor installs that also served rental, though heavy for it.",
+  "used_for": "Outdoor screens, rental",
+  "source_url": "https://www.barco.com/en/news/news-insights/2021-11-30-the-history-of-led"
+ },
+ {
+  "name": "Laser and LED hybrid projector",
+  "year": "2010",
+  "maker": "Casio",
+  "how": "A lamp-free light source combining laser and LED.",
+  "used_for": "Education and business projection",
+  "source_url": "https://projectors.casio.co.uk/blog/2020-celebrating-10-years-of-lampfree"
+ },
+ {
+  "name": "Laser phosphor projector",
+  "year": "2017",
+  "maker": "Barco and others",
+  "how": "Blue lasers, sometimes with red, strike a yellow phosphor wheel to create white light.",
+  "used_for": "Large venues, events, cinema",
+  "source_url": "https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and"
+ },
+ {
+  "name": "RGB laser projector",
+  "year": "2010s",
+  "maker": "Barco and others",
+  "how": "Separate red, green and blue lasers; Barco puts RGB models at up to about 60,000 lumens.",
+  "used_for": "Cinema, large venues",
+  "source_url": "https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and"
+ },
+ {
+  "name": "SMD LED tile",
+  "year": "2020s",
+  "maker": "ROE Visual (Black Pearl BP2V2)",
+  "how": "Surface-mounted RGB LED packages (SMD 1515) at 2.84 mm pitch, 1,500 nits, 7,680 Hz refresh.",
+  "used_for": "Virtual production, indoor stages",
+  "source_url": "https://www.roevisual.com/products/black-pearl-2v2"
+ },
+ {
+  "name": "COB LED",
+  "year": "2020s",
+  "maker": "Various",
+  "how": "Many tiny LED chips mounted directly on one board and sealed under resin or silicone.",
+  "used_for": "Fine-pitch indoor walls",
+  "source_url": "https://www.avixa.org/explore/articles/chip-on-board"
+ },
+ {
+  "name": "MicroLED",
+  "year": "2018",
+  "maker": "Samsung (The Wall)",
+  "how": "Micrometer-scale self-emitting LEDs with no color filter or backlight, in modular panels.",
+  "used_for": "Large premium displays",
+  "source_url": "https://news.samsung.com/us/samsung-the-wall-microled-146-inch-tv-ces2018"
+ },
+ {
+  "name": "Transparent LED mesh",
+  "year": "2015",
+  "maker": "SACO Technologies (V-Thru)",
+  "how": "Lightweight, semi-transparent LED panels with open space between pixels.",
+  "used_for": "Concert stages; U2's 2015 tour",
+  "source_url": "https://prnewswire.com/news-releases/saco-delivers-innovative-see-through-led-video-screens-for-the-u2-innocence--experience-tour-2015-507096891.html"
+ }
+]

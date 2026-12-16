@@ -1,0 +1,42 @@
+[
+ {
+  "q": "What is pixel pitch?",
+  "a": "Pixel pitch is the distance in millimeters from the center of one pixel to the center of the next. A smaller number means a denser, sharper screen up close.",
+  "section": "basics"
+ },
+ {
+  "q": "How far away should I stand from an LED wall?",
+  "a": "Makers disagree. Daktronics says about 3 feet per millimeter of pitch, Barco says 2 meters per millimeter, and Planar's 10x rule gives 10 feet per millimeter.",
+  "section": "basics"
+ },
+ {
+  "q": "What is the difference between nits and lumens?",
+  "a": "Nits measure how bright a surface looks, in candelas per square meter, and are used for LED walls and TVs. Lumens measure the total light a source puts out and are used for projectors.",
+  "section": "basics"
+ },
+ {
+  "q": "What is laser phosphor?",
+  "a": "A projector light source where blue lasers strike a yellow phosphor wheel to make white light. RGB laser projectors use separate red, green and blue lasers instead.",
+  "section": "basics"
+ },
+ {
+  "q": "Why do LED screens flicker on phone video?",
+  "a": "LED walls light their rows in turn and dim by pulsing, so a camera shutter can catch more pulses in one part of the frame than another, which shows up as dark bands.",
+  "section": "led"
+ },
+ {
+  "q": "What is the difference between COB and SMD LED?",
+  "a": "SMD solders the individual LED chips onto the circuit board one by one. COB mounts many tiny chips directly on a single board and seals them under resin or silicone, so the module gives off light from one surface.",
+  "section": "led"
+ },
+ {
+  "q": "What does an LED processor do?",
+  "a": "It takes a video signal and splits it into data for each tile, sent over network or fiber cable to a receiver card in every cabinet.",
+  "section": "led"
+ },
+ {
+  "q": "How much does an LED tile weigh?",
+  "a": "It depends on the product: ROE's indoor Black Pearl BP2V2 weighs 9.35 kg for a 50 by 50 cm panel, and its outdoor CB5 MKII 12.2 kg for 60 by 120 cm.",
+  "section": "led"
+ }
+]

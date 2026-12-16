@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projection mapping | The Screen</title><meta name="description" content="Projection mapping fits a projected image to the shape of a real object, so a cathedral, a castle or a box of plywood becomes the screen. The trick is older than the name: Disney&#x27;s Haunted Mansion was projecting a filmed face onto a blank head in 1969, and researchers formalized the idea in 2001. By"><link rel="canonical" href="https://screen.cold.fyi/projection/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050608"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Projection mapping | The Screen"><meta property="og:description" content="Projection mapping fits a projected image to the shape of a real object, so a cathedral, a castle or a box of plywood becomes the screen. The trick is older than the name: Disney&#x27;s Haunted Mansion was projecting a filmed face onto a blank head in 1969, and researchers formalized the idea in 2001. By"><meta property="og:url" content="https://screen.cold.fyi/projection/">
+<meta property="og:image" content="https://screen.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('screen-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Projection mapping", "description": "Projection mapping fits a projected image to the shape of a real object, so a cathedral, a castle or a box of plywood becomes the screen. The trick is older than the name: Disney's Haunted Mansion was projecting a filmed face onto a blank head in 1969, and researchers formalized the idea in 2001. By", "url": "https://screen.cold.fyi/projection/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://screen.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Screen: how screens and show visuals work", "url": "https://screen.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Screen", "item": "https://screen.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "Projection mapping", "item": "https://screen.cold.fyi/projection/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the largest projection mapping in the world?", "acceptedAnswer": {"@type": "Answer", "text": "Guinness lists 30,662 square meters on One Za'abeel in Dubai as the largest temporary architectural display and 13,904.956 square meters on the Tokyo Metropolitan Government building as the largest permanent one, both set in February 2024."}}, {"@type": "Question", "name": "How does projection mapping work?", "acceptedAnswer": {"@type": "Answer", "text": "Designers build a virtual model of the surface, often from a 3D point cloud, make content to fit it, then warp and blend several projectors on site so the image lines up with the architecture."}}, {"@type": "Question", "name": "How long does it take to plan a projection mapping show?", "acceptedAnswer": {"@type": "Answer", "text": "Projects have been done in a week, but ambitious ones take a year or more. Christie's sample schedule starts six months out, with the site survey and virtual model at four months and equipment arriving two days before the show."}}]}</script><style>@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-display-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Silkscreen';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/silkscreen-latin-400-normal.woff2) format('woff2')}/* The Screen: a black LED wall at full brightness - SMPTE bar colors as accents, Big Shoulders Display (stadium scoreboard lettering) and Silkscreen pixel type. The hub's instrument is a wall you drive. */
+:root{
+  color-scheme:dark;
+  --bg:#050608; --paper:#0d1014; --paper2:#161a20; --ink:#eef2f5; --muted:#98a2ad; --line:rgba(238,242,245,.13); --beam:#00e0e8; --beam-ink:#02161a; --red:#ff2bd6; --blue:#f5e400; --link:#5ff0f5; --hl:#06343a; --case:#020304; --case2:#0a0c10; --etch:#a9b3be; --glow:rgba(0,224,232,0);
+  --f-display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:800 clamp(3.4rem,11vw,7.6rem)/.86 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.wall{max-width:36rem;width:100%;margin:0 auto}
+.wfr{position:relative;background:#000;border:10px solid #15181d;border-radius:4px;box-shadow:0 0 0 1px #262b33,0 30px 60px rgba(0,0,0,.5);line-height:0}
+#led{display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated}
+.wtag{position:absolute;right:.5rem;bottom:-1.9rem;font:400 .62rem/1 "Silkscreen",var(--f-mono);letter-spacing:.06em;color:var(--muted)}
+.wctl{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:center;margin-top:2.6rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.seg button,.tile{font:400 .66rem/1 "Silkscreen",var(--f-mono);letter-spacing:.04em;background:var(--paper2);color:var(--ink);border:0;border-right:1px solid var(--line);padding:.7rem .62rem;cursor:pointer;min-height:2.6rem}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--beam);color:var(--beam-ink)}
+.tile{border:1px solid var(--line);border-radius:3px}.tile[aria-pressed=true]{background:var(--red);color:#fff}
+.wctl input{width:9.5rem;font:400 .74rem/1 "Silkscreen",var(--f-mono);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.7rem .6rem;text-align:center;text-transform:uppercase;min-height:2.6rem}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:800 3.6em/.8 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:800 1.6rem/1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:800 1.2rem/1.1 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:800 clamp(1.8rem,4.6vw,3rem)/1 var(--f-display);text-transform:uppercase;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:800 1.35rem/1.1 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(90deg,#c0c0c0 0 14.28%,#c0c000 0 28.57%,#00c0c0 0 42.85%,#00c000 0 57.14%,#c000c0 0 71.42%,#c00000 0 85.71%,#0000c0 0);background-repeat:no-repeat;background-size:100% 10px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Screen</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Cue list</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">How a screen makes light</span><span class="td">12 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">Magic lanterns to the movie screen</span><span class="td">9 min</span></a></li><li><a href="/lightshow/"><span class="tn">03</span><span class="tt">The liquid light show</span><span class="td">14 min</span></a></li><li><a href="/vj/"><span class="tn">04</span><span class="tt">VJs and the software</span><span class="td">11 min</span></a></li><li><a href="/content/"><span class="tn">05</span><span class="tt">Who makes the visuals</span><span class="td">10 min</span></a></li><li><a href="/stage/"><span class="tn">06</span><span class="tt">Screens on tour</span><span class="td">9 min</span></a></li><li><a href="/projection/" aria-current=page class=on><span class="tn">07</span><span class="tt">Projection mapping</span><span class="td">9 min</span></a></li><li><a href="/led/"><span class="tn">08</span><span class="tt">LED walls</span><span class="td">9 min</span></a></li><li><a href="/xr/"><span class="tn">09</span><span class="tt">Virtual production and XR stages</span><span class="td">10 min</span></a></li><li><a href="/jumbotron/"><span class="tn">10</span><span class="tt">The Jumbotron and the stadium screen</span><span class="td">10 min</span></a></li><li><a href="/flicker/"><span class="tn">11</span><span class="tt">Flicker, strobes and safety</span><span class="td">10 min</span></a></li><li><a href="/shows/"><span class="tn">DB</span><span class="tt">Screen moments</span><span class="td"></span></a></li><li><a href="/tech/"><span class="tn">DB</span><span class="tt">Screen technologies</span><span class="td"></span></a></li><li><a href="/tools/"><span class="tn">DB</span><span class="tt">VJ tools</span><span class="td"></span></a></li><li><a href="/studios/"><span class="tn">DB</span><span class="tt">Visual studios</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">07</span> · about 9 min · updated December 2026</p>
+<h1>Projection mapping</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-is-projection-mapping">What is projection mapping?</a></li><li><a href="#where-did-projection-mapping-start">Where did projection mapping start?</a></li><li><a href="#when-did-the-term-projection-mapping-take-off">When did the term "projection mapping" take off?</a></li><li><a href="#how-does-projection-mapping-work">How does projection mapping work?</a></li><li><a href="#how-bright-does-a-projector-need-to-be-for-projection-mapping">How bright does a projector need to be for projection mapping?</a></li><li><a href="#how-long-does-it-take-to-make-a-projection-mapping-show">How long does it take to make a projection mapping show?</a></li><li><a href="#what-happens-at-vivid-sydney-s-lighting-of-the-sails">What happens at Vivid Sydney's Lighting of the Sails?</a></li><li><a href="#what-is-the-f-te-des-lumi-res-in-lyon">What is the Fête des Lumières in Lyon?</a></li><li><a href="#what-is-moment-factory-s-aura">What is Moment Factory's AURA?</a></li><li><a href="#how-do-concerts-use-projection-mapping">How do concerts use projection mapping?</a></li><li><a href="#what-is-the-largest-projection-mapping-in-the-world">What is the largest projection mapping in the world?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Projection mapping fits a projected image to the shape of a real object, so a cathedral, a castle or a box of plywood becomes the screen. The trick is older than the name: Disney's Haunted Mansion was projecting a filmed face onto a blank head in 1969, and researchers formalized the idea in 2001. By 2010 a projector maker was calling it a new trend in urban events, and the record books now measure the biggest ones in tens of thousands of square meters.</p>
+<h3 id="what-is-projection-mapping">What is projection mapping?<a class="anchor" href="#what-is-projection-mapping" aria-label="Link to this">#</a></h3>
+<p>Projection mapping is projection shaped to its surface: the image is aligned with the contours and features of a building or object instead of landing flat on a screen.<sup class="fn"><a href="#src-199" data-n="199">199</a></sup> Christie, one of the big projector makers, describes it as "a technique where almost any surface can be masked with dynamic visuals," done by warping and blending images to fit irregular shapes.<sup class="fn"><a href="#src-200" data-n="200">200</a></sup> A Barco piece from early 2010 made the same point from the other end: "projection in itself doesn't need a screen," and a facade's relief gives video artists something to play with.<sup class="fn"><a href="#src-201" data-n="201">201</a></sup></p>
+<p>The practical appeal is plain. Projection needs no permanent change to a building, costs considerably less to install than a billboard or giant display, and goes away when the show ends.<sup class="fn"><a href="#src-201" data-n="201">201</a></sup> As Scott Justis of LD Systems put it: "Provided you have a solid surface to project on, you can basically do projection mapping everywhere."<sup class="fn"><a href="#src-201" data-n="201">201</a></sup></p>
+<h3 id="where-did-projection-mapping-start">Where did projection mapping start?<a class="anchor" href="#where-did-projection-mapping-start" aria-label="Link to this">#</a></h3>
+<p>An early example is a fortune teller in a crystal ball. When Disneyland opened the Haunted Mansion in 1969, Madame Leota's face was a looped film projected onto a static, neutral head inside the ball.<sup class="fn"><a href="#src-202" data-n="202">202</a></sup> Imagineers Yale Gracey and Rolly Crump worked the effect out in the early 1960s; Gracey projected film of a talking head onto an old Beethoven bust, and the bust appeared to come to life.<sup class="fn"><a href="#src-202" data-n="202">202</a></sup> The same ride's singing busts were filmed performers too: Disney's archive says the men who did the singing were the ones filmed, with Thurl Ravenscroft the only member of the Mellomen among them.<sup class="fn"><a href="#src-203" data-n="203">203</a></sup></p>
+<p>Artists took the idea further. Michael Naimark's "Displacements," made three times between 1980 and 1984, filmed two performers in a furnished living room with a 16mm camera on a slowly turning turntable, then spray-painted the whole room white and projected the film back onto it from the same spot.<sup class="fn"><a href="#src-204" data-n="204">204</a></sup> The furniture looked solid and three-dimensional; the people, who had not been painted, looked like ghosts.<sup class="fn"><a href="#src-204" data-n="204">204</a></sup></p>
+<p>The research version arrived in 2001. "Shader Lamps," a paper by Ramesh Raskar, Greg Welch, Kok-Lim Low and Deepak Bandyopadhyay, proposed using "projectors to graphically animate physical objects in the real world," replacing an object's own color and texture with a neutral surface plus projected imagery.<sup class="fn"><a href="#src-205" data-n="205">205</a></sup> Its project page opened with a question: "How can we make a vase sitting on a table in front of you, look like it is made of gold ?"<sup class="fn"><a href="#src-206" data-n="206">206</a></sup></p>
+<h3 id="when-did-the-term-projection-mapping-take-off">When did the term "projection mapping" take off?<a class="anchor" href="#when-did-the-term-projection-mapping-take-off" aria-label="Link to this">#</a></h3>
+<p>By early 2010 Barco was calling it "a new trend in urban events."<sup class="fn"><a href="#src-201" data-n="201">201</a></sup> The name never fully settled. A 2020 academic book on the subject opens by charting Google searches for "video mapping" in French from 2004 to 2019, and traces "video mapping," "projection mapping" and "spatial augmented reality" to the late 20th and early 21st centuries.<sup class="fn"><a href="#src-207" data-n="207">207</a></sup></p>
+<p>By 2011 the brand world had caught on. Design Week rounded up mapping campaigns that included an AC/DC and Iron Man 2 projection on Rochester Castle, a Samsung 3D TV launch on Amsterdam's Beurs van Berlage, and a Toyota film run across a London tunnel with seven projectors.<sup class="fn"><a href="#src-208" data-n="208">208</a></sup> Not everyone was sold. Simon Cam, technical creative director at Superglue, which made the Toyota piece, said that without a narrative some mapping "just becomes a pretty light show."<sup class="fn"><a href="#src-208" data-n="208">208</a></sup></p>
+<h3 id="how-does-projection-mapping-work">How does projection mapping work?<a class="anchor" href="#how-does-projection-mapping-work" aria-label="Link to this">#</a></h3>
+<p>A mapping show is built in a model of the surface first and fitted to the real thing on site. For intricate structures Christie's planning primer recommends a 3D point cloud, and its checklist reads "Create a virtual model, then bring it into design software."<sup class="fn"><a href="#src-209" data-n="209">209</a></sup></p>
+<p>On site, the installation team or systems integrator builds the structures and runs the cabling before the precision work of optimizing the picture.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup> The image is warped so it lines up with the architecture, and several projectors are overlapped and blended so their edges disappear into one picture.<sup class="fn"><a href="#src-200" data-n="200">200</a></sup> Camera-based tools now do much of that alignment; Christie says its Mystique system "automatically aligns, stacks, and blends multi-projector systems in minutes."<sup class="fn"><a href="#src-200" data-n="200">200</a></sup> Some surfaces fight back. The sails of the Sydney Opera House share one color but are anything but flat, and Christie singles them out as a canvas that needs precise scaling, warping and blending.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup></p>
+<p>Blending is fussier than it sounds. A guide from BenQ advises matching projector model, lens, hours of use and color settings, ideally from the same production batch, because any difference shows in the overlap.<sup class="fn"><a href="#src-210" data-n="210">210</a></sup> Overlap also adds up the black levels, so the overlap zone reads lighter than the rest until white and black levels inside and outside it are trimmed to match, and DLP projectors, which can reach darker blacks to begin with, hold more contrast when stacked.<sup class="fn"><a href="#src-210" data-n="210">210</a></sup></p>
+<h3 id="how-bright-does-a-projector-need-to-be-for-projection-mapping">How bright does a projector need to be for projection mapping?<a class="anchor" href="#how-bright-does-a-projector-need-to-be-for-projection-mapping" aria-label="Link to this">#</a></h3>
+<p>Bright enough to beat the light already on the building, which makes the answer different for every site. Christie's primer says "Brighter projectors mean you can illuminate a larger surface with fewer projectors," and its 101 guide says "The ideal projection mapping surface is lighter in color."<sup class="fn"><a href="#src-209" data-n="209">209</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-199" data-n="199">199</a></sup> Site surveys ask how much ambient light there is, how far the throw is and what is in the way, and outdoor shows have to plan for rain, which darkens a light surface and mutes colors.<sup class="fn"><a href="#src-200" data-n="200">200</a></sup></p>
+<p>The makers' own case studies give a sense of scale. At the Doupotang Waterfall in Guizhou, China, in 2025, three 50,000-lumen Christie laser projectors covered an area of falling water about 56 meters wide and 13 meters high, three more lit a 42 by 10 meter water curtain, and a seventh put a Buddha image 20 by 12.5 meters onto the cliff.<sup class="fn"><a href="#src-211" data-n="211">211</a></sup> Singapore's 2026 National Day Parade used 52 of the same 50,000-lumen projectors for an aerial mapping on a suspended cuboid and five moving cubes.<sup class="fn"><a href="#src-212" data-n="212">212</a></sup> Panasonic lists 30 three-chip DLP projectors on Stockholm City Hall and 38 ultra-short-throw units along a 112-meter corridor in Prague.<sup class="fn"><a href="#src-213" data-n="213">213</a></sup> Panasonic's general advice is that "powerful and bright laser projectors are a must for cutting-edge shows."<sup class="fn"><a href="#src-213" data-n="213">213</a></sup></p>
+<h3 id="how-long-does-it-take-to-make-a-projection-mapping-show">How long does it take to make a projection mapping show?<a class="anchor" href="#how-long-does-it-take-to-make-a-projection-mapping-show" aria-label="Link to this">#</a></h3>
+<p>Anywhere from a week to more than a year. Projects have been pulled off in as little as one week, but the most ambitious take a year or longer from idea to opening night, and big or complex ones can spend years in planning and approvals.<sup class="fn"><a href="#src-199" data-n="199">199</a></sup> The slowest part is almost always the content: a few minutes of motion graphics can take weeks or months to get through storyboards, drafts, revisions, rendering and testing.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup></p>
+<p>Christie's sample six-month schedule reads like a production calendar. Six months out, partners meet and the concept takes shape; at five months come site visits, proposals and quotes; at four, the formal site survey, the first government submissions, and the scanning, mapping and photographing of the surface that becomes the virtual model.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup> First content proofs arrive three months out, permits and site planning should be done at two, and final content at one. Two weeks out the client signs off and the content is rendered; two days out the equipment arrives for final setup, onsite testing and dry runs.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup></p>
+<p>The paperwork can weigh as much as the rigging. Bylaws covering advertising, lighting, noise, temporary structures, public gatherings, traffic and parking can all apply to one event, and Christie's list of roles puts a lobbyist alongside the producer, creative director and technical director.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup> Laser projectors have to meet government and municipal safety standards, which can mean physical barriers and warning signs around hazard zones, and the projectors are secured on rigging frames and trusses, often inside pods or enclosures against the weather.<sup class="fn"><a href="#src-209" data-n="209">209</a></sup></p>
+<h3 id="what-happens-at-vivid-sydney-s-lighting-of-the-sails">What happens at Vivid Sydney's Lighting of the Sails?<a class="anchor" href="#what-happens-at-vivid-sydney-s-lighting-of-the-sails" aria-label="Link to this">#</a></h3>
+<p>Each year an artist or studio projects onto the sails of the Sydney Opera House; in 2009 it was Brian Eno, with "77 million paintings."<sup class="fn"><a href="#src-214" data-n="214">214</a></sup> That edition ran 14 Christie Roadster S+20K projectors from 450 meters away, using lenses originally designed for the Beijing Olympic ceremonies, with five media servers and five more running as hot backups.<sup class="fn"><a href="#src-215" data-n="215">215</a></sup> Four E\T\C PIGI filmstrip projectors covered the eastern side from 650 meters, and the generators ran on canola biodiesel.<sup class="fn"><a href="#src-215" data-n="215">215</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Artist or studio<sup class="fn"><a href="#src-214" data-n="214">214</a></sup></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2009</td>
+<td>Brian Eno</td>
+</tr>
+<tr>
+<td>2010</td>
+<td>Laurie Anderson</td>
+</tr>
+<tr>
+<td>2011</td>
+<td>Superbien</td>
+</tr>
+<tr>
+<td>2012</td>
+<td>URBANSCREEN</td>
+</tr>
+<tr>
+<td>2013</td>
+<td>The Spinifex Group</td>
+</tr>
+<tr>
+<td>2014</td>
+<td>59 Productions</td>
+</tr>
+<tr>
+<td>2015</td>
+<td>Universal Everything</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>Songlines</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>Ash Bolland</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>Jonathan Zawada</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>Andrew Thomas Huang</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-is-the-f-te-des-lumi-res-in-lyon">What is the Fête des Lumières in Lyon?<a class="anchor" href="#what-is-the-f-te-des-lumi-res-in-lyon" aria-label="Link to this">#</a></h3>
+<p>Lyon's festival of lights grew out of a candle-lighting on December 8, 1852, when the sky cleared for the inauguration of a statue of the Virgin Mary on Fourvière hill and residents set candles called lumignons in their windows.<sup class="fn"><a href="#src-216" data-n="216">216</a></sup> The city turned it into a secular festive event around 1989 and stretched it to four days from 1999.<sup class="fn"><a href="#src-217" data-n="217">217</a></sup></p>
+<p>Today artists, lighting designers and video artists install work across streets, squares, parks and facades, including projections onto the basilica.<sup class="fn"><a href="#src-216" data-n="216">216</a></sup> The 2024 edition had about 30 works, drew 2 million visitors, and marked its 25th anniversary by reprojecting six past pieces.<sup class="fn"><a href="#src-216" data-n="216">216</a></sup> The 2023 edition ran 32 installations, among them Lumière brothers films set to music by Rone.<sup class="fn"><a href="#src-217" data-n="217">217</a></sup></p>
+<h3 id="what-is-moment-factory-s-aura">What is Moment Factory's AURA?<a class="anchor" href="#what-is-moment-factory-s-aura" aria-label="Link to this">#</a></h3>
+<p>AURA is a light-and-sound show inside Montreal's Notre-Dame Basilica, designed by Moment Factory as part of the city's 375th anniversary.<sup class="fn"><a href="#src-218" data-n="218">218</a></sup> It runs on 21 projectors, 140 lights and 20 mirrors, in a 45-minute show staged twice a night, six days a week.<sup class="fn"><a href="#src-219" data-n="219">219</a></sup> The score, by Marc Bell and Gabriel Thibaudeau, was recorded with 30 musicians, 20 choristers and the basilica's organ.<sup class="fn"><a href="#src-219" data-n="219">219</a></sup></p>
+<h3 id="how-do-concerts-use-projection-mapping">How do concerts use projection mapping?<a class="anchor" href="#how-do-concerts-use-projection-mapping" aria-label="Link to this">#</a></h3>
+<p>On tour, mapping usually means building a set that doubles as the screen. Amon Tobin's ISAM show in 2011 put him inside "an array of boxes built into a structure that included a cubbyhole where Tobin performed," and projected onto it.<sup class="fn"><a href="#src-193" data-n="193">193</a></sup> Alex Lazarus was production designer, Heather Shaw and Vita Motus were set designers, and Stefano Novelli built it.<sup class="fn"><a href="#src-193" data-n="193">193</a></sup> The visuals came from two studios, Chicago's Leviathan and Los Angeles's V Squared Labs, where Vello Virkhaus directed; they combined real-time mapping with a hacked Microsoft Kinect that captured a live 3D image of Tobin himself.<sup class="fn"><a href="#src-193" data-n="193">193</a></sup></p>
+<p>The word stretches to LED as well. Live Design calls the pyramid Daft Punk toured in 2006 and 2007 a "video-mapped techno-pyramid," though the pyramid itself was built from LED panels rather than lit by projectors.<sup class="fn"><a href="#src-174" data-n="174">174</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-171" data-n="171">171</a></sup> Eric Prydz went the other way at Victoria Park in 2017, merging four 30,000-lumen Panasonic laser projectors onto a 20 x 9 meter Holo-Gauze in front of the stage so shapes appeared to float in the air, with LED walls behind.<sup class="fn"><a href="#src-191" data-n="191">191</a></sup> His 2018 HOLO shows ran on Avolites Ai servers and put "3D storm clouds" over his head.<sup class="fn"><a href="#src-220" data-n="220">220</a></sup></p>
+<h3 id="what-is-the-largest-projection-mapping-in-the-world">What is the largest projection mapping in the world?<a class="anchor" href="#what-is-the-largest-projection-mapping-in-the-world" aria-label="Link to this">#</a></h3>
+<p>Guinness World Records splits the title in two. Largest architectural projection-mapped display (temporary): 30,662 square meters, by One Za'abeel and Bureau Béatrice in Dubai, United Arab Emirates, in February 2024.<sup class="fn"><a href="#src-221" data-n="221">221</a></sup> Largest architectural projection-mapped display (permanent): 13,904.956 square meters, by the Tokyo Projection Mapping Executive Committee and the Tokyo Metropolitan Government in Shinjuku, Tokyo, in February 2024.<sup class="fn"><a href="#src-222" data-n="222">222</a></sup> The Tokyo canvas is the Tokyo Metropolitan Government Building No. 1, lit by 40 Panasonic projectors from February 25, 2024, with shows of 10 to 15 minutes running nightly between 7 and 9 p.m.<sup class="fn"><a href="#src-223" data-n="223">223</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What is the largest projection mapping in the world?</dt><dd>Guinness lists 30,662 square meters on One Za&#x27;abeel in Dubai as the largest temporary architectural display and 13,904.956 square meters on the Tokyo Metropolitan Government building as the largest permanent one, both set in February 2024.</dd><dt>How does projection mapping work?</dt><dd>Designers build a virtual model of the surface, often from a 3D point cloud, make content to fit it, then warp and blend several projectors on site so the image lines up with the architecture.</dd><dt>How long does it take to plan a projection mapping show?</dt><dd>Projects have been done in a week, but ambitious ones take a year or more. Christie&#x27;s sample schedule starts six months out, with the site survey and virtual model at four months and equipment arriving two days before the show.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi%20-%20projection">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/stage/"><span>Previous</span>Screens on tour</a><a class="nx" href="/led/"><span>Next</span>LED walls</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-171" value="171"><a href="https://www.waterandmusic.com/15-years-ago-daft-punks-coachella-set-helped-spark-an-arms-race-for-live-music-technology" rel="noopener" target="_blank">Water &amp; Music: 15 years ago, Daft Punk&#x27;s Coachella set helped spark an arms race for live music technology</a></li><li id="src-174" value="174"><a href="https://www.livedesignonline.com/projects/daft-punk-alive-2006-07-top-concert-tour-design-all-time" rel="noopener" target="_blank">Live Design: Daft Punk Alive (2006-07)</a></li><li id="src-191" value="191"><a href="https://lsionline.com/holo-gauze-helps-create-mega-hologram" rel="noopener" target="_blank">LSi Online: The biggest hologram in the world debuts in Victoria Park, London</a></li><li id="src-193" value="193"><a href="https://www.studiodaily.com/2011/07/projection-mapping-gets-interactive-with-a-kinect-hack-for-amon-tobin" rel="noopener" target="_blank">StudioDaily: Leviathan and V Squared Labs Collaborate on Three-Dimensional Live-Performance Visuals</a></li><li id="src-199" value="199"><a href="https://christiedigital.com/spotlight/projection-mapping-101" rel="noopener" target="_blank">Christie: Projection mapping 101</a></li><li id="src-200" value="200"><a href="https://christiedigital.com/projection-mapping" rel="noopener" target="_blank">Christie: Projection mapping</a></li><li id="src-201" value="201"><a href="https://www.barco.com/en/inspiration/news-insights/2010-02-01-projection-mapping-a-map-to-spectacle" rel="noopener" target="_blank">Barco: Projection mapping, a map to spectacle</a></li><li id="src-202" value="202"><a href="https://gizmodo.com/the-secret-tech-behind-disneys-haunted-mansion-illusion-1629630353" rel="noopener" target="_blank">Gizmodo: The secret tech behind Disney&#x27;s Haunted Mansion illusion</a></li><li id="src-203" value="203"><a href="https://d23.com/?p=37618" rel="noopener" target="_blank">D23: Ask the Archives - Ethan, Jamaica, New York</a></li><li id="src-204" value="204"><a href="https://digitalartarchive.at/database/work/313" rel="noopener" target="_blank">Digital Art Archive: Displacements, Michael Naimark</a></li><li id="src-205" value="205"><a href="https://diglib.eg.org/handle/10.2312/EGWR.EGWR01.089-101" rel="noopener" target="_blank">Eurographics Digital Library: Shader Lamps - Animating Real Objects With Image-Based Illumination</a></li><li id="src-206" value="206"><a href="https://web.media.mit.edu/~raskar/Shaderlamps/shaderlamps.html" rel="noopener" target="_blank">MIT Media Lab (Ramesh Raskar): Shader Lamps</a></li><li id="src-207" value="207"><a href="https://www.oreilly.com/library/view/image-beyond-the/9781786305046/c01.xhtml" rel="noopener" target="_blank">O&#x27;Reilly (Wiley-ISTE): Image Beyond the Screen, ch. 1 The Origins of Projection Mapping</a></li><li id="src-208" value="208"><a href="https://www.designweek.co.uk/issues/26-may-2011/brand-theatrics/" rel="noopener" target="_blank">Design Week: Brand theatrics</a></li><li id="src-209" value="209"><a href="https://christiedigital.com/globalassets/help-center/whitepapers/documents/projection-mapping-primer.pdf" rel="noopener" target="_blank">Christie: Projection mapping primer</a></li><li id="src-210" value="210"><a href="https://www.benq.com/en-in/business/resource/trends/how-to-make-a-great-seamless-edge-blending.html" rel="noopener" target="_blank">BenQ: How to make a great seamless edge blending</a></li><li id="src-211" value="211"><a href="https://www.christiedigital.com/press-releases/2025-doupotang-waterfall-mapping-show" rel="noopener" target="_blank">Christie: 2025 Doupotang Waterfall mapping show</a></li><li id="src-212" value="212"><a href="https://www.christiedigital.com/press-releases/national-day-parade/" rel="noopener" target="_blank">Christie: National Day Parade</a></li><li id="src-213" value="213"><a href="https://eu.connect.panasonic.com/gb/en/blog/making-magic-happen-projection-mapping" rel="noopener" target="_blank">Panasonic Connect: Making magic happen - projection mapping</a></li><li id="src-214" value="214"><a href="https://www.sydneyoperahouse.com/node/3311" rel="noopener" target="_blank">Sydney Opera House: Watch all Lighting of the Sails from the past decade</a></li><li id="src-215" value="215"><a href="https://av.technology/case-studies/vivid-2009" rel="noopener" target="_blank">AV Technology: Vivid 2009</a></li><li id="src-216" value="216"><a href="https://www.france.fr/en/event/fete-des-lumieres-lyon" rel="noopener" target="_blank">France.fr: The Festival of Lights (Fete des Lumieres) in Lyon</a></li><li id="src-217" value="217"><a href="https://www.euronews.com/2023/12/08/a-moment-of-conviviality-lyon-shines-brightly-in-centuries-old-light-festival" rel="noopener" target="_blank">Euronews: A moment of conviviality - Lyon shines brightly in centuries-old light festival</a></li><li id="src-218" value="218"><a href="https://momentfactory.com/news/aura-montreal" rel="noopener" target="_blank">Moment Factory: AURA, from subtle to spectacular</a></li><li id="src-219" value="219"><a href="https://www.designboom.com/art/aura-moment-factory-montreal-notre-dame-10-24-2017/" rel="noopener" target="_blank">Designboom: AURA by Moment Factory, Notre-Dame Basilica Montreal</a></li><li id="src-220" value="220"><a href="https://lsionline.com/news/eric-prydz-holo-show-powered-by-avolites" rel="noopener" target="_blank">LSi Online: Eric Prydz HOLO show powered by Avolites</a></li><li id="src-221" value="221"><a href="https://www.guinnessworldrecords.com/world-records/763805-largest-architectural-projection-mapped-display-temporary" rel="noopener" target="_blank">Guinness World Records: Largest architectural projection-mapped display (temporary)</a></li><li id="src-222" value="222"><a href="https://www.guinnessworldrecords.com/world-records/760680-largest-architectural-projection-mapped-display-permanent" rel="noopener" target="_blank">Guinness World Records: Largest architectural projection-mapped display (permanent)</a></li><li id="src-223" value="223"><a href="https://connect.na.panasonic.com/blog/av/visual/its-official-we-have-a-world-record-for-largest-projection-mapping" rel="noopener" target="_blank">Panasonic Connect: It&#x27;s Official - We Have a World Record for Largest Projection Mapping</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, artist, venue or brand named here. Shows, visuals and product names belong to their owners. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 324 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("screen-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sh", "#shows"], ["te", "#tech"], ["to", "#tools"], ["st", "#studios"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the LED wall: content, pixel pitch, type and a dead tile */
+  var wl = $("wall");
+  if (wl) {
+    var cv = $("led"), cx = cv.getContext("2d"), tag = $("w-tag"), wd = $("w-word"), tl = $("w-tile");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var src = "bars", pitch = 3.9, dead = false, t0 = 0, raf = 0, txt = "SCREEN";
+    var BARS = [[192,192,192],[192,192,0],[0,192,192],[0,192,0],[192,0,192],[192,0,0],[0,0,192]];
+    var FONT = document.createElement("canvas"), fx = FONT.getContext("2d");
+    function cell() { return { "10": 16, "6": 11, "3.9": 7, "2.6": 5 }[String(pitch)] || 7; }
+    function glyphs(cols, rows) {
+      FONT.width = cols; FONT.height = rows; fx.clearRect(0, 0, cols, rows);
+      fx.fillStyle = "#fff"; fx.textAlign = "center"; fx.textBaseline = "middle";
+      var size = rows * 0.78; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif";
+      while (fx.measureText(txt).width > cols * 0.92 && size > 4) { size -= 1; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif"; }
+      fx.fillText(txt || " ", cols / 2, rows / 2 + 1);
+      return fx.getImageData(0, 0, cols, rows).data;
+    }
+    function color(x, y, cols, rows, t, g) {
+      if (src === "bars") { var b = BARS[Math.min(6, Math.floor(x / cols * 7))]; return y > rows * 0.78 ? (x < cols / 7 ? [0, 33, 76] : x < cols * 2 / 7 ? [240, 240, 240] : x < cols * 3 / 7 ? [50, 0, 106] : [12, 12, 12]) : b; }
+      if (src === "plasma") { var v = Math.sin(x / 6 + t) + Math.sin(y / 5 - t * 1.3) + Math.sin((x + y) / 9 + t * 0.7); return [128 + 127 * Math.sin(v * 1.6), 128 + 127 * Math.sin(v * 1.6 + 2.1), 128 + 127 * Math.sin(v * 1.6 + 4.2)]; }
+      if (src === "type") { var k = (y * cols + x) * 4, on = g[k + 3] > 90; var h = (x / cols + t * 0.08) % 1; return on ? [255 * Math.abs(Math.sin(h * 6.28)), 224, 232 * Math.abs(Math.cos(h * 3.14))] : [6, 8, 10]; }
+      var on2 = Math.floor(t * 4) % 2 === 0; return on2 ? [150, 154, 158] : [24, 26, 28];
+    }
+    function draw(t) {
+      var W = cv.width, H = cv.height, c = cell(), cols = Math.floor(W / c), rows = Math.floor(H / c);
+      var g = src === "type" ? glyphs(cols, rows) : null;
+      cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
+      var ox = (W - cols * c) / 2, oy = (H - rows * c) / 2, r = c * 0.36;
+      var tileC = Math.max(4, Math.round(cols / 6)), tileR = Math.max(3, Math.round(rows / 4)), tx = Math.floor(cols * 0.58), ty = Math.floor(rows * 0.22);
+      for (var y = 0; y < rows; y++) for (var x = 0; x < cols; x++) {
+        if (dead && x >= tx && x < tx + tileC && y >= ty && y < ty + tileR) continue;
+        var p = color(x, y, cols, rows, t, g);
+        cx.fillStyle = "rgb(" + (p[0] | 0) + "," + (p[1] | 0) + "," + (p[2] | 0) + ")";
+        cx.beginPath(); cx.arc(ox + x * c + c / 2, oy + y * c + c / 2, r, 0, 6.2832); cx.fill();
+      }
+      tag.textContent = "P" + pitch + " · " + cols + " x " + rows + " PIXELS" + (dead ? " · TILE DOWN" : "");
+    }
+    function loop(ts) { draw(ts / 1000); raf = requestAnimationFrame(loop); }
+    function go() {
+      cancelAnimationFrame(raf);
+      if (still || src === "bars") { draw(src === "strobe" ? 0.2 : 1.3); return; }
+      raf = requestAnimationFrame(loop);
+    }
+    function seg(id, fn) {
+      var g = $(id);
+      g.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        [].forEach.call(g.querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        fn(b.getAttribute("data-v")); go();
+      });
+    }
+    seg("w-src", function (v) { src = v; });
+    seg("w-pitch", function (v) { pitch = v; });
+    wd.addEventListener("input", function () { txt = wd.value.toUpperCase().slice(0, 14); src = "type";
+      [].forEach.call($("w-src").querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-v") === "type")); }); go(); });
+    tl.addEventListener("click", function () { dead = !dead; tl.setAttribute("aria-pressed", String(dead)); tl.textContent = dead ? "Swap the tile" : "Drop a tile"; go(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+    document.addEventListener("visibilitychange", function () { if (document.hidden) cancelAnimationFrame(raf); else go(); });
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

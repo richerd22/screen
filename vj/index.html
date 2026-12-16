@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VJs and the software | The Screen</title><meta name="description" content="A VJ mixes moving pictures live to music, the way a DJ mixes records, and the word was coined in a New York club just before MTV gave it to its on-air hosts. The kit went from frame-synced hardware mixers and VHS decks to laptop software like Resolume, VDMX and Modul8, while big shows moved to media"><link rel="canonical" href="https://screen.cold.fyi/vj/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050608"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="VJs and the software | The Screen"><meta property="og:description" content="A VJ mixes moving pictures live to music, the way a DJ mixes records, and the word was coined in a New York club just before MTV gave it to its on-air hosts. The kit went from frame-synced hardware mixers and VHS decks to laptop software like Resolume, VDMX and Modul8, while big shows moved to media"><meta property="og:url" content="https://screen.cold.fyi/vj/">
+<meta property="og:image" content="https://screen.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('screen-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "VJs and the software", "description": "A VJ mixes moving pictures live to music, the way a DJ mixes records, and the word was coined in a New York club just before MTV gave it to its on-air hosts. The kit went from frame-synced hardware mixers and VHS decks to laptop software like Resolume, VDMX and Modul8, while big shows moved to media", "url": "https://screen.cold.fyi/vj/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://screen.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Screen: how screens and show visuals work", "url": "https://screen.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Screen", "item": "https://screen.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "VJs and the software", "item": "https://screen.cold.fyi/vj/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who coined the term VJ?", "acceptedAnswer": {"@type": "Answer", "text": "Merrill Aldighieri and a co-worker at New York's Hurrah club made up 'VJ' and 'Video Jockey' to describe her live projected visuals. She worked there until the club closed in May 1981, a few months before MTV launched."}}, {"@type": "Question", "name": "What is the difference between an MTV VJ and a club VJ?", "acceptedAnswer": {"@type": "Answer", "text": "MTV's VJs were hosts who introduced videos and interviewed artists. A club VJ performs moving images live alongside the DJ."}}, {"@type": "Question", "name": "When was Resolume made?", "acceptedAnswer": {"@type": "Answer", "text": "Edwin de Koning and Bart van der Ploeg started building it in 1998 in the Netherlands and have worked on it full time since 2002."}}, {"@type": "Question", "name": "What is a media server?", "acceptedAnswer": {"@type": "Answer", "text": "Hardware and software for real-time playback and control of video for projectors, LED screens and displays, usually cued from a lighting desk on tour. Examples include Hippotizer, Catalyst, Pandoras Box and disguise."}}, {"@type": "Question", "name": "How do VJs sync visuals to music?", "acceptedAnswer": {"@type": "Answer", "text": "With tap tempo and BPM sync, audio analysis of the incoming sound, MIDI, Ableton Link over a network, or SMPTE timecode for fully programmed shows."}}]}</script><style>@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-display-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Silkscreen';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/silkscreen-latin-400-normal.woff2) format('woff2')}/* The Screen: a black LED wall at full brightness - SMPTE bar colors as accents, Big Shoulders Display (stadium scoreboard lettering) and Silkscreen pixel type. The hub's instrument is a wall you drive. */
+:root{
+  color-scheme:dark;
+  --bg:#050608; --paper:#0d1014; --paper2:#161a20; --ink:#eef2f5; --muted:#98a2ad; --line:rgba(238,242,245,.13); --beam:#00e0e8; --beam-ink:#02161a; --red:#ff2bd6; --blue:#f5e400; --link:#5ff0f5; --hl:#06343a; --case:#020304; --case2:#0a0c10; --etch:#a9b3be; --glow:rgba(0,224,232,0);
+  --f-display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:800 clamp(3.4rem,11vw,7.6rem)/.86 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.wall{max-width:36rem;width:100%;margin:0 auto}
+.wfr{position:relative;background:#000;border:10px solid #15181d;border-radius:4px;box-shadow:0 0 0 1px #262b33,0 30px 60px rgba(0,0,0,.5);line-height:0}
+#led{display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated}
+.wtag{position:absolute;right:.5rem;bottom:-1.9rem;font:400 .62rem/1 "Silkscreen",var(--f-mono);letter-spacing:.06em;color:var(--muted)}
+.wctl{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:center;margin-top:2.6rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.seg button,.tile{font:400 .66rem/1 "Silkscreen",var(--f-mono);letter-spacing:.04em;background:var(--paper2);color:var(--ink);border:0;border-right:1px solid var(--line);padding:.7rem .62rem;cursor:pointer;min-height:2.6rem}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--beam);color:var(--beam-ink)}
+.tile{border:1px solid var(--line);border-radius:3px}.tile[aria-pressed=true]{background:var(--red);color:#fff}
+.wctl input{width:9.5rem;font:400 .74rem/1 "Silkscreen",var(--f-mono);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.7rem .6rem;text-align:center;text-transform:uppercase;min-height:2.6rem}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:800 3.6em/.8 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:800 1.6rem/1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:800 1.2rem/1.1 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:800 clamp(1.8rem,4.6vw,3rem)/1 var(--f-display);text-transform:uppercase;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:800 1.35rem/1.1 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(90deg,#c0c0c0 0 14.28%,#c0c000 0 28.57%,#00c0c0 0 42.85%,#00c000 0 57.14%,#c000c0 0 71.42%,#c00000 0 85.71%,#0000c0 0);background-repeat:no-repeat;background-size:100% 10px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Screen</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Cue list</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">How a screen makes light</span><span class="td">12 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">Magic lanterns to the movie screen</span><span class="td">9 min</span></a></li><li><a href="/lightshow/"><span class="tn">03</span><span class="tt">The liquid light show</span><span class="td">14 min</span></a></li><li><a href="/vj/" aria-current=page class=on><span class="tn">04</span><span class="tt">VJs and the software</span><span class="td">11 min</span></a></li><li><a href="/content/"><span class="tn">05</span><span class="tt">Who makes the visuals</span><span class="td">10 min</span></a></li><li><a href="/stage/"><span class="tn">06</span><span class="tt">Screens on tour</span><span class="td">9 min</span></a></li><li><a href="/projection/"><span class="tn">07</span><span class="tt">Projection mapping</span><span class="td">9 min</span></a></li><li><a href="/led/"><span class="tn">08</span><span class="tt">LED walls</span><span class="td">9 min</span></a></li><li><a href="/xr/"><span class="tn">09</span><span class="tt">Virtual production and XR stages</span><span class="td">10 min</span></a></li><li><a href="/jumbotron/"><span class="tn">10</span><span class="tt">The Jumbotron and the stadium screen</span><span class="td">10 min</span></a></li><li><a href="/flicker/"><span class="tn">11</span><span class="tt">Flicker, strobes and safety</span><span class="td">10 min</span></a></li><li><a href="/shows/"><span class="tn">DB</span><span class="tt">Screen moments</span><span class="td"></span></a></li><li><a href="/tech/"><span class="tn">DB</span><span class="tt">Screen technologies</span><span class="td"></span></a></li><li><a href="/tools/"><span class="tn">DB</span><span class="tt">VJ tools</span><span class="td"></span></a></li><li><a href="/studios/"><span class="tn">DB</span><span class="tt">Visual studios</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">04</span> · about 11 min · updated December 2026</p>
+<h1>VJs and the software</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-does-vj-stand-for">What does VJ stand for?</a></li><li><a href="#who-were-the-first-club-vjs">Who were the first club VJs?</a></li><li><a href="#what-did-vjs-use-before-laptops">What did VJs use before laptops?</a></li><li><a href="#how-did-rave-culture-and-av-acts-shape-vjing">How did rave culture and AV acts shape VJing?</a></li><li><a href="#where-did-resolume-vdmx-and-modul8-come-from">Where did Resolume, VDMX and Modul8 come from?</a></li><li><a href="#what-is-the-difference-between-vj-software-and-a-media-server">What is the difference between VJ software and a media server?</a></li><li><a href="#how-do-vjs-sync-visuals-to-the-music">How do VJs sync visuals to the music?</a></li><li><a href="#where-do-vjs-meet">Where do VJs meet?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> A VJ mixes moving pictures live to music, the way a DJ mixes records, and the word was coined in a New York club just before MTV gave it to its on-air hosts. The kit went from frame-synced hardware mixers and VHS decks to laptop software like Resolume, VDMX and Modul8, while big shows moved to media servers such as Hippotizer, Catalyst, Pandoras Box and disguise. Sync runs on tap tempo, audio analysis, MIDI, Ableton Link and SMPTE timecode.</p>
+<h3 id="what-does-vj-stand-for">What does VJ stand for?<a class="anchor" href="#what-does-vj-stand-for" aria-label="Link to this">#</a></h3>
+<p>VJ stands for video jockey, and in the club sense it means a person who performs images live alongside the DJ. Merrill Aldighieri developed a real-time, non-stop flow of projected visuals to work with the DJ's music at the New York club Hurrah, and she and a co-worker "made up the word 'VJ' and 'Video Jockey' to describe what she was doing."<sup class="fn"><a href="#src-84" data-n="84">84</a></sup> Hurrah hired her to play videos between sets, and she used the house camera to shoot the bands, five to seven nights a week, until the club closed in May 1981.<sup class="fn"><a href="#src-85" data-n="85">85</a></sup></p>
+<p>MTV used the same two letters for something else. The channel launched on August 1, 1981, as the first to dedicate 24 hours a day to music, and its video jockeys were hosts who introduced the clips and interviewed artists.<sup class="fn"><a href="#src-86" data-n="86">86</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-87" data-n="87">87</a></sup> Alan Hunter, one of the original five, put it this way: "The VJs represented the glue for them."<sup class="fn"><a href="#src-87" data-n="87">87</a></sup></p>
+<h3 id="who-were-the-first-club-vjs">Who were the first club VJs?<a class="anchor" href="#who-were-the-first-club-vjs" aria-label="Link to this">#</a></h3>
+<p>Hurrah is where the story starts, billed in Aldighieri's biography as "the first club to make a video installation as a focal point of the club environment." She recorded about 200 hours of live performances there; another count puts it at more than 100 different bands.<sup class="fn"><a href="#src-84" data-n="84">84</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-85" data-n="85">85</a></sup> After Hurrah she VJ'd at other clubs, made music videos for Sony's home video label and animated for Sesame Street and Beavis and Butt-Head, and the Museum of Modern Art holds four of her films.<sup class="fn"><a href="#src-84" data-n="84">84</a></sup></p>
+<p>Danceteria ran a parallel experiment. Video artists Pat Ivers and Emily Armstrong built a "video lounge" for the club in May 1980, and later recreated it with the Museum of the City of New York as an installation, rec-room furniture and all.<sup class="fn"><a href="#src-86" data-n="86">86</a></sup> The run ended in the mid-1980s: 8 B.C., Peppermint Lounge and Darinka all folded in 1985, and Danceteria closed the following year.<sup class="fn"><a href="#src-86" data-n="86">86</a></sup></p>
+<p>Boston had its own branch. A member of Subterranean Video, a local video collective, recalled performing in galleries, nightclubs and lofts from 1984 to 1986 with modified half-inch open-reel Portapaks, a Sandin Image Processor and analog matrixing that routed images to heaps of TVs, plus the occasional monochrome amber or green projector.<sup class="fn"><a href="#src-88" data-n="88">88</a></sup></p>
+<h3 id="what-did-vjs-use-before-laptops">What did VJs use before laptops?<a class="anchor" href="#what-did-vjs-use-before-laptops" aria-label="Link to this">#</a></h3>
+<p>Before software, VJs mixed with broadcast-style hardware. The Panasonic WJ-MX50 had four audio and video inputs, "Built-in Frame Synchronizers for A-bus and B-bus," effects named Nega, Mosaic, Mono, Paint, Still, Strobe, Multi and Trail, and 287 wipe-pattern combinations.<sup class="fn"><a href="#src-89" data-n="89">89</a></sup> Resolume's founders remember that in 1998 VJing "was done with VHS tapes and an mx50 video mixer," which meant no tempo changes, no reverse and only the effects the mixer shipped with.<sup class="fn"><a href="#src-90" data-n="90">90</a></sup></p>
+<p>Edirol's V-4 was built with clubs in mind. Videomaker reviewed it on February 1, 2004, at $1,195, with four inputs across two channels, 216 wipes, MIDI control and a BPM display with a Tap button so transitions could land on the beat.<sup class="fn"><a href="#src-91" data-n="91">91</a></sup> On club VJing, the reviewer was blunt: "This is what the V-4 lives to do."<sup class="fn"><a href="#src-91" data-n="91">91</a></sup></p>
+<p>Pioneer DJ tried to fold video into the DJ booth itself. The DVJ-X1 arrived in 2003 and "aimed to do for DVDs and visuals what the CDJ-1000 had done for CDs and audio two years earlier," followed by the DVJ-1000 in 2006 and the SVM-1000 audio and video mixer in 2008.<sup class="fn"><a href="#src-92" data-n="92">92</a></sup> Sander Kleinenberg and DJ Yoda were early adopters, but Pioneer's own retrospective concedes "the dream of widespread audiovisual DJing never materialised."<sup class="fn"><a href="#src-92" data-n="92">92</a></sup></p>
+<h3 id="how-did-rave-culture-and-av-acts-shape-vjing">How did rave culture and AV acts shape VJing?<a class="anchor" href="#how-did-rave-culture-and-av-acts-shape-vjing" aria-label="Link to this">#</a></h3>
+<p>Raves put home computers on the projectors. On the Amiga, NewTek's Lightwave 3D and Video Toaster produced psychedelic rave imagery, and the look shows up in Studio !K7's X-Mix VJ series, The Future Sound of London's Lifeforms visuals and Spacetime Continuum's Alien Dreamtime with Terence McKenna.<sup class="fn"><a href="#src-93" data-n="93">93</a></sup> Orlando's Cyberzone club was known for "one of the best high-end VJ booths" and recorded its DJ sets alongside the visuals; one surviving two-hour tape dates from around 1998 to 2000.<sup class="fn"><a href="#src-94" data-n="94">94</a></sup></p>
+<p>Coldcut treated the picture as part of the record. "Timber," created in June 1997 and pressed on CD on September 8, 1997, was written by Stuart Warren-Hill, Jonathan More and Matt Black for the Let Us Play! project, with Warren-Hill's Hexstatic producing, and its video about forest clearance was cut from Greenpeace footage.<sup class="fn"><a href="#src-95" data-n="95">95</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-96" data-n="96">96</a></sup> The Centre Pompidou holds it in its New Media collection.<sup class="fn"><a href="#src-95" data-n="95">95</a></sup> On their 1997 tour Coldcut ran VJamm, their own software, on two Windows NT laptops, playing audiovisual samples over backing visuals from Sony VCD players.<sup class="fn"><a href="#src-97" data-n="97">97</a></sup> Warren-Hill later said they "used Coldcuts own Vjamm software to play clips out" on the 1998 world tour, and that Timber itself was cut in an early Adobe Premiere, used "like it was a drum machine."<sup class="fn"><a href="#src-98" data-n="98">98</a></sup></p>
+<p>Others built practices around the same idea. The Light Surgeons were set up in London in 1995 by Christopher Thomas Allen and make live cinema, installations and generative visuals.<sup class="fn"><a href="#src-99" data-n="99">99</a></sup> Eclectic Method started as Jonny Wilson's alias for audiovisual remixes and has played more than 600 shows in 36 countries, including Glastonbury, Bonnaroo and Ultra.<sup class="fn"><a href="#src-100" data-n="100">100</a></sup></p>
+<p>Warren-Hill's own path runs straight into the arena era. He founded Holotronica in 2008 and released Hologauze, a transparent scrim for large hologram effects, in September 2014, debuting it on Eric Prydz's EPIC3 at Madison Square Garden.<sup class="fn"><a href="#src-98" data-n="98">98</a></sup> What Prydz and Amon Tobin built from there belongs to <a href="/stage/">the stage chapter</a>.</p>
+<h3 id="where-did-resolume-vdmx-and-modul8-come-from">Where did Resolume, VDMX and Modul8 come from?<a class="anchor" href="#where-did-resolume-vdmx-and-modul8-come-from" aria-label="Link to this">#</a></h3>
+<p>Most of the VJ software still in use started as artists' tools in the late 1990s. ArKaos VJ began in 1996 and was first built around MIDI sync, before growing into a DMX version and then MediaMaster, written from scratch and first dedicated to fixture control from lighting desks.<sup class="fn"><a href="#src-101" data-n="101">101</a></sup> Edwin de Koning and Bart van der Ploeg could not find VJ software that did what they wanted in 1998, so they started writing their own, and they have worked on Resolume full time since 2002; the company is based in The Hague.<sup class="fn"><a href="#src-90" data-n="90">90</a></sup> Today Avenue is the performance tool, Arena adds projection mapping and projector blending, and Wire is a node-based patcher for building effects and generators.<sup class="fn"><a href="#src-102" data-n="102">102</a></sup></p>
+<p>VIDVOX dates its copyright to 1998.<sup class="fn"><a href="#src-103" data-n="103">103</a></sup> The Mac app is now at VDMX6, and VIDVOX also makes the two open formats under its hood: the open source, GPU-accelerated HAP video codec and the Interactive Shader Format for writing generators and effects.<sup class="fn"><a href="#src-103" data-n="103">103</a></sup></p>
+<p>Modul8 came out of Geneva. Boris Edelstein, who founded the Mapping Festival, created it, and the festival says it is now used by thousands of people around the world.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup> Version 2.0, announced in June 2005, was billed as "one of the fastest and most flexible real-time video compositing applications for Mac OS X."<sup class="fn"><a href="#src-105" data-n="105">105</a></sup> Its maker GarageCube, with offices in Geneva, Paris and Brussels, also builds MadMapper with the art collective 1024 Architecture.<sup class="fn"><a href="#src-106" data-n="106">106</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-107" data-n="107">107</a></sup> That side of the story lives in <a href="/projection/">the projection chapter</a>.</p>
+<p>TouchDesigner has older roots. Derivative was founded in 2000 by Greg Hermanovic, Rob Bairos and Jarrett Smith, spinning off from Houdini 4.1, whose PRISMS lineage goes back to Omnibus Computer Graphics in 1984.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup> The first TouchDesigner generation ran from 2002 to 2007, and the rewritten TouchDesigner 077 arrived in beta in 2008.<sup class="fn"><a href="#src-108" data-n="108">108</a></sup></p>
+<h3 id="what-is-the-difference-between-vj-software-and-a-media-server">What is the difference between VJ software and a media server?<a class="anchor" href="#what-is-the-difference-between-vj-software-and-a-media-server" aria-label="Link to this">#</a></h3>
+<p>A media server is the touring, show-controlled version of the same idea, "used for real-time manipulation and control of Video content" for projectors, displays, LED screens or fixtures.<sup class="fn"><a href="#src-109" data-n="109">109</a></sup> VJ software is built to be played; a media server is built to be cued, usually from the lighting desk, night after night.</p>
+<p>High End Systems launched Catalyst in 2001, then agreed in March 2007 to sell it back to its developer, Richard Bleasdale of SAMSC Designs in the UK.<sup class="fn"><a href="#src-110" data-n="110">110</a></sup> Green Hippo was formed in 2000, merged with its distributor Scenechange on August 1, 2005, and its Hippotizer line is now in its fourth generation.<sup class="fn"><a href="#src-111" data-n="111">111</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-112" data-n="112">112</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-113" data-n="113">113</a></sup> The company credits Hippotizer with playback at Eurovision, the Academy Awards and Super Bowl halftime shows.<sup class="fn"><a href="#src-113" data-n="113">113</a></sup></p>
+<p>Pandoras Box was the flagship of coolux in Cologne, which Christie Digital bought in January 2015.<sup class="fn"><a href="#src-114" data-n="114">114</a></sup> Christie agreed in July 2025 to sell the line to a group including coolux co-founder Daniel Schäfer, twoloox signed the purchase agreement that October, and Christie now lists the line as acquired by twoloox.<sup class="fn"><a href="#src-115" data-n="115">115</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-116" data-n="116">116</a></sup></p>
+<p>disguise began as D3, a C++ program Ash Nehru wrote at United Visual Artists to simulate installations in 3D before they were built and then control them.<sup class="fn"><a href="#src-117" data-n="117">117</a></sup> Nehru's verdict on the work: "It never works quite how you think it's going to work."<sup class="fn"><a href="#src-117" data-n="117">117</a></sup> The company, by then d3 Technologies, renamed itself disguise at LDI in November 2017.<sup class="fn"><a href="#src-118" data-n="118">118</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Started</th>
+<th>Who</th>
+<th>Built for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ArKaos VJ</td>
+<td>1996</td>
+<td>ArKaos</td>
+<td>MIDI-synced VJ sets</td>
+</tr>
+<tr>
+<td>Resolume</td>
+<td>1998</td>
+<td>Edwin de Koning, Bart van der Ploeg</td>
+<td>VJ performance, later mapping</td>
+</tr>
+<tr>
+<td>Green Hippo (Hippotizer)</td>
+<td>2000</td>
+<td>Green Hippo</td>
+<td>touring media server</td>
+</tr>
+<tr>
+<td>Catalyst</td>
+<td>2001</td>
+<td>High End Systems, later SAMSC</td>
+<td>media server run from lighting desks</td>
+</tr>
+<tr>
+<td>TouchDesigner</td>
+<td>2002</td>
+<td>Derivative</td>
+<td>node-based real-time visuals</td>
+</tr>
+<tr>
+<td>MadMapper</td>
+<td>2010</td>
+<td>1024 Architecture, GarageCube</td>
+<td>projection, LED and laser mapping</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-do-vjs-sync-visuals-to-the-music">How do VJs sync visuals to the music?<a class="anchor" href="#how-do-vjs-sync-visuals-to-the-music" aria-label="Link to this">#</a></h3>
+<p>There are four common ways, and most rigs use more than one. The oldest is tempo: tap a BPM, as on the V-4, and let clips and effects run in beats rather than seconds.<sup class="fn"><a href="#src-91" data-n="91">91</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-119" data-n="119">119</a></sup> The second is audio analysis, where the software reads the incoming sound and drives parameters from it; Resolume's manual describes it as a way "to make your visuals dance," with Gain and Fall controls to tune the response.<sup class="fn"><a href="#src-119" data-n="119">119</a></sup> MIDI, the founding feature of ArKaos VJ in 1996, sits alongside both.<sup class="fn"><a href="#src-101" data-n="101">101</a></sup></p>
+<p>The third is Ableton Link, which Ableton described in December 2015 as "a technology that syncs devices' timing over a wireless network."<sup class="fn"><a href="#src-120" data-n="120">120</a></sup> In Resolume it shares BPM and the position in the bar with every app in the session, and any one of them can change the tempo for all.<sup class="fn"><a href="#src-121" data-n="121">121</a></sup> The fourth is timecode: Resolume Arena can lock a clip's playhead to SMPTE timecode, which arrives as an audio signal the software reads as a clock.<sup class="fn"><a href="#src-122" data-n="122">122</a></sup></p>
+<section class="mod" id="tools"><div class="mod-head"><p class="kick">The rack</p><h3>18 tools</h3><p>What each maker documents. Not a ranking or a recommendation.</p></div><div class="tools"><label class="sr" for="to-q">Search</label><input id="to-q" type="search" placeholder="Resolume, Notch, disguise..." autocomplete="off"><div class="chips" role="group" aria-label="Filter"><button type="button" data-k="" aria-pressed="true">All</button><button type="button" data-k="VJ software" aria-pressed="false">VJ software</button><button type="button" data-k="media server" aria-pressed="false">media server</button><button type="button" data-k="generative tool" aria-pressed="false">generative tool</button><button type="button" data-k="mapping tool" aria-pressed="false">mapping tool</button><button type="button" data-k="video mixer" aria-pressed="false">video mixer</button></div><span class="cnt" id="to-cnt"></span></div><div class="tbl"><table class="dc"><thead><tr><th>Tool</th><th>Kind</th><th>What it does</th></tr></thead><tbody id="to-list"><tr data-k="VJ software" data-s="arkaos vj arkaos 1996 vj software vj program first built for midi sync, later extended with dmx control."><td class="nm">ArKaos VJ<br><span class="ex">ArKaos · 1996</span></td><td>VJ software</td><td>VJ program first built for MIDI sync, later extended with DMX control. <a class="s" href="https://pro.arkaos.com/node/111" rel="noopener" target="_blank">source</a></td></tr><tr data-k="media server" data-s="arkaos mediamaster arkaos c. 2006 media server rewritten from scratch after about 10 years of arkaos vj; first built for fixture control from dmx lighting desks."><td class="nm">ArKaos MediaMaster<br><span class="ex">ArKaos · c. 2006</span></td><td>media server</td><td>Rewritten from scratch after about 10 years of ArKaos VJ; first built for fixture control from DMX lighting desks. <a class="s" href="https://pro.arkaos.com/node/111" rel="noopener" target="_blank">source</a></td></tr><tr data-k="VJ software" data-s="vjamm coldcut 1997 vj software coldcut&#x27;s own software for playing audiovisual samples live, run on two windows nt laptops on the 1997 tour."><td class="nm">VJamm<br><span class="ex">Coldcut · 1997</span></td><td>VJ software</td><td>Coldcut&#x27;s own software for playing audiovisual samples live, run on two Windows NT laptops on the 1997 tour. <a class="s" href="https://coldcut.net/museum" rel="noopener" target="_blank">source</a></td></tr><tr data-k="VJ software" data-s="resolume avenue resolume (edwin de koning, bart van der ploeg) 1998 vj software performance software for vjs, av performers and video artists; development began in 1998 in the netherlands."><td class="nm">Resolume Avenue<br><span class="ex">Resolume (Edwin de Koning, Bart van der Ploeg) · 1998</span></td><td>VJ software</td><td>Performance software for VJs, AV performers and video artists; development began in 1998 in the Netherlands. <a class="s" href="https://resolume.com/company" rel="noopener" target="_blank">source</a></td></tr><tr data-k="media server" data-s="resolume arena resolume n.d. media server extends avenue with projection mapping, projector blending and smpte timecode sync."><td class="nm">Resolume Arena<br><span class="ex">Resolume · n.d.</span></td><td>media server</td><td>Extends Avenue with projection mapping, projector blending and SMPTE timecode sync. <a class="s" href="https://resolume.com/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="generative tool" data-s="resolume wire resolume n.d. generative tool node-based patching environment for building effects, mixers and video generators."><td class="nm">Resolume Wire<br><span class="ex">Resolume · n.d.</span></td><td>generative tool</td><td>Node-based patching environment for building effects, mixers and video generators. <a class="s" href="https://resolume.com/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="VJ software" data-s="vdmx vidvox 1998 vj software mac real-time video mixer, now vdmx6; vidvox copyright dates from 1998; vidvox also makes the hap codec and isf."><td class="nm">VDMX<br><span class="ex">VIDVOX · 1998</span></td><td>VJ software</td><td>Mac real-time video mixer, now VDMX6; VIDVOX copyright dates from 1998; VIDVOX also makes the HAP codec and ISF. <a class="s" href="https://vidvox.net/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="media server" data-s="hippotizer green hippo 2000 media server touring media server line, now in its fourth generation; green hippo was formed in 2000."><td class="nm">Hippotizer<br><span class="ex">Green Hippo · 2000</span></td><td>media server</td><td>Touring media server line, now in its fourth generation; Green Hippo was formed in 2000. <a class="s" href="https://www.ac-et.com/brand/green-hippo/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="media server" data-s="catalyst high end systems, then samsc designs 2001 media server media server launched by high end systems in 2001, sold back to developer richard bleasdale in 2007."><td class="nm">Catalyst<br><span class="ex">High End Systems, then SAMSC Designs · 2001</span></td><td>media server</td><td>Media server launched by High End Systems in 2001, sold back to developer Richard Bleasdale in 2007. <a class="s" href="https://www.livedesignonline.com/gearlighting/hes-sells-catalyst-back-its-inventor" rel="noopener" target="_blank">source</a></td></tr><tr data-k="generative tool" data-s="touchdesigner derivative 2002 generative tool node-based visual development platform; first generation 2002 to 2007, rebuilt as touchdesigner 077 in 2008."><td class="nm">TouchDesigner<br><span class="ex">Derivative · 2002</span></td><td>generative tool</td><td>Node-based visual development platform; first generation 2002 to 2007, rebuilt as TouchDesigner 077 in 2008. <a class="s" href="https://derivative.ca/about-derivative" rel="noopener" target="_blank">source</a></td></tr><tr data-k="media server" data-s="d3 / disguise designer united visual artists, then d3 technologies / disguise by 2008 media server c++ software that simulates shows in 3d before they are built and then runs them; company renamed disguise in 2017."><td class="nm">d3 / disguise Designer<br><span class="ex">United Visual Artists, then d3 Technologies / disguise · by 2008</span></td><td>media server</td><td>C++ software that simulates shows in 3D before they are built and then runs them; company renamed disguise in 2017. <a class="s" href="https://spectrum.ieee.org/ash-nehru-everything-is-illuminated" rel="noopener" target="_blank">source</a></td></tr><tr data-k="media server" data-s="pandoras box coolux, then christie, then twoloox by 2015 media server real-time compositing media server from cologne; christie bought coolux in 2015, and twoloox signed to buy the line in 2025."><td class="nm">Pandoras Box<br><span class="ex">coolux, then Christie, then twoloox · by 2015</span></td><td>media server</td><td>Real-time compositing media server from Cologne; Christie bought coolux in 2015, and twoloox signed to buy the line in 2025. <a class="s" href="https://displaydaily.com/christie-acquires-coolux/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="VJ software" data-s="modul8 garagecube by 2005 vj software mac live video mixing application created by mapping festival founder boris edelstein; version 2.0 announced june 2005."><td class="nm">Modul8<br><span class="ex">GarageCube · by 2005</span></td><td>VJ software</td><td>Mac live video mixing application created by Mapping Festival founder Boris Edelstein; version 2.0 announced June 2005. <a class="s" href="https://www.mactech.com/2005/06/13/modul8-v2-0/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="mapping tool" data-s="madmapper 1024 architecture and garagecube 2010 mapping tool mapping software for video, led, dmx lighting and lasers; minimad hardware player sold alongside."><td class="nm">MadMapper<br><span class="ex">1024 Architecture and GarageCube · 2010</span></td><td>mapping tool</td><td>Mapping software for video, LED, DMX lighting and lasers; MiniMad hardware player sold alongside. <a class="s" href="https://docs.madmapper.com/madmapper/6/about-madmapper" rel="noopener" target="_blank">source</a></td></tr><tr data-k="generative tool" data-s="notch 10bit fx by 2017 generative tool real-time 3d motion design tool originally designed for live event visuals; notch playback runs inside media servers."><td class="nm">Notch<br><span class="ex">10bit FX · by 2017</span></td><td>generative tool</td><td>Real-time 3D motion design tool originally designed for live event visuals; Notch Playback runs inside media servers. <a class="s" href="https://www.cgchannel.com/2019/02/sneak-peek-real-time-ray-tracing-in-notch-builder" rel="noopener" target="_blank">source</a></td></tr><tr data-k="video mixer" data-s="panasonic wj-mx50 panasonic n.d. video mixer four-input a/b mixer with frame synchronizers and 287 wipe-pattern combinations; resolume&#x27;s founders recall it as the vj mixer of 1998."><td class="nm">Panasonic WJ-MX50<br><span class="ex">Panasonic · n.d.</span></td><td>video mixer</td><td>Four-input A/B mixer with frame synchronizers and 287 wipe-pattern combinations; Resolume&#x27;s founders recall it as the VJ mixer of 1998. <a class="s" href="https://www.manualsdir.com/manuals/652668/panasonic-wj-mx50.html?page=3" rel="noopener" target="_blank">source</a></td></tr><tr data-k="video mixer" data-s="edirol v-4 roland (edirol) by 2004 video mixer four-input video mixer with bpm display, tap button and midi; reviewed at $1,195 in 2004."><td class="nm">Edirol V-4<br><span class="ex">Roland (Edirol) · by 2004</span></td><td>video mixer</td><td>Four-input video mixer with BPM display, Tap button and MIDI; reviewed at $1,195 in 2004. <a class="s" href="https://www.videomaker.com/article/9990-video-mixer-review-edirol-v-4/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="video mixer" data-s="pioneer svm-1000 pioneer dj 2008 video mixer audio and video mixer released alongside the dvj decks; produced until 2012."><td class="nm">Pioneer SVM-1000<br><span class="ex">Pioneer DJ · 2008</span></td><td>video mixer</td><td>Audio and video mixer released alongside the DVJ decks; produced until 2012. <a class="s" href="https://blog.pioneerdj.com/?p=4086" rel="noopener" target="_blank">source</a></td></tr></tbody></table></div></section>
+<h3 id="where-do-vjs-meet">Where do VJs meet?<a class="anchor" href="#where-do-vjs-meet" aria-label="Link to this">#</a></h3>
+<p>Festivals and networks gave a scattered scene places to compare notes. The Mapping Festival in Geneva "revolved around VJing" when it started in 2005, before widening into digital art in general.<sup class="fn"><a href="#src-104" data-n="104">104</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-107" data-n="107">107</a></sup> AVnode, a project of Amsterdam's Stichting AVnode and Rome's Flyer New Media, is a network of artists and festivals working in audiovisual live performance, and its Live Performers Meeting offers four days of performances, VJing and workshops.<sup class="fn"><a href="#src-123" data-n="123">123</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-124" data-n="124">124</a></sup> From June 2015 to June 2018 it ran as a Creative Europe project with 13 partners from 12 countries.<sup class="fn"><a href="#src-124" data-n="124">124</a></sup></p>
+<p>VJs have also tried to organize as workers. The Swedish VJ Union grew from a meeting at the Pixelache festival in Helsinki in March 2007, with concerns over "pay levels and working conditions," and membership open to any VJ active in Sweden who can show at least one performance.<sup class="fn"><a href="#src-125" data-n="125">125</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Who coined the term VJ?</dt><dd>Merrill Aldighieri and a co-worker at New York&#x27;s Hurrah club made up &#x27;VJ&#x27; and &#x27;Video Jockey&#x27; to describe her live projected visuals. She worked there until the club closed in May 1981, a few months before MTV launched.</dd><dt>What is the difference between an MTV VJ and a club VJ?</dt><dd>MTV&#x27;s VJs were hosts who introduced videos and interviewed artists. A club VJ performs moving images live alongside the DJ.</dd><dt>When was Resolume made?</dt><dd>Edwin de Koning and Bart van der Ploeg started building it in 1998 in the Netherlands and have worked on it full time since 2002.</dd><dt>What is a media server?</dt><dd>Hardware and software for real-time playback and control of video for projectors, LED screens and displays, usually cued from a lighting desk on tour. Examples include Hippotizer, Catalyst, Pandoras Box and disguise.</dd><dt>How do VJs sync visuals to music?</dt><dd>With tap tempo and BPM sync, audio analysis of the incoming sound, MIDI, Ableton Link over a network, or SMPTE timecode for fully programmed shows.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi%20-%20vj">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/lightshow/"><span>Previous</span>The liquid light show</a><a class="nx" href="/content/"><span>Next</span>Who makes the visuals</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-84" value="84"><a href="https://www.howlarts.org/howl-happening/merrill-aldighieris-video-from-the-vj-diaries-premiere-party/" rel="noopener" target="_blank">Howl! Arts: Merrill Aldighieri&#x27;s video from the VJ Diaries premiere party</a></li><li id="src-85" value="85"><a href="https://artdaily.com/news/136670/In-the--80s--post-punk-filled-New-York-clubs--Their-videos-captured-it-" rel="noopener" target="_blank">Artdaily (The New York Times, Rob Tannenbaum): In the 80s, post-punk filled New York clubs. Their videos captured it.</a></li><li id="src-86" value="86"><a href="https://mcny.org/node/6919" rel="noopener" target="_blank">Museum of the City of New York: Video Lounge</a></li><li id="src-87" value="87"><a href="https://www.aarp.org/entertainment/television/info-2021/original-mtv-vjs.html" rel="noopener" target="_blank">AARP: The Original MTV VJs: Where Are They Now?</a></li><li id="src-88" value="88"><a href="https://old.rhizome.org/community/28460/" rel="noopener" target="_blank">Rhizome: History of VJing</a></li><li id="src-89" value="89"><a href="https://www.manualsdir.com/manuals/652668/panasonic-wj-mx50.html?page=3" rel="noopener" target="_blank">Panasonic (via ManualsDir): WJ-MX50 User Manual, Preface and Main features</a></li><li id="src-90" value="90"><a href="https://resolume.com/company" rel="noopener" target="_blank">Resolume: Company</a></li><li id="src-91" value="91"><a href="https://www.videomaker.com/article/9990-video-mixer-review-edirol-v-4/" rel="noopener" target="_blank">Videomaker: Video Mixer Review: Edirol V-4</a></li><li id="src-92" value="92"><a href="https://blog.pioneerdj.com/?p=4086" rel="noopener" target="_blank">Pioneer DJ Blog: It was all a dream: The brief history of audiovisual DJing</a></li><li id="src-93" value="93"><a href="https://blog.oup.com/2018/04/atari-amiga-computers-design-rave-culture/" rel="noopener" target="_blank">OUPblog: How Atari and Amiga computers shaped the design of rave culture</a></li><li id="src-94" value="94"><a href="https://www.electronicbeats.net/the-feed/90s-rave-visuals-cyberzone/" rel="noopener" target="_blank">Electronic Beats: 90s rave visuals at Cyberzone</a></li><li id="src-95" value="95"><a href="https://www.centrepompidou.fr/en/ressources/oeuvre/cBAyjoL" rel="noopener" target="_blank">Centre Pompidou: Coldcut, Timber</a></li><li id="src-96" value="96"><a href="https://www.idfa.nl/en/film/fdd2ff1b-905c-48be-98af-4c40e1a63b33/coldcut-timber" rel="noopener" target="_blank">IDFA Archive: Coldcut - &#x27;Timber&#x27; (1997)</a></li><li id="src-97" value="97"><a href="https://coldcut.net/museum" rel="noopener" target="_blank">Coldcut: Museum</a></li><li id="src-98" value="98"><a href="https://vdmx.vidvox.net/blog/stuart-warren-hill-holotronica" rel="noopener" target="_blank">VDMX Blog: Stuart Warren-Hill on Coldcut, Hexstatic, Vjamm, Holotronica and Hologauze</a></li><li id="src-99" value="99"><a href="https://lightsurgeons.com/about/" rel="noopener" target="_blank">The Light Surgeons: About</a></li><li id="src-100" value="100"><a href="https://eclecticmethod.net/bio" rel="noopener" target="_blank">Eclectic Method: Bio</a></li><li id="src-101" value="101"><a href="https://pro.arkaos.com/node/111" rel="noopener" target="_blank">ArKaos: ArKaos history</a></li><li id="src-102" value="102"><a href="https://resolume.com/" rel="noopener" target="_blank">Resolume: VJ Software and Media Server</a></li><li id="src-103" value="103"><a href="https://vidvox.net/" rel="noopener" target="_blank">VIDVOX: VDMX6</a></li><li id="src-104" value="104"><a href="https://2019.mappingfestival.com/en/about/the-festival/" rel="noopener" target="_blank">Mapping Festival: The Festival</a></li><li id="src-105" value="105"><a href="https://www.mactech.com/2005/06/13/modul8-v2-0/" rel="noopener" target="_blank">MacTech: Modul8 v2.0</a></li><li id="src-106" value="106"><a href="https://garagecube.com/" rel="noopener" target="_blank">GarageCube: Home</a></li><li id="src-107" value="107"><a href="https://docs.madmapper.com/madmapper/6/about-madmapper" rel="noopener" target="_blank">MadMapper Docs: About MadMapper</a></li><li id="src-108" value="108"><a href="https://derivative.ca/about-derivative" rel="noopener" target="_blank">Derivative: About Derivative</a></li><li id="src-109" value="109"><a href="https://ac-et.com/articles/what-is-a-media-server" rel="noopener" target="_blank">A.C. Entertainment Technologies: What is a Media Server?</a></li><li id="src-110" value="110"><a href="https://www.livedesignonline.com/gearlighting/hes-sells-catalyst-back-its-inventor" rel="noopener" target="_blank">Live Design: HES Sells Catalyst Back To Its Inventor</a></li><li id="src-111" value="111"><a href="https://www.ac-et.com/brand/green-hippo/" rel="noopener" target="_blank">A.C. Entertainment Technologies: Green Hippo</a></li><li id="src-112" value="112"><a href="https://www.livedesignonline.com/business-people-news/green-hippo-and-scenechange-merge" rel="noopener" target="_blank">Live Design: Green Hippo and Scenechange merge</a></li><li id="src-113" value="113"><a href="https://www.green-hippo.com/" rel="noopener" target="_blank">Green Hippo: Hippotizer Media Servers</a></li><li id="src-114" value="114"><a href="https://displaydaily.com/christie-acquires-coolux/" rel="noopener" target="_blank">Display Daily: Christie Acquires Coolux</a></li><li id="src-115" value="115"><a href="https://www.christiedigital.com/press-releases/christie-sells-pandoras-box" rel="noopener" target="_blank">Christie: German company to acquire Christie Pandoras Box product line</a></li><li id="src-116" value="116"><a href="https://www.inavateapac.com/news/article/twoloox-signs-purchase-agreement-for-christies-pandoras-box-and-widget-designer-products" rel="noopener" target="_blank">Inavate APAC: twoloox signs purchase agreement for Christie&#x27;s Pandoras Box and Widget Designer products</a></li><li id="src-117" value="117"><a href="https://spectrum.ieee.org/ash-nehru-everything-is-illuminated" rel="noopener" target="_blank">IEEE Spectrum: Ash Nehru: Everything Is Illuminated</a></li><li id="src-118" value="118"><a href="https://www.svconline.com/the-wire/d3-technologies-debuts-new-name-disguise-and-explores-future-projection-ldi-2017-410608" rel="noopener" target="_blank">SVC: d3 Technologies Debuts New Name - disguise - and Explores The Future of Projection at LDI 2017</a></li><li id="src-119" value="119"><a href="https://resolume.com/article/62" rel="noopener" target="_blank">Resolume Support: Parameter Animation</a></li><li id="src-120" value="120"><a href="https://www.ableton.com/en/blog/first-apps-with-link-out-now" rel="noopener" target="_blank">Ableton: iOS apps with Link available now</a></li><li id="src-121" value="121"><a href="https://resolume.com/article/63" rel="noopener" target="_blank">Resolume Support: Ableton Link</a></li><li id="src-122" value="122"><a href="https://resolume.com/article/46" rel="noopener" target="_blank">Resolume Support: SMPTE</a></li><li id="src-123" value="123"><a href="https://avnode.net/avnode" rel="noopener" target="_blank">AVnode: AVnode</a></li><li id="src-124" value="124"><a href="https://cultureactioneurope.org/projects/avnode-lpm-2015-2018/" rel="noopener" target="_blank">Culture Action Europe: AVnode | LPM 2015 &gt; 2018</a></li><li id="src-125" value="125"><a href="https://www.audiovisualcity.org/?p=2565" rel="noopener" target="_blank">Audiovisual City: Interview with Mikael Wehner, co-founder of Swedish VJ Union</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, artist, venue or brand named here. Shows, visuals and product names belong to their owners. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 324 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("screen-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sh", "#shows"], ["te", "#tech"], ["to", "#tools"], ["st", "#studios"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the LED wall: content, pixel pitch, type and a dead tile */
+  var wl = $("wall");
+  if (wl) {
+    var cv = $("led"), cx = cv.getContext("2d"), tag = $("w-tag"), wd = $("w-word"), tl = $("w-tile");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var src = "bars", pitch = 3.9, dead = false, t0 = 0, raf = 0, txt = "SCREEN";
+    var BARS = [[192,192,192],[192,192,0],[0,192,192],[0,192,0],[192,0,192],[192,0,0],[0,0,192]];
+    var FONT = document.createElement("canvas"), fx = FONT.getContext("2d");
+    function cell() { return { "10": 16, "6": 11, "3.9": 7, "2.6": 5 }[String(pitch)] || 7; }
+    function glyphs(cols, rows) {
+      FONT.width = cols; FONT.height = rows; fx.clearRect(0, 0, cols, rows);
+      fx.fillStyle = "#fff"; fx.textAlign = "center"; fx.textBaseline = "middle";
+      var size = rows * 0.78; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif";
+      while (fx.measureText(txt).width > cols * 0.92 && size > 4) { size -= 1; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif"; }
+      fx.fillText(txt || " ", cols / 2, rows / 2 + 1);
+      return fx.getImageData(0, 0, cols, rows).data;
+    }
+    function color(x, y, cols, rows, t, g) {
+      if (src === "bars") { var b = BARS[Math.min(6, Math.floor(x / cols * 7))]; return y > rows * 0.78 ? (x < cols / 7 ? [0, 33, 76] : x < cols * 2 / 7 ? [240, 240, 240] : x < cols * 3 / 7 ? [50, 0, 106] : [12, 12, 12]) : b; }
+      if (src === "plasma") { var v = Math.sin(x / 6 + t) + Math.sin(y / 5 - t * 1.3) + Math.sin((x + y) / 9 + t * 0.7); return [128 + 127 * Math.sin(v * 1.6), 128 + 127 * Math.sin(v * 1.6 + 2.1), 128 + 127 * Math.sin(v * 1.6 + 4.2)]; }
+      if (src === "type") { var k = (y * cols + x) * 4, on = g[k + 3] > 90; var h = (x / cols + t * 0.08) % 1; return on ? [255 * Math.abs(Math.sin(h * 6.28)), 224, 232 * Math.abs(Math.cos(h * 3.14))] : [6, 8, 10]; }
+      var on2 = Math.floor(t * 4) % 2 === 0; return on2 ? [150, 154, 158] : [24, 26, 28];
+    }
+    function draw(t) {
+      var W = cv.width, H = cv.height, c = cell(), cols = Math.floor(W / c), rows = Math.floor(H / c);
+      var g = src === "type" ? glyphs(cols, rows) : null;
+      cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
+      var ox = (W - cols * c) / 2, oy = (H - rows * c) / 2, r = c * 0.36;
+      var tileC = Math.max(4, Math.round(cols / 6)), tileR = Math.max(3, Math.round(rows / 4)), tx = Math.floor(cols * 0.58), ty = Math.floor(rows * 0.22);
+      for (var y = 0; y < rows; y++) for (var x = 0; x < cols; x++) {
+        if (dead && x >= tx && x < tx + tileC && y >= ty && y < ty + tileR) continue;
+        var p = color(x, y, cols, rows, t, g);
+        cx.fillStyle = "rgb(" + (p[0] | 0) + "," + (p[1] | 0) + "," + (p[2] | 0) + ")";
+        cx.beginPath(); cx.arc(ox + x * c + c / 2, oy + y * c + c / 2, r, 0, 6.2832); cx.fill();
+      }
+      tag.textContent = "P" + pitch + " · " + cols + " x " + rows + " PIXELS" + (dead ? " · TILE DOWN" : "");
+    }
+    function loop(ts) { draw(ts / 1000); raf = requestAnimationFrame(loop); }
+    function go() {
+      cancelAnimationFrame(raf);
+      if (still || src === "bars") { draw(src === "strobe" ? 0.2 : 1.3); return; }
+      raf = requestAnimationFrame(loop);
+    }
+    function seg(id, fn) {
+      var g = $(id);
+      g.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        [].forEach.call(g.querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        fn(b.getAttribute("data-v")); go();
+      });
+    }
+    seg("w-src", function (v) { src = v; });
+    seg("w-pitch", function (v) { pitch = v; });
+    wd.addEventListener("input", function () { txt = wd.value.toUpperCase().slice(0, 14); src = "type";
+      [].forEach.call($("w-src").querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-v") === "type")); }); go(); });
+    tl.addEventListener("click", function () { dead = !dead; tl.setAttribute("aria-pressed", String(dead)); tl.textContent = dead ? "Swap the tile" : "Drop a tile"; go(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+    document.addEventListener("visibilitychange", function () { if (document.hidden) cancelAnimationFrame(raf); else go(); });
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

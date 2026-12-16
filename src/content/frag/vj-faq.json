@@ -1,0 +1,52 @@
+[
+ {
+  "q": "Who coined the term VJ?",
+  "a": "Merrill Aldighieri and a co-worker at New York's Hurrah club made up 'VJ' and 'Video Jockey' to describe her live projected visuals. She worked there until the club closed in May 1981, a few months before MTV launched.",
+  "section": "vj"
+ },
+ {
+  "q": "What is the difference between an MTV VJ and a club VJ?",
+  "a": "MTV's VJs were hosts who introduced videos and interviewed artists. A club VJ performs moving images live alongside the DJ.",
+  "section": "vj"
+ },
+ {
+  "q": "When was Resolume made?",
+  "a": "Edwin de Koning and Bart van der Ploeg started building it in 1998 in the Netherlands and have worked on it full time since 2002.",
+  "section": "vj"
+ },
+ {
+  "q": "What is a media server?",
+  "a": "Hardware and software for real-time playback and control of video for projectors, LED screens and displays, usually cued from a lighting desk on tour. Examples include Hippotizer, Catalyst, Pandoras Box and disguise.",
+  "section": "vj"
+ },
+ {
+  "q": "How do VJs sync visuals to music?",
+  "a": "With tap tempo and BPM sync, audio analysis of the incoming sound, MIDI, Ableton Link over a network, or SMPTE timecode for fully programmed shows.",
+  "section": "vj"
+ },
+ {
+  "q": "Who makes visuals for big concert tours?",
+  "a": "A creative director, a video designer, a content studio of animators and 3D artists, and media server programmers and operators. Studios include Moment Factory, Silent Partners Studio, 59 Productions, United Visual Artists, Treatment Studio and NorthHouse.",
+  "section": "content"
+ },
+ {
+  "q": "Are Beeple's VJ loops free?",
+  "a": "Beeple's site offers his VJ loops free under Creative Commons, available for commercial and non-commercial work, with audio rights kept by their owners. Resolume has also given away Beeple clip packs.",
+  "section": "content"
+ },
+ {
+  "q": "Why do some shows use real-time content?",
+  "a": "Pre-rendering gets slow at very large sizes and can't follow improvisation. For Phish at Sphere, Moment Factory built real-time visuals in Unreal Engine that an operator played with the band.",
+  "section": "content"
+ },
+ {
+  "q": "Can bought VJ loops be used in a livestream?",
+  "a": "It depends on the license. Resolume's footage license, for example, covers live performances such as concerts and theater shows but not broadcasting, recording or streaming the footage online. This is general information, not legal advice.",
+  "section": "content"
+ },
+ {
+  "q": "What file formats do media servers play?",
+  "a": "disguise's Designer plays QuickTime movies up to 16,384 by 16,384 pixels in DXV, HAP, ProRes, NotchLC or QuickTime Animation.",
+  "section": "content"
+ }
+]

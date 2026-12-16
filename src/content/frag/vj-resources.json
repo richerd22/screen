@@ -1,0 +1,37 @@
+[
+ {
+  "title": "Derivative: About Derivative",
+  "url": "https://derivative.ca/about-derivative",
+  "why": "The TouchDesigner lineage from PRISMS and Houdini, told by its maker."
+ },
+ {
+  "title": "Pioneer DJ Blog: The brief history of audiovisual DJing",
+  "url": "https://blog.pioneerdj.com/?p=4086",
+  "why": "A frank look back at the DVJ decks and why audiovisual DJing stalled."
+ },
+ {
+  "title": "Centre Pompidou: Coldcut, Timber",
+  "url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cBAyjoL",
+  "why": "The museum's record for Timber, held in its New Media collection."
+ },
+ {
+  "title": "Live Design: Peter Nigrini Creates Original Images For Hans Zimmer Live",
+  "url": "https://www.livedesignonline.com/concerts/peter-nigrini-creates-original-images-hans-zimmer-live",
+  "why": "A full content team credit list and gear list for one tour."
+ },
+ {
+  "title": "Unreal Engine: Moment Factory and Phish at Sphere",
+  "url": "https://www.unrealengine.com/en-US/spotlights/moment-factory-redefines-live-concerts-with-real-time-visuals-for-phish-at-sphere",
+  "why": "How real-time content was built to follow a jam band."
+ },
+ {
+  "title": "Resolume: Parameter Animation",
+  "url": "https://resolume.com/article/62",
+  "why": "The plain manual explanation of audio analysis and BPM sync."
+ },
+ {
+  "title": "Disguise Help: The UV map as the content template",
+  "url": "https://help.disguise.one/workflows/3d-modelling/uv-mapping/uv-maps-as-content-templates",
+  "why": "How a screen's UV map becomes the template animators build content on, with a worked example."
+ }
+]

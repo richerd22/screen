@@ -1,0 +1,72 @@
+[
+ {
+  "date": "1659-11",
+  "label": "Huygens has a working magic lantern",
+  "detail": "The Magic Lantern Society dates Christiaan Huygens's working lantern to November 1659.",
+  "source_url": "https://magiclantern.org.uk/history/",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1862-12-24",
+  "label": "Pepper's ghost debuts in London",
+  "detail": "The Royal Polytechnic Institution introduces the plate-glass reflection illusion on Christmas Eve in a staging of Dickens's The Haunted Man.",
+  "source_url": "https://recordsandarchives.westminster.ac.uk/ghosts-and-pantos-at-the-rpi",
+  "era": "Before 1920"
+ },
+ {
+  "date": "1937",
+  "label": "RCA projects television 10 feet wide",
+  "detail": "Harold Law shows a 10-foot CRT-projected image at an IRE meeting.",
+  "source_url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1958",
+  "label": "Eidophor goes into production",
+  "detail": "Gretag begins building the oil-film light-valve projector.",
+  "source_url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from",
+  "era": "1920-1959"
+ },
+ {
+  "date": "1964",
+  "label": "Plasma display invented",
+  "detail": "Bitzer, Slottow and Willson build the plasma panel at the University of Illinois for PLATO.",
+  "source_url": "https://ece.illinois.edu/about/history/hall-of-fame/plasmas",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1987",
+  "label": "Hornbeck's digital micromirror device",
+  "detail": "Larry Hornbeck invents the DMD behind DLP at Texas Instruments.",
+  "source_url": "https://spectrum.ieee.org/chip-hall-of-fame-texas-instruments-digital-micromirror-device",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1989-01",
+  "label": "Epson VPJ-700",
+  "detail": "Epson's first LCD projector, three panels, about 100 lumens.",
+  "source_url": "https://corporate-origin.epson.biz/en/about/history/milestone-products/1989-1-vpj700.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "1997",
+  "label": "U2 PopMart LED wall",
+  "detail": "SACO's 50 by 150 foot LED screen goes on tour.",
+  "source_url": "https://prnewswire.com/news-releases/saco-delivers-innovative-see-through-led-video-screens-for-the-u2-innocence--experience-tour-2015-507096891.html",
+  "era": "1960-1999"
+ },
+ {
+  "date": "2018-01-07",
+  "label": "Samsung The Wall",
+  "detail": "A 146-inch modular MicroLED screen is shown at CES.",
+  "source_url": "https://news.samsung.com/us/samsung-the-wall-microled-146-inch-tv-ces2018",
+  "era": "2000-now"
+ },
+ {
+  "date": "2024-08",
+  "label": "Adele's Munich wall",
+  "detail": "A 4,159.7 square meter temporary outdoor LED screen built from 6,200 tiles.",
+  "source_url": "https://www.svconline.com/proav-today/adele-video-wall-guinness-book-world-records",
+  "era": "2000-now"
+ }
+]

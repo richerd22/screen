@@ -1,0 +1,110 @@
+[
+ {
+  "term": "Camera obscura",
+  "definition": "A darkened room or box where light through a small hole or lens forms an upside-down image of the outside scene; Latin for \"dark room.\"",
+  "section": "history",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/introduction-camera-obscura/"
+ },
+ {
+  "term": "Magic lantern",
+  "definition": "A projector that throws an image painted on a glass slide onto a wall or screen using a lamp and lenses; working by 1659.",
+  "section": "history",
+  "source_url": "https://magiclantern.org.uk/history/"
+ },
+ {
+  "term": "Phantasmagoria",
+  "definition": "A late 18th- and early 19th-century ghost show using hidden lanterns, rear projection, smoke and sound in a darkened room.",
+  "section": "history",
+  "source_url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/magic-lanterns/phantasmagorical-shows"
+ },
+ {
+  "term": "Fantascope",
+  "definition": "Robertson's phantasmagoria lantern, on feet that slid along two rails, with a tube of interchangeable lenses.",
+  "section": "history",
+  "source_url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/magic-lanterns/phantasmagorical-shows"
+ },
+ {
+  "term": "Dissolving views",
+  "definition": "Lantern cross-fades: one scene fades out on one lantern as the next fades in on another.",
+  "section": "history",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8210151/pair-of-baker-dissolving-view-lanterns"
+ },
+ {
+  "term": "Biunial lantern",
+  "definition": "A lantern with two lenses stacked in one wooden box, used for dissolving views; E. G. Wood's went on sale in London in 1857.",
+  "section": "history",
+  "source_url": "https://digitalcommons.bucknell.edu/cinematic/10"
+ },
+ {
+  "term": "Limelight",
+  "definition": "Lantern light from a jet playing on blocks of lime (calcined calcium carbonate); lantern kits shipped with spare limes.",
+  "section": "history",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co4101/triunial-optical-projection-lantern"
+ },
+ {
+  "term": "Carbon arc",
+  "definition": "Projector light source made by an electric arc between two carbon rods, standard for roughly the first 60 years of film.",
+  "section": "history",
+  "source_url": "https://www.eastman.org/blog/carbon-arc-film-projection-and-technicolor"
+ },
+ {
+  "term": "Xenon lamp",
+  "definition": "Projector bulb introduced in the US in 1963 that took over from the carbon arc and was everywhere by the 1970s; a bulb could run about 1,000 hours.",
+  "section": "history",
+  "source_url": "https://www.eastman.org/blog/carbon-arc-film-projection-and-technicolor"
+ },
+ {
+  "term": "Changeover",
+  "definition": "Running two film projectors and switching from one reel to the next during a show.",
+  "section": "history",
+  "source_url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
+ },
+ {
+  "term": "Cinerama",
+  "definition": "A 1952 widescreen system: three cameras, three synchronized projectors and a screen curved through about 146 degrees.",
+  "section": "history",
+  "source_url": "https://www.tcm.com/articles/499714/this-is-cinerama"
+ },
+ {
+  "term": "DCI 2K",
+  "definition": "The Digital Cinema Initiatives minimum resolution of 2048 by 1080 pixels, set in the 2005 specification.",
+  "section": "history",
+  "source_url": "https://spectrum.ieee.org/bits-on-the-big-screen"
+ },
+ {
+  "term": "Overhead projector",
+  "definition": "Lecture-hall projector with a flat glass stage, repurposed as the main instrument of the liquid light show.",
+  "section": "lightshow",
+  "source_url": "https://collectorsweekly.com/articles/?p=69154"
+ },
+ {
+  "term": "Clock crystal",
+  "definition": "The glass cover of a clock face, used as a dish for colored liquids on an overhead projector.",
+  "section": "lightshow",
+  "source_url": "https://collectorsweekly.com/articles/?p=69154"
+ },
+ {
+  "term": "Wet show",
+  "definition": "The liquid part of a light show: colored oil and water dyes in glass dishes on overhead projectors.",
+  "section": "lightshow",
+  "source_url": "https://www.livedesignonline.com/theatre/deja-view-joshua-light-show-back"
+ },
+ {
+  "term": "Lumia",
+  "definition": "Light art of reflected and bent light using mirrors, mylar and motors, named after Thomas Wilfred's color-organ work.",
+  "section": "lightshow",
+  "source_url": "https://nyuskirball.org/?p=227"
+ },
+ {
+  "term": "Color wheel",
+  "definition": "A rotating disc of colored filters in front of a projector or lamp.",
+  "section": "lightshow",
+  "source_url": "https://www.joshualightshow.com/about-classic/joshua-light-show-1967-68"
+ },
+ {
+  "term": "Liquid light show",
+  "definition": "Live projection of moving colored liquids, usually with slides, film and color wheels, played to music.",
+  "section": "lightshow",
+  "source_url": "https://www.moma.org/collection/works/200467"
+ }
+]

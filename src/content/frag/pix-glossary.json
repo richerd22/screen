@@ -1,0 +1,122 @@
+[
+ {
+  "term": "Pixel pitch",
+  "definition": "Distance in millimeters from the center of one pixel to the center of the next; smaller pitch means more pixels per square meter.",
+  "section": "basics",
+  "source_url": "https://www.planar.com/blog/2025/1/14/what-is-pixel-pitch-and-why-does-it-matter"
+ },
+ {
+  "term": "Visual acuity distance",
+  "definition": "Planar's figure for the distance at which a viewer with 20/20 vision stops seeing individual pixels: pitch times 3,438, in millimeters.",
+  "section": "basics",
+  "source_url": "https://www.planar.com/blog/2025/1/14/what-is-pixel-pitch-and-why-does-it-matter"
+ },
+ {
+  "term": "Nit",
+  "definition": "One candela per square meter, the unit of how bright a surface such as an LED wall or TV looks.",
+  "section": "basics",
+  "source_url": "https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html"
+ },
+ {
+  "term": "Lumen",
+  "definition": "The SI unit of luminous flux, the total visible light a source produces; projectors are rated in it.",
+  "section": "basics",
+  "source_url": "https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html"
+ },
+ {
+  "term": "ANSI lumen",
+  "definition": "A projector's light output as defined by the American National Standards Institute, usually about 30 percent of the lumens of the light source inside, by BenQ's figure.",
+  "section": "basics",
+  "source_url": "https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html"
+ },
+ {
+  "term": "Foot-lambert",
+  "definition": "One candela per square foot; cinema's traditional brightness unit, with 14 foot-lamberts equal to 48 nits.",
+  "section": "basics",
+  "source_url": "https://pub.smpte.org/doc/st431-1/20060418-pub/st0431-1-2006.pdf"
+ },
+ {
+  "term": "Additive color",
+  "definition": "Making color by mixing light: red, green and blue in equal amounts read as white.",
+  "section": "basics",
+  "source_url": "https://micro.magnet.fsu.edu/primer/java/scienceopticsu/primarycolors/additiveprimaries"
+ },
+ {
+  "term": "Color gamut",
+  "definition": "The range of colors a display can show; Rec. 709 covers 35.9 percent of visible colors, DCI-P3 53.6 percent and Rec. 2020 75.8 percent by Christie's figures.",
+  "section": "basics",
+  "source_url": "https://christiedigital.com/spotlight/whats-rec-2020"
+ },
+ {
+  "term": "PQ and HLG",
+  "definition": "The two high dynamic range encodings defined in ITU-R BT.2100 in 2016.",
+  "section": "basics",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-0-201607-S!!PDF-E.pdf"
+ },
+ {
+  "term": "Scan ratio",
+  "definition": "How many rows of LED pixels one driver chip controls; a 1:16 panel lights one row in 16 at a time.",
+  "section": "led",
+  "source_url": "https://www.planar.com/blog/2023/4/4/lower-scan-means-higher-performance-for-on-camera-led"
+ },
+ {
+  "term": "PWM (pulse-width modulation)",
+  "definition": "Dimming LEDs by switching them on and off rapidly rather than lowering current, which would shift their color.",
+  "section": "basics",
+  "source_url": "https://www.dxomark.com/flicker-the-display-affliction/"
+ },
+ {
+  "term": "Genlock",
+  "definition": "Locking a device's internal clock to a reference signal so it runs in sync with the rest of the system.",
+  "section": "led",
+  "source_url": "https://www.svconline.com/industry/sync-genlock-and-timing"
+ },
+ {
+  "term": "Receiver card",
+  "definition": "The board inside each LED cabinet that takes its share of data from the processor and drives the diodes.",
+  "section": "led",
+  "source_url": "https://www.daktronics.com/en-us/support/kb/000001749"
+ },
+ {
+  "term": "SMD",
+  "definition": "Surface-mounted device: individual LED chips soldered onto the circuit board one by one.",
+  "section": "led",
+  "source_url": "https://www.avixa.org/explore/articles/chip-on-board"
+ },
+ {
+  "term": "COB",
+  "definition": "Chip on board: many tiny LED chips mounted directly on a single board and sealed under resin or silicone, giving off light from one surface.",
+  "section": "led",
+  "source_url": "https://www.avixa.org/explore/articles/chip-on-board"
+ },
+ {
+  "term": "MicroLED",
+  "definition": "Self-emitting displays built from micrometer-scale LEDs, with no backlight or color filter.",
+  "section": "led",
+  "source_url": "https://news.samsung.com/us/samsung-the-wall-microled-146-inch-tv-ces2018"
+ },
+ {
+  "term": "DMD",
+  "definition": "Digital micromirror device, the Texas Instruments chip at the heart of DLP, with up to two million tilting mirrors.",
+  "section": "basics",
+  "source_url": "https://lemelson.mit.edu/resources/larry-hornbeck"
+ },
+ {
+  "term": "Laser phosphor",
+  "definition": "A projector light source in which blue lasers excite a yellow phosphor wheel to make white light.",
+  "section": "basics",
+  "source_url": "https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and"
+ },
+ {
+  "term": "Moire",
+  "definition": "Rippling interference patterns that appear when a camera sensor's grid cannot resolve an LED wall's pixel grid.",
+  "section": "led",
+  "source_url": "https://theasc.com/blog/shot-craft/moir%C3%A9-and-the-fashion-of-harry-nyquist"
+ },
+ {
+  "term": "Eidophor",
+  "definition": "A Swiss oil-film light-valve projector used from the early 1950s into the 1980s for very large screens.",
+  "section": "basics",
+  "source_url": "https://earlytelevision.org/yanczer_eidophor.html"
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "term": "Diamond Vision",
+  "definition": "Mitsubishi Electric's line of large video displays. The first, at Dodger Stadium in 1980, built each picture element from small color tubes, one per color, each lit by a flood beam rather than a scanning beam.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2012/03/21/getting-the-big-picture/"
+ },
+ {
+  "term": "Jumbotron",
+  "definition": "Sony's name for the giant screen it built for the Tsukuba Expo in 1985, registered as a US trademark in 1989 and now used loosely for any huge arena or stadium screen.",
+  "section": "jumbotron",
+  "source_url": "https://www.merriam-webster.com/dictionary/jumbotron"
+ },
+ {
+  "term": "Flood beam tube",
+  "definition": "The small cathode-ray tube used for one color of one picture element in early Diamond Vision screens, with a flood beam hitting the whole phosphor face at once instead of scanning it.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2012/03/21/getting-the-big-picture/"
+ },
+ {
+  "term": "Center-hung",
+  "definition": "A video board suspended over the middle of the playing surface, usually with faces pointing to each side of the bowl, like the cluster at AT&T Stadium.",
+  "section": "jumbotron",
+  "source_url": "https://www.engadget.com/2009/09/28/dallas-cowboys-hd-scoreboard-makes-the-guinness-book-of-world-re/"
+ },
+ {
+  "term": "Halo board",
+  "definition": "A continuous ring of LED video hung around the bowl, such as the 1,075-foot ring at Mercedes-Benz Stadium in Atlanta.",
+  "section": "jumbotron",
+  "source_url": "https://www.daktronics.com/en-us/markets/sports/major-league-sports-installation/mercedes-benz-stadium"
+ },
+ {
+  "term": "Ribbon board",
+  "definition": "A long, narrow LED strip running along a seating deck, used for scores, stats and sponsor messages.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2014/03/10/jacksonville-jaguars-daktronics-install-largest-led-displays-in-world/"
+ },
+ {
+  "term": "Show control (venue)",
+  "definition": "Software that schedules and plays content across every scoreboard, video board and ribbon in a venue, alongside scoring, timing and stats.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2025/07/02/daktronics-unveils-new-show-control-experience-for-live-events-market/"
+ },
+ {
+  "term": "Kiss cam",
+  "definition": "An in-venue video board segment in which a camera operator finds couples in the crowd and puts them on the big screen, often with music and a sponsor.",
+  "section": "jumbotron",
+  "source_url": "https://www.theringer.com/sports/2019/1/10/18174237/reevaluating-kiss-cams-in-2019"
+ },
+ {
+  "term": "Photosensitive epilepsy",
+  "definition": "Epilepsy in which seizures can be triggered by flashing lights or contrasting light and dark patterns; about 3% of people with epilepsy have it.",
+  "section": "flicker",
+  "source_url": "https://epilepsysociety.org.uk/node/3176"
+ },
+ {
+  "term": "Photoparoxysmal response",
+  "definition": "An abnormal EEG response to flashing light, found in 0.3% to 8% of the general population, many of whom never have a seizure.",
+  "section": "flicker",
+  "source_url": "https://repository.essex.ac.uk/34275/1/Epilepsia%20-%202022%20-%20Fisher%20-%20Visually%20sensitive%20seizures%20An%20updated%20review%20by%20the%20Epilepsy%20Foundation.pdf"
+ },
+ {
+  "term": "General flash",
+  "definition": "In WCAG, a pair of opposing changes in relative luminance of 10% or more where the darker image is below 0.80; more than three in a second over a large area fails.",
+  "section": "flicker",
+  "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+ },
+ {
+  "term": "Red flash",
+  "definition": "Any pair of opposing transitions involving a saturated red, treated as potentially harmful regardless of brightness.",
+  "section": "flicker",
+  "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+ },
+ {
+  "term": "ITU-R BT.1702",
+  "definition": "The ITU's recommendation for reducing photosensitive seizures caused by television, last revised in November 2023.",
+  "section": "flicker",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1702-3-202311-I!!PDF-E.pdf"
+ },
+ {
+  "term": "Temporal light modulation",
+  "definition": "Fluctuation in the amount or color of light over time, the umbrella term for visible flicker, the stroboscopic effect and the phantom array.",
+  "section": "flicker",
+  "source_url": "https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures"
+ },
+ {
+  "term": "Stroboscopic effect",
+  "definition": "Moving objects appearing choppy, stopped or slowed under modulated light, generally from about 80 to 2,000 Hz.",
+  "section": "flicker",
+  "source_url": "https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures"
+ },
+ {
+  "term": "Phantom array",
+  "definition": "A trail of ghost images seen when the eyes sweep past a modulated light, reported up to around 11,000 Hz.",
+  "section": "flicker",
+  "source_url": "https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures"
+ }
+]

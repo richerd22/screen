@@ -1,0 +1,548 @@
+[
+ {
+  "term": "Ableton Link",
+  "definition": "A protocol from Ableton that shares tempo and bar position between apps on a network.",
+  "section": "vj",
+  "source_url": "https://resolume.com/article/63"
+ },
+ {
+  "term": "Additive color",
+  "definition": "Making color by mixing light: red, green and blue in equal amounts read as white.",
+  "section": "basics",
+  "source_url": "https://micro.magnet.fsu.edu/primer/java/scienceopticsu/primarycolors/additiveprimaries"
+ },
+ {
+  "term": "ANSI lumen",
+  "definition": "A projector's light output as defined by the American National Standards Institute, usually about 30 percent of the lumens of the light source inside, by BenQ's figure.",
+  "section": "basics",
+  "source_url": "https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html"
+ },
+ {
+  "term": "Audio analysis",
+  "definition": "Software reading incoming sound to drive visual parameters directly from the music.",
+  "section": "vj",
+  "source_url": "https://resolume.com/article/62"
+ },
+ {
+  "term": "Biunial lantern",
+  "definition": "A lantern with two lenses stacked in one wooden box, used for dissolving views; E. G. Wood's went on sale in London in 1857.",
+  "section": "history",
+  "source_url": "https://digitalcommons.bucknell.edu/cinematic/10"
+ },
+ {
+  "term": "Camera obscura",
+  "definition": "A darkened room or box where light through a small hole or lens forms an upside-down image of the outside scene; Latin for \"dark room.\"",
+  "section": "history",
+  "source_url": "https://blog.scienceandmediamuseum.org.uk/introduction-camera-obscura/"
+ },
+ {
+  "term": "Carbon arc",
+  "definition": "Projector light source made by an electric arc between two carbon rods, standard for roughly the first 60 years of film.",
+  "section": "history",
+  "source_url": "https://www.eastman.org/blog/carbon-arc-film-projection-and-technicolor"
+ },
+ {
+  "term": "CC BY-NC",
+  "definition": "A Creative Commons license requiring credit and permitting only noncommercial use.",
+  "section": "content",
+  "source_url": "https://creativecommons.org/share-your-work/cclicenses/"
+ },
+ {
+  "term": "Center-hung",
+  "definition": "A video board suspended over the middle of the playing surface, usually with faces pointing to each side of the bowl, like the cluster at AT&T Stadium.",
+  "section": "jumbotron",
+  "source_url": "https://www.engadget.com/2009/09/28/dallas-cowboys-hd-scoreboard-makes-the-guinness-book-of-world-re/"
+ },
+ {
+  "term": "Changeover",
+  "definition": "Running two film projectors and switching from one reel to the next during a show.",
+  "section": "history",
+  "source_url": "https://www.asme.org/topics-resources/content/inside-a-projectionists-booth"
+ },
+ {
+  "term": "Cinerama",
+  "definition": "A 1952 widescreen system: three cameras, three synchronized projectors and a screen curved through about 146 degrees.",
+  "section": "history",
+  "source_url": "https://www.tcm.com/articles/499714/this-is-cinerama"
+ },
+ {
+  "term": "Clock crystal",
+  "definition": "The glass cover of a clock face, used as a dish for colored liquids on an overhead projector.",
+  "section": "lightshow",
+  "source_url": "https://collectorsweekly.com/articles/?p=69154"
+ },
+ {
+  "term": "COB",
+  "definition": "Chip on board: many tiny LED chips mounted directly on a single board and sealed under resin or silicone, giving off light from one surface.",
+  "section": "led",
+  "source_url": "https://www.avixa.org/explore/articles/chip-on-board"
+ },
+ {
+  "term": "Color gamut",
+  "definition": "The range of colors a display can show; Rec. 709 covers 35.9 percent of visible colors, DCI-P3 53.6 percent and Rec. 2020 75.8 percent by Christie's figures.",
+  "section": "basics",
+  "source_url": "https://christiedigital.com/spotlight/whats-rec-2020"
+ },
+ {
+  "term": "Color wheel",
+  "definition": "A rotating disc of colored filters in front of a projector or lamp.",
+  "section": "lightshow",
+  "source_url": "https://www.joshualightshow.com/about-classic/joshua-light-show-1967-68"
+ },
+ {
+  "term": "Content template",
+  "definition": "A flat image rendered from a screen's UV map that animators use as the background for building content, sized so its pixels stay square and match the projector or LED density.",
+  "section": "content",
+  "source_url": "https://help.disguise.one/workflows/3d-modelling/uv-mapping/uv-maps-as-content-templates"
+ },
+ {
+  "term": "DCI 2K",
+  "definition": "The Digital Cinema Initiatives minimum resolution of 2048 by 1080 pixels, set in the 2005 specification.",
+  "section": "history",
+  "source_url": "https://spectrum.ieee.org/bits-on-the-big-screen"
+ },
+ {
+  "term": "Delay screen",
+  "definition": "An extra screen placed behind front of house or farther down a festival field so distant crowds can see the stage.",
+  "section": "stage",
+  "source_url": "https://www.festivalinsights.com/2015/10/imag/"
+ },
+ {
+  "term": "Diamond Vision",
+  "definition": "Mitsubishi Electric's line of large video displays. The first, at Dodger Stadium in 1980, built each picture element from small color tubes, one per color, each lit by a flood beam rather than a scanning beam.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2012/03/21/getting-the-big-picture/"
+ },
+ {
+  "term": "Dissolving views",
+  "definition": "Lantern cross-fades: one scene fades out on one lantern as the next fades in on another.",
+  "section": "history",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co8210151/pair-of-baker-dissolving-view-lanterns"
+ },
+ {
+  "term": "DMD",
+  "definition": "Digital micromirror device, the Texas Instruments chip at the heart of DLP, with up to two million tilting mirrors.",
+  "section": "basics",
+  "source_url": "https://lemelson.mit.edu/resources/larry-hornbeck"
+ },
+ {
+  "term": "DXV",
+  "definition": "Resolume's own video codec, used for its clip releases and supported by disguise servers.",
+  "section": "vj",
+  "source_url": "https://resolume.com/"
+ },
+ {
+  "term": "Edge blending",
+  "definition": "Overlapping the images of several projectors and matching brightness and color across the overlap so they read as one picture.",
+  "section": "projection",
+  "source_url": "https://www.benq.com/en-in/business/resource/trends/how-to-make-a-great-seamless-edge-blending.html"
+ },
+ {
+  "term": "Eidophor",
+  "definition": "A Swiss oil-film light-valve projector used from the early 1950s into the 1980s for very large screens.",
+  "section": "basics",
+  "source_url": "https://earlytelevision.org/yanczer_eidophor.html"
+ },
+ {
+  "term": "Exosphere",
+  "definition": "The Sphere's exterior LED skin in Las Vegas, about 580,000 square feet made of roughly 1.2 million LED pucks.",
+  "section": "stage",
+  "source_url": "https://www.installation-international.com/case-studies/las-vegas-sphere-opens-with-u2uv-achtung-baby-live-at-sphere"
+ },
+ {
+  "term": "Fantascope",
+  "definition": "Robertson's phantasmagoria lantern, on feet that slid along two rails, with a tube of interchangeable lenses.",
+  "section": "history",
+  "source_url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/magic-lanterns/phantasmagorical-shows"
+ },
+ {
+  "term": "Flood beam tube",
+  "definition": "The small cathode-ray tube used for one color of one picture element in early Diamond Vision screens, with a flood beam hitting the whole phosphor face at once instead of scanning it.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2012/03/21/getting-the-big-picture/"
+ },
+ {
+  "term": "Foot-lambert",
+  "definition": "One candela per square foot; cinema's traditional brightness unit, with 14 foot-lamberts equal to 48 nits.",
+  "section": "basics",
+  "source_url": "https://pub.smpte.org/doc/st431-1/20060418-pub/st0431-1-2006.pdf"
+ },
+ {
+  "term": "Frame synchronizer",
+  "definition": "Circuitry in a video mixer, such as the Panasonic WJ-MX50's A-bus and B-bus synchronizers, that lines up incoming sources so they can be mixed.",
+  "section": "vj",
+  "source_url": "https://www.manualsdir.com/manuals/652668/panasonic-wj-mx50.html?page=3"
+ },
+ {
+  "term": "Front projection",
+  "definition": "A film background technique that projects onto a highly reflective Scotchlite screen along the camera's own line of sight, so the image never shows on the actors and their shadows stay hidden; used extensively on 2001: A Space Odyssey.",
+  "section": "xr",
+  "source_url": "https://journal.smpte.org/periodicals/Journal%20of%20the%20SMPTE/80/9/4/"
+ },
+ {
+  "term": "General flash",
+  "definition": "In WCAG, a pair of opposing changes in relative luminance of 10% or more where the darker image is below 0.80; more than three in a second over a large area fails.",
+  "section": "flicker",
+  "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+ },
+ {
+  "term": "Genlock",
+  "definition": "Locking a device's internal clock to a reference signal so it runs in sync with the rest of the system.",
+  "section": "led",
+  "source_url": "https://www.svconline.com/industry/sync-genlock-and-timing"
+ },
+ {
+  "term": "Halo board",
+  "definition": "A continuous ring of LED video hung around the bowl, such as the 1,075-foot ring at Mercedes-Benz Stadium in Atlanta.",
+  "section": "jumbotron",
+  "source_url": "https://www.daktronics.com/en-us/markets/sports/major-league-sports-installation/mercedes-benz-stadium"
+ },
+ {
+  "term": "HAP",
+  "definition": "An open source, GPU-accelerated video codec for high-resolution playback, supported natively in VDMX.",
+  "section": "vj",
+  "source_url": "https://vidvox.net/"
+ },
+ {
+  "term": "Holo-Gauze",
+  "definition": "A highly transparent, reflective gauze screen hung in front of a stage so projected images appear to float in the air.",
+  "section": "stage",
+  "source_url": "https://lsionline.com/holo-gauze-helps-create-mega-hologram"
+ },
+ {
+  "term": "Hologauze",
+  "definition": "A lightweight, highly transparent scrim for large hologram effects, released by Holotronica in September 2014.",
+  "section": "vj",
+  "source_url": "https://vdmx.vidvox.net/blog/stuart-warren-hill-holotronica"
+ },
+ {
+  "term": "IMAG",
+  "definition": "Image magnification: live close-up camera shots of performers, and the screens that show them beside the stage or farther back in the crowd.",
+  "section": "stage",
+  "source_url": "https://www.festivalinsights.com/2015/10/imag/"
+ },
+ {
+  "term": "In-camera VFX",
+  "definition": "Shooting real-time rendered backgrounds on an LED wall so the final image is captured in camera without green-screen compositing.",
+  "section": "xr",
+  "source_url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview"
+ },
+ {
+  "term": "Inner frustum",
+  "definition": "The part of an LED volume that matches the tracked camera's field of view and moves with the camera.",
+  "section": "xr",
+  "source_url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview"
+ },
+ {
+  "term": "ISF",
+  "definition": "Interactive Shader Format, a cross-platform format for writing GPU visual generators and effects.",
+  "section": "vj",
+  "source_url": "https://vidvox.net/"
+ },
+ {
+  "term": "ITU-R BT.1702",
+  "definition": "The ITU's recommendation for reducing photosensitive seizures caused by television, last revised in November 2023.",
+  "section": "flicker",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1702-3-202311-I!!PDF-E.pdf"
+ },
+ {
+  "term": "Jumbotron",
+  "definition": "Sony's name for the giant screen it built for the Tsukuba Expo in 1985, registered as a US trademark in 1989 and now used loosely for any huge arena or stadium screen.",
+  "section": "jumbotron",
+  "source_url": "https://www.merriam-webster.com/dictionary/jumbotron"
+ },
+ {
+  "term": "Kiss cam",
+  "definition": "An in-venue video board segment in which a camera operator finds couples in the crowd and puts them on the big screen, often with music and a sponsor.",
+  "section": "jumbotron",
+  "source_url": "https://www.theringer.com/sports/2019/1/10/18174237/reevaluating-kiss-cams-in-2019"
+ },
+ {
+  "term": "Laser phosphor",
+  "definition": "A projector light source in which blue lasers excite a yellow phosphor wheel to make white light.",
+  "section": "basics",
+  "source_url": "https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and"
+ },
+ {
+  "term": "LED volume",
+  "definition": "An LED stage of walls, and often a ceiling, wrapped around a performance space and showing real-time backgrounds for in-camera VFX.",
+  "section": "xr",
+  "source_url": "https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/"
+ },
+ {
+  "term": "Limelight",
+  "definition": "Lantern light from a jet playing on blocks of lime (calcined calcium carbonate); lantern kits shipped with spare limes.",
+  "section": "history",
+  "source_url": "https://collection.sciencemuseumgroup.org.uk/objects/co4101/triunial-optical-projection-lantern"
+ },
+ {
+  "term": "Liquid light show",
+  "definition": "Live projection of moving colored liquids, usually with slides, film and color wheels, played to music.",
+  "section": "lightshow",
+  "source_url": "https://www.moma.org/collection/works/200467"
+ },
+ {
+  "term": "Live cinema",
+  "definition": "Live audiovisual performance of film-like work, as practiced by The Light Surgeons.",
+  "section": "vj",
+  "source_url": "https://lightsurgeons.com/about/"
+ },
+ {
+  "term": "Lumen",
+  "definition": "The SI unit of luminous flux, the total visible light a source produces; projectors are rated in it.",
+  "section": "basics",
+  "source_url": "https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html"
+ },
+ {
+  "term": "Lumia",
+  "definition": "Light art of reflected and bent light using mirrors, mylar and motors, named after Thomas Wilfred's color-organ work.",
+  "section": "lightshow",
+  "source_url": "https://nyuskirball.org/?p=227"
+ },
+ {
+  "term": "Magic lantern",
+  "definition": "A projector that throws an image painted on a glass slide onto a wall or screen using a lamp and lenses; working by 1659.",
+  "section": "history",
+  "source_url": "https://magiclantern.org.uk/history/"
+ },
+ {
+  "term": "Media server",
+  "definition": "Hardware and software used for real-time manipulation and control of video content for projectors, displays, LED screens or fixtures.",
+  "section": "vj",
+  "source_url": "https://ac-et.com/articles/what-is-a-media-server"
+ },
+ {
+  "term": "MicroLED",
+  "definition": "Self-emitting displays built from micrometer-scale LEDs, with no backlight or color filter.",
+  "section": "led",
+  "source_url": "https://news.samsung.com/us/samsung-the-wall-microled-146-inch-tv-ces2018"
+ },
+ {
+  "term": "Moire",
+  "definition": "Rippling interference patterns that appear when a camera sensor's grid cannot resolve an LED wall's pixel grid.",
+  "section": "led",
+  "source_url": "https://theasc.com/blog/shot-craft/moir%C3%A9-and-the-fashion-of-harry-nyquist"
+ },
+ {
+  "term": "Nit",
+  "definition": "One candela per square meter, the unit of how bright a surface such as an LED wall or TV looks.",
+  "section": "basics",
+  "source_url": "https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html"
+ },
+ {
+  "term": "NotchLC",
+  "definition": "A video codec that disguise places between HAP and lossless image sequences for quality and performance.",
+  "section": "content",
+  "source_url": "https://help.disguise.one/designer/getting-started/supported-file-formats"
+ },
+ {
+  "term": "Outer frustum",
+  "definition": "Content on the LED volume outside the camera's view, which surrounds the set with the virtual world and lights it.",
+  "section": "xr",
+  "source_url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview"
+ },
+ {
+  "term": "Overhead projector",
+  "definition": "Lecture-hall projector with a flat glass stage, repurposed as the main instrument of the liquid light show.",
+  "section": "lightshow",
+  "source_url": "https://collectorsweekly.com/articles/?p=69154"
+ },
+ {
+  "term": "Phantasmagoria",
+  "definition": "A late 18th- and early 19th-century ghost show using hidden lanterns, rear projection, smoke and sound in a darkened room.",
+  "section": "history",
+  "source_url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/magic-lanterns/phantasmagorical-shows"
+ },
+ {
+  "term": "Phantom array",
+  "definition": "A trail of ghost images seen when the eyes sweep past a modulated light, reported up to around 11,000 Hz.",
+  "section": "flicker",
+  "source_url": "https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures"
+ },
+ {
+  "term": "Photoparoxysmal response",
+  "definition": "An abnormal EEG response to flashing light, found in 0.3% to 8% of the general population, many of whom never have a seizure.",
+  "section": "flicker",
+  "source_url": "https://repository.essex.ac.uk/34275/1/Epilepsia%20-%202022%20-%20Fisher%20-%20Visually%20sensitive%20seizures%20An%20updated%20review%20by%20the%20Epilepsy%20Foundation.pdf"
+ },
+ {
+  "term": "Photosensitive epilepsy",
+  "definition": "Epilepsy in which seizures can be triggered by flashing lights or contrasting light and dark patterns; about 3% of people with epilepsy have it.",
+  "section": "flicker",
+  "source_url": "https://epilepsysociety.org.uk/node/3176"
+ },
+ {
+  "term": "Pixel pitch",
+  "definition": "Distance in millimeters from the center of one pixel to the center of the next; smaller pitch means more pixels per square meter.",
+  "section": "basics",
+  "source_url": "https://www.planar.com/blog/2025/1/14/what-is-pixel-pitch-and-why-does-it-matter"
+ },
+ {
+  "term": "Point cloud",
+  "definition": "A 3D scan of a surface used to build the virtual model that mapping content is designed against.",
+  "section": "projection",
+  "source_url": "https://christiedigital.com/globalassets/help-center/whitepapers/documents/projection-mapping-primer.pdf"
+ },
+ {
+  "term": "PQ and HLG",
+  "definition": "The two high dynamic range encodings defined in ITU-R BT.2100 in 2016.",
+  "section": "basics",
+  "source_url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-0-201607-S!!PDF-E.pdf"
+ },
+ {
+  "term": "Projection mapping",
+  "definition": "Projection aligned with the contours and features of a building or object instead of a flat screen.",
+  "section": "projection",
+  "source_url": "https://christiedigital.com/spotlight/projection-mapping-101"
+ },
+ {
+  "term": "PWM (pulse-width modulation)",
+  "definition": "Dimming LEDs by switching them on and off rapidly rather than lowering current, which would shift their color.",
+  "section": "basics",
+  "source_url": "https://www.dxomark.com/flicker-the-display-affliction/"
+ },
+ {
+  "term": "Real-time content",
+  "definition": "Visuals generated live by an engine such as Unreal or Notch instead of pre-rendered video files.",
+  "section": "content",
+  "source_url": "https://www.unrealengine.com/en-US/spotlights/moment-factory-redefines-live-concerts-with-real-time-visuals-for-phish-at-sphere"
+ },
+ {
+  "term": "Rear projection",
+  "definition": "A film technique that plays previously shot background footage on a screen behind the actors; Hollywood's main composite method from about 1935 to about 1970.",
+  "section": "xr",
+  "source_url": "https://muse.jhu.edu/journals/cinema_journal/v051/51.2.turnock.pdf"
+ },
+ {
+  "term": "Receiver card",
+  "definition": "The board inside each LED cabinet that takes its share of data from the processor and drives the diodes.",
+  "section": "led",
+  "source_url": "https://www.daktronics.com/en-us/support/kb/000001749"
+ },
+ {
+  "term": "Red flash",
+  "definition": "Any pair of opposing transitions involving a saturated red, treated as potentially harmful regardless of brightness.",
+  "section": "flicker",
+  "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html"
+ },
+ {
+  "term": "Render node",
+  "definition": "A media server unit that generates content in real time, such as the disguise RX used on Hans Zimmer Live.",
+  "section": "content",
+  "source_url": "https://www.livedesignonline.com/concerts/peter-nigrini-creates-original-images-hans-zimmer-live"
+ },
+ {
+  "term": "RenderStream",
+  "definition": "A disguise protocol that lets real-time engines such as Unreal, Unity, TouchDesigner and Notch run under the control of a disguise media server.",
+  "section": "content",
+  "source_url": "https://help.disguise.one/glossary/glossary"
+ },
+ {
+  "term": "Ribbon board",
+  "definition": "A long, narrow LED strip running along a seating deck, used for scores, stats and sponsor messages.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2014/03/10/jacksonville-jaguars-daktronics-install-largest-led-displays-in-world/"
+ },
+ {
+  "term": "Scan rate",
+  "definition": "How many LEDs one driver output lights in turn, given as ratios such as 16:1 or 8:1.",
+  "section": "xr",
+  "source_url": "https://roevisual.com/en/knowledge-and-support/thesaurus-led-technology-for-virtual-production-xr-film"
+ },
+ {
+  "term": "Scan ratio",
+  "definition": "How many rows of LED pixels one driver chip controls; a 1:16 panel lights one row in 16 at a time.",
+  "section": "led",
+  "source_url": "https://www.planar.com/blog/2023/4/4/lower-scan-means-higher-performance-for-on-camera-led"
+ },
+ {
+  "term": "Shader Lamps",
+  "definition": "A 2001 research approach that uses projectors to change the apparent color, texture and material of neutral physical objects.",
+  "section": "projection",
+  "source_url": "https://diglib.eg.org/handle/10.2312/EGWR.EGWR01.089-101"
+ },
+ {
+  "term": "Show control (venue)",
+  "definition": "Software that schedules and plays content across every scoreboard, video board and ribbon in a venue, alongside scoring, timing and stats.",
+  "section": "jumbotron",
+  "source_url": "https://www.sportsvideo.org/2025/07/02/daktronics-unveils-new-show-control-experience-for-live-events-market/"
+ },
+ {
+  "term": "SMD",
+  "definition": "Surface-mounted device: individual LED chips soldered onto the circuit board one by one.",
+  "section": "led",
+  "source_url": "https://www.avixa.org/explore/articles/chip-on-board"
+ },
+ {
+  "term": "SMPTE timecode",
+  "definition": "A clock signal, arriving as audio, that Resolume Arena can use to lock a clip's playhead to a track.",
+  "section": "vj",
+  "source_url": "https://resolume.com/article/46"
+ },
+ {
+  "term": "Sockpuppet",
+  "definition": "A disguise feature that treats media server layers as lighting fixture personalities, so a lighting desk can control them.",
+  "section": "content",
+  "source_url": "https://www.disguise.one/en/insights/blog/three-creative-programming-essentials-for-large-scale-concerts"
+ },
+ {
+  "term": "Stroboscopic effect",
+  "definition": "Moving objects appearing choppy, stopped or slowed under modulated light, generally from about 80 to 2,000 Hz.",
+  "section": "flicker",
+  "source_url": "https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures"
+ },
+ {
+  "term": "Tap tempo",
+  "definition": "Setting a BPM by tapping a button so transitions and effects land on the beat, as on the Edirol V-4.",
+  "section": "vj",
+  "source_url": "https://www.videomaker.com/article/9990-video-mixer-review-edirol-v-4/"
+ },
+ {
+  "term": "Temporal light modulation",
+  "definition": "Fluctuation in the amount or color of light over time, the umbrella term for visible flicker, the stroboscopic effect and the phantom array.",
+  "section": "flicker",
+  "source_url": "https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures"
+ },
+ {
+  "term": "Visual acuity distance",
+  "definition": "Planar's figure for the distance at which a viewer with 20/20 vision stops seeing individual pixels: pitch times 3,438, in millimeters.",
+  "section": "basics",
+  "source_url": "https://www.planar.com/blog/2025/1/14/what-is-pixel-pitch-and-why-does-it-matter"
+ },
+ {
+  "term": "VJ (club)",
+  "definition": "A video jockey who performs images live alongside a DJ; the word was coined at New York's Hurrah club by Merrill Aldighieri and a co-worker.",
+  "section": "vj",
+  "source_url": "https://www.howlarts.org/howl-happening/merrill-aldighieris-video-from-the-vj-diaries-premiere-party/"
+ },
+ {
+  "term": "VJ (television)",
+  "definition": "MTV's on-air hosts, who introduced videos and interviewed artists.",
+  "section": "vj",
+  "source_url": "https://www.aarp.org/entertainment/television/info-2021/original-mtv-vjs.html"
+ },
+ {
+  "term": "Warping",
+  "definition": "Reshaping a projected image so it lines up with an irregular surface.",
+  "section": "projection",
+  "source_url": "https://christiedigital.com/projection-mapping"
+ },
+ {
+  "term": "Wet show",
+  "definition": "The liquid part of a light show: colored oil and water dyes in glass dishes on overhead projectors.",
+  "section": "lightshow",
+  "source_url": "https://www.livedesignonline.com/theatre/deja-view-joshua-light-show-back"
+ },
+ {
+  "term": "Xenon lamp",
+  "definition": "Projector bulb introduced in the US in 1963 that took over from the carbon arc and was everywhere by the 1970s; a bulb could run about 1,000 hours.",
+  "section": "history",
+  "source_url": "https://www.eastman.org/blog/carbon-arc-film-projection-and-technicolor"
+ },
+ {
+  "term": "XR (extended reality)",
+  "definition": "A stage setup combining augmented, mixed and virtual reality around a performer on an LED stage with tracked cameras.",
+  "section": "xr",
+  "source_url": "https://www.disguise.one/en/xr/"
+ }
+]

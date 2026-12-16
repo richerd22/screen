@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flicker, strobes and safety | The Screen</title><meta name="description" content="About 3 in 100 people with epilepsy can have seizures set off by flashing light or high-contrast patterns, most often at flash rates from a few per second into the 20s. Broadcasters and web standards cap flashing at three per second over large parts of the screen, and UK event safety guidance for st"><link rel="canonical" href="https://screen.cold.fyi/flicker/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050608"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Flicker, strobes and safety | The Screen"><meta property="og:description" content="About 3 in 100 people with epilepsy can have seizures set off by flashing light or high-contrast patterns, most often at flash rates from a few per second into the 20s. Broadcasters and web standards cap flashing at three per second over large parts of the screen, and UK event safety guidance for st"><meta property="og:url" content="https://screen.cold.fyi/flicker/">
+<meta property="og:image" content="https://screen.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('screen-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Flicker, strobes and safety", "description": "About 3 in 100 people with epilepsy can have seizures set off by flashing light or high-contrast patterns, most often at flash rates from a few per second into the 20s. Broadcasters and web standards cap flashing at three per second over large parts of the screen, and UK event safety guidance for st", "url": "https://screen.cold.fyi/flicker/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://screen.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Screen: how screens and show visuals work", "url": "https://screen.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Screen", "item": "https://screen.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "Flicker, strobes and safety", "item": "https://screen.cold.fyi/flicker/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can flashing lights cause seizures?", "acceptedAnswer": {"@type": "Answer", "text": "In people with photosensitive epilepsy, yes. About 3% of people with epilepsy have it, and flash rates from about 5 to 30 per second are the most likely triggers, according to the Epilepsy Foundation. This is general information, not medical advice."}}, {"@type": "Question", "name": "What is the three-flash rule?", "acceptedAnswer": {"@type": "Answer", "text": "Broadcast guidance and the web's WCAG 2.3.1 both say content should not flash more than three times in any one second over a large part of the screen. Saturated red flashes are treated as harmful whatever their brightness."}}, {"@type": "Question", "name": "What should someone do if a strobe starts without warning?", "acceptedAnswer": {"@type": "Answer", "text": "Epilepsy charities advise covering one eye completely with a hand and turning away or leaving. Just shutting the eyes can create a flicker of its own. This is general information, not medical advice."}}, {"@type": "Question", "name": "Do blue light glasses prevent eye strain?", "acceptedAnswer": {"@type": "Answer", "text": "A 2023 Cochrane review of 17 trials found blue-light filtering lenses may not reduce eye strain from computer use. Evidence on sleep was mixed and there was none on long-term eye health."}}]}</script><style>@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-display-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Silkscreen';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/silkscreen-latin-400-normal.woff2) format('woff2')}/* The Screen: a black LED wall at full brightness - SMPTE bar colors as accents, Big Shoulders Display (stadium scoreboard lettering) and Silkscreen pixel type. The hub's instrument is a wall you drive. */
+:root{
+  color-scheme:dark;
+  --bg:#050608; --paper:#0d1014; --paper2:#161a20; --ink:#eef2f5; --muted:#98a2ad; --line:rgba(238,242,245,.13); --beam:#00e0e8; --beam-ink:#02161a; --red:#ff2bd6; --blue:#f5e400; --link:#5ff0f5; --hl:#06343a; --case:#020304; --case2:#0a0c10; --etch:#a9b3be; --glow:rgba(0,224,232,0);
+  --f-display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:800 clamp(3.4rem,11vw,7.6rem)/.86 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.wall{max-width:36rem;width:100%;margin:0 auto}
+.wfr{position:relative;background:#000;border:10px solid #15181d;border-radius:4px;box-shadow:0 0 0 1px #262b33,0 30px 60px rgba(0,0,0,.5);line-height:0}
+#led{display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated}
+.wtag{position:absolute;right:.5rem;bottom:-1.9rem;font:400 .62rem/1 "Silkscreen",var(--f-mono);letter-spacing:.06em;color:var(--muted)}
+.wctl{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:center;margin-top:2.6rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.seg button,.tile{font:400 .66rem/1 "Silkscreen",var(--f-mono);letter-spacing:.04em;background:var(--paper2);color:var(--ink);border:0;border-right:1px solid var(--line);padding:.7rem .62rem;cursor:pointer;min-height:2.6rem}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--beam);color:var(--beam-ink)}
+.tile{border:1px solid var(--line);border-radius:3px}.tile[aria-pressed=true]{background:var(--red);color:#fff}
+.wctl input{width:9.5rem;font:400 .74rem/1 "Silkscreen",var(--f-mono);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.7rem .6rem;text-align:center;text-transform:uppercase;min-height:2.6rem}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:800 3.6em/.8 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:800 1.6rem/1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:800 1.2rem/1.1 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:800 clamp(1.8rem,4.6vw,3rem)/1 var(--f-display);text-transform:uppercase;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:800 1.35rem/1.1 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(90deg,#c0c0c0 0 14.28%,#c0c000 0 28.57%,#00c0c0 0 42.85%,#00c000 0 57.14%,#c000c0 0 71.42%,#c00000 0 85.71%,#0000c0 0);background-repeat:no-repeat;background-size:100% 10px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Screen</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Cue list</p><ol><li><a href="/basics/"><span class="tn">01</span><span class="tt">How a screen makes light</span><span class="td">12 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">Magic lanterns to the movie screen</span><span class="td">9 min</span></a></li><li><a href="/lightshow/"><span class="tn">03</span><span class="tt">The liquid light show</span><span class="td">14 min</span></a></li><li><a href="/vj/"><span class="tn">04</span><span class="tt">VJs and the software</span><span class="td">11 min</span></a></li><li><a href="/content/"><span class="tn">05</span><span class="tt">Who makes the visuals</span><span class="td">10 min</span></a></li><li><a href="/stage/"><span class="tn">06</span><span class="tt">Screens on tour</span><span class="td">9 min</span></a></li><li><a href="/projection/"><span class="tn">07</span><span class="tt">Projection mapping</span><span class="td">9 min</span></a></li><li><a href="/led/"><span class="tn">08</span><span class="tt">LED walls</span><span class="td">9 min</span></a></li><li><a href="/xr/"><span class="tn">09</span><span class="tt">Virtual production and XR stages</span><span class="td">10 min</span></a></li><li><a href="/jumbotron/"><span class="tn">10</span><span class="tt">The Jumbotron and the stadium screen</span><span class="td">10 min</span></a></li><li><a href="/flicker/" aria-current=page class=on><span class="tn">11</span><span class="tt">Flicker, strobes and safety</span><span class="td">10 min</span></a></li><li><a href="/shows/"><span class="tn">DB</span><span class="tt">Screen moments</span><span class="td"></span></a></li><li><a href="/tech/"><span class="tn">DB</span><span class="tt">Screen technologies</span><span class="td"></span></a></li><li><a href="/tools/"><span class="tn">DB</span><span class="tt">VJ tools</span><span class="td"></span></a></li><li><a href="/studios/"><span class="tn">DB</span><span class="tt">Visual studios</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">11</span> · about 10 min · updated December 2026</p>
+<h1>Flicker, strobes and safety</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#what-is-photosensitive-epilepsy">What is photosensitive epilepsy?</a></li><li><a href="#what-flash-rates-are-most-likely-to-trigger-a-seizure">What flash rates are most likely to trigger a seizure?</a></li><li><a href="#what-happened-with-the-pok-mon-episode-in-1997">What happened with the Pokémon episode in 1997?</a></li><li><a href="#what-are-the-broadcast-rules-on-flashing-images">What are the broadcast rules on flashing images?</a></li><li><a href="#what-is-the-wcag-three-flashes-rule">What is the WCAG three-flashes rule?</a></li><li><a href="#can-strobe-lights-at-concerts-and-festivals-cause-seizures">Can strobe lights at concerts and festivals cause seizures?</a></li><li><a href="#why-do-some-people-get-headaches-from-led-flicker">Why do some people get headaches from LED flicker?</a></li><li><a href="#why-do-led-walls-flicker-on-camera">Why do LED walls flicker on camera?</a></li><li><a href="#do-blue-light-glasses-work">Do blue light glasses work?</a></li><li><a href="#how-bright-is-too-bright-for-a-big-screen-at-night">How bright is too bright for a big screen at night?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> About 3 in 100 people with epilepsy can have seizures set off by flashing light or high-contrast patterns, most often at flash rates from a few per second into the 20s.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-299" data-n="299">299</a></sup> Broadcasters and web standards cap flashing at three per second over large parts of the screen, and UK event safety guidance for strobes is four.<sup class="fn"><a href="#src-300" data-n="300">300</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-301" data-n="301">301</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-302" data-n="302">302</a></sup> Invisible LED flicker, blue light and nighttime brightness are separate questions with their own, weaker evidence.</p>
+<h3 id="what-is-photosensitive-epilepsy">What is photosensitive epilepsy?<a class="anchor" href="#what-is-photosensitive-epilepsy" aria-label="Link to this">#</a></h3>
+<p><em>This chapter is general information drawn from medical and regulatory bodies, not medical advice.</em></p>
+<p>It is epilepsy in which seizures can be triggered by flashing lights or by contrasting light and dark patterns.<sup class="fn"><a href="#src-299" data-n="299">299</a></sup> The Epilepsy Foundation and the Epilepsy Society both put it at about 3% of people with epilepsy; Epilepsy Action gives 3 to 5 in 100, and about 1 in 4,000 people overall.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-299" data-n="299">299</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-303" data-n="303">303</a></sup> It is most common in children and teenagers: the Epilepsy Society says most people who develop it are between 7 and 19, and Epilepsy Action reports about twice as many females as males.<sup class="fn"><a href="#src-299" data-n="299">299</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-303" data-n="303">303</a></sup> The Epilepsy Foundation finds relatively few new cases by the mid-20s.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup></p>
+<p>Doctors look for it with an EEG during photic stimulation, a strobe flashed in front of the eyes.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup> A wider group shows an abnormal EEG response to light without ever having seizures: the Epilepsy Foundation's 2022 review puts that photoparoxysmal response at 0.3% to 8% of the general population.<sup class="fn"><a href="#src-304" data-n="304">304</a></sup> Plenty of people bothered by light get headaches, nausea or dizziness without having epilepsy at all.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup></p>
+<h3 id="what-flash-rates-are-most-likely-to-trigger-a-seizure">What flash rates are most likely to trigger a seizure?<a class="anchor" href="#what-flash-rates-are-most-likely-to-trigger-a-seizure" aria-label="Link to this">#</a></h3>
+<p>Each health body draws the band a little differently.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Most likely range</th>
+<th>Wider range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epilepsy Foundation</td>
+<td>5 to 30 flashes per second<sup class="fn"><a href="#src-298" data-n="298">298</a></sup></td>
+<td>Varies by person</td>
+</tr>
+<tr>
+<td>Epilepsy Society</td>
+<td>16 to 25 Hz<sup class="fn"><a href="#src-299" data-n="299">299</a></sup></td>
+<td>3 to 30 Hz common, some up to 60 Hz</td>
+</tr>
+<tr>
+<td>Epilepsy Action</td>
+<td>10 to 25 Hz<sup class="fn"><a href="#src-303" data-n="303">303</a></sup></td>
+<td>3 to 60 Hz</td>
+</tr>
+<tr>
+<td>Epilepsy Foundation review, 2022</td>
+<td>15 to 20 Hz<sup class="fn"><a href="#src-304" data-n="304">304</a></sup></td>
+<td>3 to 60 Hz (2005 expert panel)</td>
+</tr>
+</tbody>
+</table>
+<p>Rate is only one dial. Brightness, contrast with the surroundings, viewing distance, the color of the light and whether the eyes are open all matter.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup> Epilepsy Action adds that risk rises when the light is very bright, fills at least 10% of the visual field or lasts at least half a second, and singles out strong color changes, especially red to blue.<sup class="fn"><a href="#src-303" data-n="303">303</a></sup> High-contrast stripes, sunlight flickering through trees or off water, and video games can all do it too.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup></p>
+<h3 id="what-happened-with-the-pok-mon-episode-in-1997">What happened with the Pokémon episode in 1997?<a class="anchor" href="#what-happened-with-the-pok-mon-episode-in-1997" aria-label="Link to this">#</a></h3>
+<p>On the evening of December 16, 1997, episode 38 of the Pokémon cartoon aired in Japan, and hundreds of viewers, mostly children, were taken to the hospital.<sup class="fn"><a href="#src-305" data-n="305">305</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-306" data-n="306">306</a></sup> About 4.6 million households were watching.<sup class="fn"><a href="#src-306" data-n="306">306</a></sup> Neuroscience for Kids, at the University of Washington, counts 685 children carried by ambulance, 310 boys and 375 girls, with more than 150 admitted and two kept over two weeks.<sup class="fn"><a href="#src-305" data-n="305">305</a></sup> The South China Morning Post reported more than 520 the next day and a count that later rose to almost 700.<sup class="fn"><a href="#src-306" data-n="306">306</a></sup></p>
+<p>Accounts of the trigger differ. The University of Washington summary describes a rocket explosion that flashed red and blue about 12 times a second, followed by about five seconds of flashing from Pikachu's eyes.<sup class="fn"><a href="#src-305" data-n="305">305</a></sup> The Epilepsy Foundation's review points to "the red-blue flash sequences of the rocket-launch segment," while the Post's retelling blames Pikachu's "Thunderbolt attack."<sup class="fn"><a href="#src-304" data-n="304">304</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-306" data-n="306">306</a></sup> Most of the children who had seizures had no idea they were sensitive to light.<sup class="fn"><a href="#src-304" data-n="304">304</a></sup></p>
+<h3 id="what-are-the-broadcast-rules-on-flashing-images">What are the broadcast rules on flashing images?<a class="anchor" href="#what-are-the-broadcast-rules-on-flashing-images" aria-label="Link to this">#</a></h3>
+<p>In the UK they predate Pokémon. The Independent Television Commission first issued its guidance on flashing images and regular patterns in November 1994 and revised it in 1999 and 2001; Ofcom re-issued it on July 25, 2005.<sup class="fn"><a href="#src-307" data-n="307">307</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-308" data-n="308">308</a></sup> A harmful flash is a pair of opposing brightness changes of 20 candelas per square meter or more where the darker image is below 160; more than three such flashes in any one second over more than a quarter of the screen are not allowed; and any transition to or from saturated red counts regardless of brightness.<sup class="fn"><a href="#src-307" data-n="307">307</a></sup> Stripes are covered too, once a pattern has more than five light-dark pairs.<sup class="fn"><a href="#src-307" data-n="307">307</a></sup> Even compliant flashing that runs longer than five seconds may still be a risk.<sup class="fn"><a href="#src-307" data-n="307">307</a></sup></p>
+<p>Ofcom's guidance opens bluntly: "Flashing images and/or patterns can cause seizures in people with photosensitive epilepsy."<sup class="fn"><a href="#src-308" data-n="308">308</a></sup> A warning before a program is not a substitute for meeting the guidelines unless it is editorially justified.<sup class="fn"><a href="#src-308" data-n="308">308</a></sup> Its reading list starts with Graham Harding and Peter Jeavons' 1994 book Photosensitive Epilepsy, and Harding's name is on the Harding FPA flash and pattern analyzer, which the W3C lists among testing resources.<sup class="fn"><a href="#src-308" data-n="308">308</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-301" data-n="301">301</a></sup> In 2007 Ofcom found the BBC in breach of its code after three BBC One news bulletins on June 4 and 6 showed an animation of the London 2012 logo; one 45-frame sequence, about two seconds, had "an excessive number of 'flashes'."<sup class="fn"><a href="#src-309" data-n="309">309</a></sup></p>
+<p>The international version is ITU-R BT.1702, "Guidance for the reduction of photosensitive epileptic seizures caused by television," revised in 2018, 2019 and November 2023.<sup class="fn"><a href="#src-300" data-n="300">300</a></sup> It keeps the same three-flash, 25%, 20-candela and saturated-red rules, adds a contrast limit for HDR above 160 candelas, and notes that a darker room, a bigger or brighter screen or a closer seat can all raise the risk.<sup class="fn"><a href="#src-300" data-n="300">300</a></sup> It is written for "normal domestic viewing conditions," and suggests watching in a well-lit room from at least two meters away.<sup class="fn"><a href="#src-300" data-n="300">300</a></sup></p>
+<h3 id="what-is-the-wcag-three-flashes-rule">What is the WCAG three-flashes rule?<a class="anchor" href="#what-is-the-wcag-three-flashes-rule" aria-label="Link to this">#</a></h3>
+<p>The web's version is Success Criterion 2.3.1 of the W3C's Web Content Accessibility Guidelines, at Level A.<sup class="fn"><a href="#src-301" data-n="301">301</a></sup> Nothing on a page may flash more than three times in any one second, unless the flashing stays below the general and red flash thresholds.<sup class="fn"><a href="#src-301" data-n="301">301</a></sup> The flashing area may total no more than 0.006 steradians within any 10-degree field of view, which the W3C approximates as a 341 by 256 pixel rectangle on a 1024 by 768 screen.<sup class="fn"><a href="#src-301" data-n="301">301</a></sup> The 20-candela figure comes straight from ITU-R BT.1702.<sup class="fn"><a href="#src-301" data-n="301">301</a></sup></p>
+<p>None of these numbers was written for a 60-foot LED wall. The closest live-event rule is the UK Health and Safety Executive's event safety guide, and it counts strobes, not pixels: four flashes a second or fewer, counting every light in direct view together, with several strobes synchronized and a warning at the entrance or in the program.<sup class="fn"><a href="#src-302" data-n="302">302</a></sup> Even at that rate the guide estimates about 5% of flicker-sensitive people are at risk.<sup class="fn"><a href="#src-302" data-n="302">302</a></sup></p>
+<h3 id="can-strobe-lights-at-concerts-and-festivals-cause-seizures">Can strobe lights at concerts and festivals cause seizures?<a class="anchor" href="#can-strobe-lights-at-concerts-and-festivals-cause-seizures" aria-label="Link to this">#</a></h3>
+<p>Yes, and both the Epilepsy Foundation and Epilepsy Action list strobes at concerts and clubs among known triggers.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-303" data-n="303">303</a></sup> A Dutch study of 28 electronic dance music festivals in 2015, covering 400,343 visitors, recorded 39 seizures: 30 at nighttime events, where strobes are used, and nine by day.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup> The authors put the nighttime risk at 3.5 times the daytime risk, while stressing that an observational study cannot prove cause and that the count is probably low.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup> Ecstasy use was more common at night, but the researchers concluded the drug alone does not explain the gap.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup></p>
+<p>Their advice to organizers was to warn audiences; their advice to people with photosensitive epilepsy was to skip these events or take precautions: get enough sleep, avoid drugs, stay back from the stage and leave quickly at the first sign of an aura.<sup class="fn"><a href="#src-310" data-n="310">310</a></sup> Epilepsy Action notes that concerts sometimes warn about strobe lighting but not always, and suggests asking the organizers before the show.<sup class="fn"><a href="#src-303" data-n="303">303</a></sup></p>
+<p>On rates, the Epilepsy Society cites the Health and Safety Executive's four-per-second ceiling for strobes in clubs and public performances, and Epilepsy Ireland gives the same figure for public events.<sup class="fn"><a href="#src-299" data-n="299">299</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-311" data-n="311">311</a></sup> The Epilepsy Foundation's advisory board recommends fire alarm strobes stay under two flashes per second.<sup class="fn"><a href="#src-298" data-n="298">298</a></sup> If a strobe starts without warning, the health bodies give the same advice: cover one eye completely with a hand and turn away or leave, and do not just shut the eyes, which can create a flicker effect of its own.<sup class="fn"><a href="#src-299" data-n="299">299</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-303" data-n="303">303</a></sup> For how strobes and lasers sit in a show rig, see https://beam.cold.fyi/.</p>
+<h3 id="why-do-some-people-get-headaches-from-led-flicker">Why do some people get headaches from LED flicker?<a class="anchor" href="#why-do-some-people-get-headaches-from-led-flicker" aria-label="Link to this">#</a></h3>
+<p>Because light can flicker faster than anyone can see and still register in the eye and brain. LED fixtures and video tiles are often dimmed with pulse-width modulation, switching the current fully on and off, and the result is temporal light modulation.<sup class="fn"><a href="#src-312" data-n="312">312</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-17" data-n="17">17</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-313" data-n="313">313</a></sup> A 2023 review from the Pacific Northwest National Laboratory sorts the effects by speed: visible flicker typically from about 3 to 90 Hz, with peak sensitivity near 10 to 15 Hz; the stroboscopic effect, which makes moving things look choppy, from about 80 to 2,000 Hz; and the phantom array, a ghost trail seen when the eyes sweep across a light, from about 80 Hz up to around 11,000 Hz.<sup class="fn"><a href="#src-313" data-n="313">313</a></sup></p>
+<p>The headache evidence goes back to fluorescent tubes. Arnold Wilkins of the University of Essex describes a London office study in which headaches and eye strain halved once the tubes' 100-per-second flicker was removed.<sup class="fn"><a href="#src-314" data-n="314">314</a></sup> In one survey cited by the PNNL review, 45% of people with migraine named flickering light as a trigger, against 6% of controls.<sup class="fn"><a href="#src-313" data-n="313">313</a></sup> France's health agency ANSES said in 2019 that children, teenagers and workers may be more susceptible to the headaches and visual fatigue linked to LED flicker, and recommended keeping modulation to a minimum in all light sources.<sup class="fn"><a href="#src-315" data-n="315">315</a></sup></p>
+<p>The IEEE published recommended practice 1789 in 2015 on LED current modulation "for mitigating health risks to viewers"; its low-risk rule of thumb allows a maximum percent flicker of 0.08 times the frequency, so 10% at 120 Hz.<sup class="fn"><a href="#src-312" data-n="312">312</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-316" data-n="316">316</a></sup> The IEEE moved the standard to inactive status on March 26, 2026.<sup class="fn"><a href="#src-312" data-n="312">312</a></sup> The Epilepsy Foundation's review says it is still unknown whether LEDs provoke seizures beyond the effect of any bright flash.<sup class="fn"><a href="#src-304" data-n="304">304</a></sup></p>
+<h3 id="why-do-led-walls-flicker-on-camera">Why do LED walls flicker on camera?<a class="anchor" href="#why-do-led-walls-flicker-on-camera" aria-label="Link to this">#</a></h3>
+<p>Because the camera's shutter catches the wall's pulses that eyes blend together. LED driver chips run pulse-width modulation for several lines of pixels each, and the number of lines one chip handles is the scan ratio.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> On dark content one part of a camera sensor may catch four pulses while another catches three, and the picture shows dark bands.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> A lower scan ratio leaves time for a higher refresh rate and more PWM bits; Planar moved its camera-grade CarbonLight CLI VX 1.9 to 1:8 scan and raised it to 1,500 nits.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> The tile side lives in <a href="/led/">the LED chapter</a>.</p>
+<h3 id="do-blue-light-glasses-work">Do blue light glasses work?<a class="anchor" href="#do-blue-light-glasses-work" aria-label="Link to this">#</a></h3>
+<p>For eye strain at a computer, the best evidence says probably not. A Cochrane review published on August 18, 2023, reviewed 17 randomized trials and found that blue-light filtering lenses "may not attenuate symptoms of eye strain with computer use" over short follow-up.<sup class="fn"><a href="#src-317" data-n="317">317</a></sup> Results for sleep split down the middle, three trials better and three no different, and none of the trials looked at macular health.<sup class="fn"><a href="#src-317" data-n="317">317</a></sup></p>
+<p>ANSES draws a different line. Its 2019 opinion found that acute exposure to blue light has short-term phototoxic effects and chronic exposure raises the risk of age-related macular degeneration, that warm white household LEDs carry low risk, and that even dim blue light in the evening disrupts sleep and body rhythms.<sup class="fn"><a href="#src-315" data-n="315">315</a></sup> It called for performance standards for protective eyewear, noting that their effectiveness varies and their benefit for sleep is unproven.<sup class="fn"><a href="#src-315" data-n="315">315</a></sup></p>
+<h3 id="how-bright-is-too-bright-for-a-big-screen-at-night">How bright is too bright for a big screen at night?<a class="anchor" href="#how-bright-is-too-bright-for-a-big-screen-at-night" aria-label="Link to this">#</a></h3>
+<p>Planning rules answer in candelas per square meter, or nits. Victoria, Australia, allows its larger class of illuminated advertising signs up to 6,000 nits by day, 700 at dawn and dusk, and 150 to 350 at night depending on how bright the district is, with light sensors that adjust to ambient light and image changes of a tenth of a second or less.<sup class="fn"><a href="#src-318" data-n="318">318</a></sup> DarkSky International's guidance is stricter: night maximums from 20 nits in rural zones to 160 in the brightest urban ones, screens off after 11 p.m., or 30 minutes after closing for a business's own sign if that is later, and setbacks of more than a mile from observatories and natural areas where warranted.<sup class="fn"><a href="#src-319" data-n="319">319</a></sup> For DarkSky the metric that matters is the light leaving the screen, not the light falling on the ground.<sup class="fn"><a href="#src-319" data-n="319">319</a></sup> Daktronics, measuring the other way, puts an example digital billboard at about 0.3 foot-candles from 250 feet, against 0.5 to 3.0 for streetlights.<sup class="fn"><a href="#src-320" data-n="320">320</a></sup></p>
+<p>For scale, that camera-grade Planar panel runs at 1,500 nits.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> LED light sources are assessed for eye safety under IEC 62471, which sorts lamps from an exempt group up to high-risk Risk Group 3 and pays close attention to the blue peak of white LEDs around 450 to 480 nanometers.<sup class="fn"><a href="#src-321" data-n="321">321</a></sup> The International Commission on Non-Ionizing Radiation Protection's 2020 review of LEDs found that blue and white LEDs can potentially damage retinal cells under high irradiance and long exposure, but that acute retinal damage from typical exposure has not been demonstrated; the only clear acute effects it found came from temporal light modulation.<sup class="fn"><a href="#src-322" data-n="322">322</a></sup> ANSES has also tied night lighting to higher mortality and lower diversity in animal and plant species and asked for tighter rules on light pollution.<sup class="fn"><a href="#src-315" data-n="315">315</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>Can flashing lights cause seizures?</dt><dd>In people with photosensitive epilepsy, yes. About 3% of people with epilepsy have it, and flash rates from about 5 to 30 per second are the most likely triggers, according to the Epilepsy Foundation. This is general information, not medical advice.</dd><dt>What is the three-flash rule?</dt><dd>Broadcast guidance and the web&#x27;s WCAG 2.3.1 both say content should not flash more than three times in any one second over a large part of the screen. Saturated red flashes are treated as harmful whatever their brightness.</dd><dt>What should someone do if a strobe starts without warning?</dt><dd>Epilepsy charities advise covering one eye completely with a hand and turning away or leaving. Just shutting the eyes can create a flicker of its own. This is general information, not medical advice.</dd><dt>Do blue light glasses prevent eye strain?</dt><dd>A 2023 Cochrane review of 17 trials found blue-light filtering lenses may not reduce eye strain from computer use. Evidence on sleep was mixed and there was none on long-term eye health.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi%20-%20flicker">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><a href="/jumbotron/"><span>Previous</span>The Jumbotron and the stadium screen</a><a class="nx" href="/"><span>Back to</span>The front page</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-17" value="17"><a href="https://www.planar.com/blog/2023/4/4/lower-scan-means-higher-performance-for-on-camera-led" rel="noopener" target="_blank">Planar: Lower Scan Means Higher Performance for On-Camera LED</a></li><li id="src-298" value="298"><a href="https://www.epilepsy.com/what-is-epilepsy/seizure-triggers/photosensitivity" rel="noopener" target="_blank">Epilepsy Foundation: Photosensitivity and Seizures</a></li><li id="src-299" value="299"><a href="https://epilepsysociety.org.uk/node/3176" rel="noopener" target="_blank">Epilepsy Society: Photosensitive epilepsy</a></li><li id="src-300" value="300"><a href="https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1702-3-202311-I!!PDF-E.pdf" rel="noopener" target="_blank">ITU: Recommendation ITU-R BT.1702-3 Guidance for the reduction of photosensitive epileptic seizures caused by television</a></li><li id="src-301" value="301"><a href="https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html" rel="noopener" target="_blank">W3C: Understanding Success Criterion 2.3.1: Three Flashes or Below Threshold</a></li><li id="src-302" value="302"><a href="https://www.huntingdonshire.gov.uk/media/2746/hse-event-safety-guide.pdf" rel="noopener" target="_blank">Health and Safety Executive: The event safety guide (HSG195, second edition, 1999)</a></li><li id="src-303" value="303"><a href="https://epilepsy.org.uk/?p=1833" rel="noopener" target="_blank">Epilepsy Action: Photosensitive epilepsy</a></li><li id="src-304" value="304"><a href="https://repository.essex.ac.uk/34275/1/Epilepsia%20-%202022%20-%20Fisher%20-%20Visually%20sensitive%20seizures%20An%20updated%20review%20by%20the%20Epilepsy%20Foundation.pdf" rel="noopener" target="_blank">Epilepsia (University of Essex repository): Visually sensitive seizures: An updated review by the Epilepsy Foundation</a></li><li id="src-305" value="305"><a href="https://staff.washington.edu/chudler/pokemon.html" rel="noopener" target="_blank">University of Washington, Neuroscience for Kids: Pokemon on the Brain</a></li><li id="src-306" value="306"><a href="https://www.scmp.com/magazines/post-magazine/article/1992733/how-pokemon-sent-hundreds-japanese-children-hospital-1997" rel="noopener" target="_blank">South China Morning Post (Andrew Sheets): How Pokémon sent hundreds of Japanese children to hospital in 1997</a></li><li id="src-307" value="307"><a href="https://www.ofcom.org.uk/__data/assets/pdf_file/0021/16248/gn_flash.pdf" rel="noopener" target="_blank">Ofcom (legacy ITC document): ITC Guidance Note for Licensees on Flashing Images and Regular Patterns in Television</a></li><li id="src-308" value="308"><a href="https://www.ofcom.org.uk/__data/assets/pdf_file/0023/104657/Section-2-Guidance-Notes.pdf" rel="noopener" target="_blank">Ofcom: Guidance Notes, Section Two: Harm and Offence (Issue 12)</a></li><li id="src-309" value="309"><a href="https://www.pinsentmasons.com/out-law/news/bbc-broke-epilepsy-rule-with-flashing-olympics-logo-rules-ofcom" rel="noopener" target="_blank">Pinsent Masons Out-Law: BBC broke epilepsy rule with flashing Olympics logo, rules Ofcom</a></li><li id="src-310" value="310"><a href="https://blogs.bmj.com/bmjopen/2019/06/11/strobe-lighting-at-dance-music-festivals-linked-to-tripling-in-epileptic-fit-risk/" rel="noopener" target="_blank">BMJ Open blog: Strobe lighting at dance music festivals linked to tripling in epileptic fit risk</a></li><li id="src-311" value="311"><a href="https://www.epilepsy.ie/content/strobe-lighting-increases-seizure-rates-during-electronic-dance-music-festivals" rel="noopener" target="_blank">Epilepsy Ireland: Strobe lighting increases seizure rates during Electronic Dance Music festivals</a></li><li id="src-312" value="312"><a href="https://standards.ieee.org/ieee/1789/4479/" rel="noopener" target="_blank">IEEE Standards Association: IEEE 1789-2015 IEEE Recommended Practices for Modulating Current in High-Brightness LEDs for Mitigating Health Risks to Viewers</a></li><li id="src-313" value="313"><a href="https://www.energy.gov/eere/ssl/articles/flicker-review-temporal-light-modulation-stimulus-responses-and-measures" rel="noopener" target="_blank">US Department of Energy (Miller, Leon, Tan, Irvin, PNNL): Flicker: A review of temporal light modulation stimulus, responses, and measures</a></li><li id="src-314" value="314"><a href="https://www.aop.org.uk/ot/features/2020/01/14/putting-an-end-to-old-fashioned-flickering" rel="noopener" target="_blank">Optometry Today (Arnold Wilkins): Putting an end to old fashioned flickering</a></li><li id="src-315" value="315"><a href="https://www.anses.fr/en/content/leds-ansess-recommendations-limiting-exposure-blue-light" rel="noopener" target="_blank">ANSES: LEDs: ANSES&#x27;s recommendations for limiting exposure to blue light</a></li><li id="src-316" value="316"><a href="https://www.ledsmagazine.com/content/leds/en/articles/2015/06/ieee-par1789-makes-recommendations-on-safe-levels-of-flicker-in-led-based-lighting.html" rel="noopener" target="_blank">LEDs Magazine: IEEE PAR1789 makes recommendations on safe levels of flicker in LED-based lighting</a></li><li id="src-317" value="317"><a href="https://pubmed.ncbi.nlm.nih.gov/37593770/" rel="noopener" target="_blank">Cochrane Database of Systematic Reviews (PubMed): Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults</a></li><li id="src-318" value="318"><a href="https://vic.gov.au/sites/default/files/2023-10/DTP-Requirements-and-Guidelines-for-Illuminated-Outdoor-Advertising-Signage.pdf" rel="noopener" target="_blank">Victoria Department of Transport and Planning: Requirements and Guidelines for Illuminated Outdoor Advertising Signage (Version 3)</a></li><li id="src-319" value="319"><a href="https://darksky.org/resources/electronic-billboards/" rel="noopener" target="_blank">DarkSky International: Electronic billboards, electronic message centers</a></li><li id="src-320" value="320"><a href="https://www.daktronics.com/blog/how-bright-are-digital-billboards-putting-light-levels-in-community-context" rel="noopener" target="_blank">Daktronics: How Bright Are Digital Billboards? Putting Light Levels in Community Context</a></li><li id="src-321" value="321"><a href="https://www.nemko.com/lighting-equipment-photobiological-safety" rel="noopener" target="_blank">Nemko: Photobiological Safety of Lamps and Lamp Systems</a></li><li id="src-322" value="322"><a href="https://edoc.unibas.ch/91166/1/20221208100933_6391a9cd1c98a.pdf" rel="noopener" target="_blank">Health Physics (ICNIRP): Light-Emitting Diodes (LEDs): Implications for Safety (2020)</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, artist, venue or brand named here. Shows, visuals and product names belong to their owners. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 324 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("screen-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sh", "#shows"], ["te", "#tech"], ["to", "#tools"], ["st", "#studios"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the LED wall: content, pixel pitch, type and a dead tile */
+  var wl = $("wall");
+  if (wl) {
+    var cv = $("led"), cx = cv.getContext("2d"), tag = $("w-tag"), wd = $("w-word"), tl = $("w-tile");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var src = "bars", pitch = 3.9, dead = false, t0 = 0, raf = 0, txt = "SCREEN";
+    var BARS = [[192,192,192],[192,192,0],[0,192,192],[0,192,0],[192,0,192],[192,0,0],[0,0,192]];
+    var FONT = document.createElement("canvas"), fx = FONT.getContext("2d");
+    function cell() { return { "10": 16, "6": 11, "3.9": 7, "2.6": 5 }[String(pitch)] || 7; }
+    function glyphs(cols, rows) {
+      FONT.width = cols; FONT.height = rows; fx.clearRect(0, 0, cols, rows);
+      fx.fillStyle = "#fff"; fx.textAlign = "center"; fx.textBaseline = "middle";
+      var size = rows * 0.78; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif";
+      while (fx.measureText(txt).width > cols * 0.92 && size > 4) { size -= 1; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif"; }
+      fx.fillText(txt || " ", cols / 2, rows / 2 + 1);
+      return fx.getImageData(0, 0, cols, rows).data;
+    }
+    function color(x, y, cols, rows, t, g) {
+      if (src === "bars") { var b = BARS[Math.min(6, Math.floor(x / cols * 7))]; return y > rows * 0.78 ? (x < cols / 7 ? [0, 33, 76] : x < cols * 2 / 7 ? [240, 240, 240] : x < cols * 3 / 7 ? [50, 0, 106] : [12, 12, 12]) : b; }
+      if (src === "plasma") { var v = Math.sin(x / 6 + t) + Math.sin(y / 5 - t * 1.3) + Math.sin((x + y) / 9 + t * 0.7); return [128 + 127 * Math.sin(v * 1.6), 128 + 127 * Math.sin(v * 1.6 + 2.1), 128 + 127 * Math.sin(v * 1.6 + 4.2)]; }
+      if (src === "type") { var k = (y * cols + x) * 4, on = g[k + 3] > 90; var h = (x / cols + t * 0.08) % 1; return on ? [255 * Math.abs(Math.sin(h * 6.28)), 224, 232 * Math.abs(Math.cos(h * 3.14))] : [6, 8, 10]; }
+      var on2 = Math.floor(t * 4) % 2 === 0; return on2 ? [150, 154, 158] : [24, 26, 28];
+    }
+    function draw(t) {
+      var W = cv.width, H = cv.height, c = cell(), cols = Math.floor(W / c), rows = Math.floor(H / c);
+      var g = src === "type" ? glyphs(cols, rows) : null;
+      cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
+      var ox = (W - cols * c) / 2, oy = (H - rows * c) / 2, r = c * 0.36;
+      var tileC = Math.max(4, Math.round(cols / 6)), tileR = Math.max(3, Math.round(rows / 4)), tx = Math.floor(cols * 0.58), ty = Math.floor(rows * 0.22);
+      for (var y = 0; y < rows; y++) for (var x = 0; x < cols; x++) {
+        if (dead && x >= tx && x < tx + tileC && y >= ty && y < ty + tileR) continue;
+        var p = color(x, y, cols, rows, t, g);
+        cx.fillStyle = "rgb(" + (p[0] | 0) + "," + (p[1] | 0) + "," + (p[2] | 0) + ")";
+        cx.beginPath(); cx.arc(ox + x * c + c / 2, oy + y * c + c / 2, r, 0, 6.2832); cx.fill();
+      }
+      tag.textContent = "P" + pitch + " · " + cols + " x " + rows + " PIXELS" + (dead ? " · TILE DOWN" : "");
+    }
+    function loop(ts) { draw(ts / 1000); raf = requestAnimationFrame(loop); }
+    function go() {
+      cancelAnimationFrame(raf);
+      if (still || src === "bars") { draw(src === "strobe" ? 0.2 : 1.3); return; }
+      raf = requestAnimationFrame(loop);
+    }
+    function seg(id, fn) {
+      var g = $(id);
+      g.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        [].forEach.call(g.querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        fn(b.getAttribute("data-v")); go();
+      });
+    }
+    seg("w-src", function (v) { src = v; });
+    seg("w-pitch", function (v) { pitch = v; });
+    wd.addEventListener("input", function () { txt = wd.value.toUpperCase().slice(0, 14); src = "type";
+      [].forEach.call($("w-src").querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-v") === "type")); }); go(); });
+    tl.addEventListener("click", function () { dead = !dead; tl.setAttribute("aria-pressed", String(dead)); tl.textContent = dead ? "Swap the tile" : "Drop a tile"; go(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+    document.addEventListener("visibilitychange", function () { if (document.hidden) cancelAnimationFrame(raf); else go(); });
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

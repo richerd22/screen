@@ -1,0 +1,32 @@
+[
+ {
+  "title": "A brief history of the Magic Lantern",
+  "url": "https://magiclantern.org.uk/history/",
+  "why": "A dated timeline from the 1420s to the Lumieres, with the light sources in order."
+ },
+ {
+  "title": "The Evolution of Projection Displays, Part I",
+  "url": "https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from",
+  "why": "Matthew Brennesholtz's dated history of CRT, Eidophor, Talaria and ILA projection."
+ },
+ {
+  "title": "What is pixel pitch?",
+  "url": "https://www.planar.com/blog/2025/1/14/what-is-pixel-pitch-and-why-does-it-matter",
+  "why": "A maker's table of pitch against viewing distance, including the visual acuity formula."
+ },
+ {
+  "title": "A short history of the LED large area video display",
+  "url": "https://blooloop.com/uncategorised/in-depth/audiovisual-a-short-history-of-the-led-large-area-video-display/",
+  "why": "Electrosonic founder Robert Simpson on how LED screens got from tickers to 1.5 mm."
+ },
+ {
+  "title": "Lower Scan Means Higher Performance for On-Camera LED",
+  "url": "https://www.planar.com/blog/2023/4/4/lower-scan-means-higher-performance-for-on-camera-led",
+  "why": "Clear diagram-led explanation of scan ratio and why cameras see bands."
+ },
+ {
+  "title": "Moire and the Fashion of Harry Nyquist",
+  "url": "https://theasc.com/blog/shot-craft/moir%C3%A9-and-the-fashion-of-harry-nyquist",
+  "why": "American Cinematographer's technical editor on why LED walls ripple on camera."
+ }
+]

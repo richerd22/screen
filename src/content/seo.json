@@ -1,0 +1,72 @@
+{
+ "title": "The Screen: how screens and show visuals work - LED walls, projection mapping, VJing, liquid light shows, concert screens and the Sphere",
+ "description": "An independent, cited field guide to screens and show visuals: how LED walls and projectors make light, magic lanterns to liquid light shows, VJ culture and software, the studios behind tour visuals, concert screens, projection mapping, virtual production, the Jumbotron and flicker safety.",
+ "paths": [
+  {
+   "who": "Curious how it works",
+   "title": "The pixel",
+   "blurb": "Projectors, LED walls and how a screen makes light.",
+   "slugs": [
+    "basics",
+    "led",
+    "projection"
+   ]
+  },
+  {
+   "who": "Runs visuals",
+   "title": "The booth",
+   "blurb": "VJing, the software and who makes the content.",
+   "slugs": [
+    "vj",
+    "content",
+    "flicker"
+   ]
+  },
+  {
+   "who": "Loves a big show",
+   "title": "The rig",
+   "blurb": "Concert screens, stadiums and virtual stages.",
+   "slugs": [
+    "stage",
+    "jumbotron",
+    "xr"
+   ]
+  },
+  {
+   "who": "Into the history",
+   "title": "The lantern",
+   "blurb": "Magic lanterns, light shows and the first screens.",
+   "slugs": [
+    "history",
+    "lightshow",
+    "vj"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is pixel pitch on an LED wall?",
+   "a": "Pixel pitch is the distance between the centers of neighboring pixels, in millimeters. A smaller pitch packs more pixels into the same space, so the picture holds up when you stand closer. Touring walls have gone from tens of millimeters to under one."
+  },
+  {
+   "q": "What is a VJ?",
+   "a": "A VJ mixes moving pictures live to music, the way a DJ mixes records. The kit went from hardware video mixers and VHS decks to laptop software such as Resolume, VDMX and Modul8, while big shows run on media servers such as disguise, Hippotizer and Pandoras Box."
+  },
+  {
+   "q": "How does projection mapping work?",
+   "a": "Projection mapping fits a projected image to the shape of a real object. The image is warped to line up with the surface, and several projectors are overlapped and blended so their edges disappear into one picture. Buildings, stages and sculptures become the screen."
+  },
+  {
+   "q": "Why is it called a Jumbotron?",
+   "a": "Jumbotron was Sony's trademark for the giant screen it built for the Tsukuba Expo in 1985. The name became the everyday word for any big stadium screen, though Mitsubishi's Diamond Vision had already brought full-color video to Dodger Stadium in 1980."
+  },
+  {
+   "q": "What was the liquid light show?",
+   "a": "Colored oil, water and dye squeezed between glass dishes on overhead projectors, played by hand to the music. It was the house visual at the Avalon, the Fillmore, the Fillmore East and London's UFO club in the late 1960s."
+  },
+  {
+   "q": "Can flashing screens cause seizures?",
+   "a": "In some people, yes. About 3 in 100 people with epilepsy can have seizures set off by flashing light or high-contrast patterns. Broadcast and web standards limit large flashes to three per second. This is general information, not medical advice."
+  }
+ ]
+}

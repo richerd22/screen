@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Live Design: concert coverage",
+  "url": "https://www.livedesignonline.com/concerts/u2-360-video-screen-part-1-concept-and-design",
+  "why": "Trade reporting with credits and specs on tour screens going back decades."
+ },
+ {
+  "title": "fxguide: Art of LED wall virtual production, part one",
+  "url": "https://fxguide.com/fxfeatured/art-of-led-wall-virtual-production-part-one-lessons-from-the-mandalorian/",
+  "why": "Hardware and workflow inside the first Mandalorian volume, in detail."
+ },
+ {
+  "title": "Unreal Engine: In-Camera VFX Overview",
+  "url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview",
+  "why": "Plain definitions of frustums, nDisplay, tracking and genlock from the engine's maker."
+ },
+ {
+  "title": "Christie: Projection mapping primer",
+  "url": "https://christiedigital.com/globalassets/help-center/whitepapers/documents/projection-mapping-primer.pdf",
+  "why": "A projector maker's planning checklist for mapping shows."
+ },
+ {
+  "title": "American Cinematographer: Color Fidelity in LED Volumes",
+  "url": "https://theasc.com/articles/color-fidelity-in-led-volumes",
+  "why": "Why skin tones and colors go wrong under LED walls, from a hands-on test."
+ },
+ {
+  "title": "Muzines: Music Technology on U2 Zoo TV",
+  "url": "https://www.muzines.co.uk/articles/animal-magic/7619",
+  "why": "Contemporary 1993 equipment list for the Zoo TV video system."
+ }
+]

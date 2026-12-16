@@ -1,0 +1,100 @@
+[
+ {
+  "name": "United Visual Artists",
+  "place": "London",
+  "since": "2003",
+  "known_for": "Light and sound installations; grew out of a Massive Attack tour lit by Chris Bird and Matt Clark with Ash Nehru; the d3 software.",
+  "source_url": "https://www.uva.co.uk/about"
+ },
+ {
+  "name": "Moment Factory",
+  "place": "Montreal",
+  "since": "2001",
+  "known_for": "Founders met in Montreal's rave scene through VJing; clients include Madonna and Billie Eilish; real-time visuals for Phish at Sphere.",
+  "source_url": "https://momentfactory.com/about"
+ },
+ {
+  "name": "59 Productions",
+  "place": "London",
+  "since": "2001",
+  "known_for": "Audiovisual and light elements for the London 2012 Olympics opening; War Horse.",
+  "source_url": "https://www.studiointernational.com/leo-warner-interview-59-productions-london-olympics"
+ },
+ {
+  "name": "Treatment Studio",
+  "place": "London",
+  "since": "not stated",
+  "known_for": "Creative agency founded by Willie Williams and Sam Pattinson; Williams is U2's creative director.",
+  "source_url": "https://www.treatmentstudio.com/"
+ },
+ {
+  "name": "Silent Partners Studio",
+  "place": "Montreal, with a Los Angeles office since 2020",
+  "since": "2014",
+  "known_for": "Taylor Swift reputation Stadium Tour, Harry Styles, Muse, Celine Dion, MTV VMAs.",
+  "source_url": "https://silentpartnersstudio.com/about"
+ },
+ {
+  "name": "NorthHouse",
+  "place": "London",
+  "since": "2012",
+  "known_for": "Founded by Tom Bairstow; Coldplay world tours, Super Bowl Halftime Show, King's Coronation Concert.",
+  "source_url": "https://www.ceotodaymagazine.com/2023/06/for-king-country-and-the-world"
+ },
+ {
+  "name": "dandelion+burdock",
+  "place": "London and Los Angeles",
+  "since": "2005",
+  "known_for": "Burj Khalifa New Year shows in 2018 and 2019; early d3 adopters.",
+  "source_url": "https://www.disguise.one/en/insights/blog/inside-studio-celebrating-20-years-dandelion-burdock"
+ },
+ {
+  "name": "Evoke Studios",
+  "place": "not stated",
+  "since": "not stated",
+  "known_for": "disguise media server programming and content for Ed Sheeran's Mathematics tour.",
+  "source_url": "https://www.disguise.one/en/insights/blog/three-creative-programming-essentials-for-large-scale-concerts"
+ },
+ {
+  "name": "The Light Surgeons",
+  "place": "London",
+  "since": "1995",
+  "known_for": "Live cinema, AV performance and museum installations.",
+  "source_url": "https://lightsurgeons.com/about/"
+ },
+ {
+  "name": "Coldcut",
+  "place": "not stated",
+  "since": "not stated",
+  "known_for": "Audiovisual track Timber (1997) and VJamm software.",
+  "source_url": "https://www.centrepompidou.fr/en/ressources/oeuvre/cBAyjoL"
+ },
+ {
+  "name": "Hexstatic / Holotronica (Stuart Warren-Hill)",
+  "place": "Bristol",
+  "since": "2008 (Holotronica)",
+  "known_for": "Timber; invented Hologauze, used on Eric Prydz's EPIC3.",
+  "source_url": "https://vdmx.vidvox.net/blog/stuart-warren-hill-holotronica"
+ },
+ {
+  "name": "Eclectic Method",
+  "place": "not stated",
+  "since": "not stated",
+  "known_for": "Audiovisual remixes; more than 600 shows in 36 countries.",
+  "source_url": "https://eclecticmethod.net/bio"
+ },
+ {
+  "name": "V Squared Labs",
+  "place": "not stated",
+  "since": "not stated",
+  "known_for": "Visuals with Leviathan for Amon Tobin's ISAM (2011).",
+  "source_url": "https://derivative.ca/community-post/visualizing-amon-tobins-isam-v-squared-team/60785"
+ },
+ {
+  "name": "Beeple (Mike Winkelmann)",
+  "place": "Charleston, South Carolina",
+  "since": "2007 (Everydays)",
+  "known_for": "Everydays and free Creative Commons VJ loops.",
+  "source_url": "https://beeple-crap.com/vjloops"
+ }
+]

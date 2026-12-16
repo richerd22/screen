@@ -1,0 +1,104 @@
+[
+ {
+  "term": "IMAG",
+  "definition": "Image magnification: live close-up camera shots of performers, and the screens that show them beside the stage or farther back in the crowd.",
+  "section": "stage",
+  "source_url": "https://www.festivalinsights.com/2015/10/imag/"
+ },
+ {
+  "term": "Delay screen",
+  "definition": "An extra screen placed behind front of house or farther down a festival field so distant crowds can see the stage.",
+  "section": "stage",
+  "source_url": "https://www.festivalinsights.com/2015/10/imag/"
+ },
+ {
+  "term": "Exosphere",
+  "definition": "The Sphere's exterior LED skin in Las Vegas, about 580,000 square feet made of roughly 1.2 million LED pucks.",
+  "section": "stage",
+  "source_url": "https://www.installation-international.com/case-studies/las-vegas-sphere-opens-with-u2uv-achtung-baby-live-at-sphere"
+ },
+ {
+  "term": "Holo-Gauze",
+  "definition": "A highly transparent, reflective gauze screen hung in front of a stage so projected images appear to float in the air.",
+  "section": "stage",
+  "source_url": "https://lsionline.com/holo-gauze-helps-create-mega-hologram"
+ },
+ {
+  "term": "Projection mapping",
+  "definition": "Projection aligned with the contours and features of a building or object instead of a flat screen.",
+  "section": "projection",
+  "source_url": "https://christiedigital.com/spotlight/projection-mapping-101"
+ },
+ {
+  "term": "Edge blending",
+  "definition": "Overlapping the images of several projectors and matching brightness and color across the overlap so they read as one picture.",
+  "section": "projection",
+  "source_url": "https://www.benq.com/en-in/business/resource/trends/how-to-make-a-great-seamless-edge-blending.html"
+ },
+ {
+  "term": "Warping",
+  "definition": "Reshaping a projected image so it lines up with an irregular surface.",
+  "section": "projection",
+  "source_url": "https://christiedigital.com/projection-mapping"
+ },
+ {
+  "term": "Point cloud",
+  "definition": "A 3D scan of a surface used to build the virtual model that mapping content is designed against.",
+  "section": "projection",
+  "source_url": "https://christiedigital.com/globalassets/help-center/whitepapers/documents/projection-mapping-primer.pdf"
+ },
+ {
+  "term": "Shader Lamps",
+  "definition": "A 2001 research approach that uses projectors to change the apparent color, texture and material of neutral physical objects.",
+  "section": "projection",
+  "source_url": "https://diglib.eg.org/handle/10.2312/EGWR.EGWR01.089-101"
+ },
+ {
+  "term": "Rear projection",
+  "definition": "A film technique that plays previously shot background footage on a screen behind the actors; Hollywood's main composite method from about 1935 to about 1970.",
+  "section": "xr",
+  "source_url": "https://muse.jhu.edu/journals/cinema_journal/v051/51.2.turnock.pdf"
+ },
+ {
+  "term": "Front projection",
+  "definition": "A film background technique that projects onto a highly reflective Scotchlite screen along the camera's own line of sight, so the image never shows on the actors and their shadows stay hidden; used extensively on 2001: A Space Odyssey.",
+  "section": "xr",
+  "source_url": "https://journal.smpte.org/periodicals/Journal%20of%20the%20SMPTE/80/9/4/"
+ },
+ {
+  "term": "In-camera VFX",
+  "definition": "Shooting real-time rendered backgrounds on an LED wall so the final image is captured in camera without green-screen compositing.",
+  "section": "xr",
+  "source_url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview"
+ },
+ {
+  "term": "Inner frustum",
+  "definition": "The part of an LED volume that matches the tracked camera's field of view and moves with the camera.",
+  "section": "xr",
+  "source_url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview"
+ },
+ {
+  "term": "Outer frustum",
+  "definition": "Content on the LED volume outside the camera's view, which surrounds the set with the virtual world and lights it.",
+  "section": "xr",
+  "source_url": "https://docs.unrealengine.com/4.26/WorkingWithMedia/InCameraVFX/InCameraVFXOverview"
+ },
+ {
+  "term": "Scan rate",
+  "definition": "How many LEDs one driver output lights in turn, given as ratios such as 16:1 or 8:1.",
+  "section": "xr",
+  "source_url": "https://roevisual.com/en/knowledge-and-support/thesaurus-led-technology-for-virtual-production-xr-film"
+ },
+ {
+  "term": "XR (extended reality)",
+  "definition": "A stage setup combining augmented, mixed and virtual reality around a performer on an LED stage with tracked cameras.",
+  "section": "xr",
+  "source_url": "https://www.disguise.one/en/xr/"
+ },
+ {
+  "term": "LED volume",
+  "definition": "An LED stage of walls, and often a ceiling, wrapped around a performance space and showing real-time backgrounds for in-camera VFX.",
+  "section": "xr",
+  "source_url": "https://www.ilm.com/groundbreaking-led-stage-production-technology-created-for-hit-lucasfilm-series-the-mandalorian/"
+ }
+]

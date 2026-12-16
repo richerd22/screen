@@ -1,0 +1,146 @@
+[
+ {
+  "q": "What three colors does every video screen mix to make its picture?",
+  "options": [
+   "Red, yellow and blue",
+   "Red, green and blue",
+   "Cyan, magenta and yellow",
+   "White, black and gray"
+  ],
+  "answer": 1,
+  "why": "Every screen in a venue, from a phone to a stadium wall, builds its picture from red, green and blue light.",
+  "section": "basics"
+ },
+ {
+  "q": "Who had a working magic lantern by November 1659?",
+  "options": [
+   "Christiaan Huygens",
+   "Benjamin Franklin",
+   "Thomas Edison",
+   "Etienne-Gaspard Robertson"
+  ],
+  "answer": 0,
+  "why": "The Dutch astronomer and mathematician Christiaan Huygens had a lantern in usable form at least as early as November 1659.",
+  "section": "history"
+ },
+ {
+  "q": "What did the Lumiere brothers do in a Paris cafe on December 28, 1895?",
+  "options": [
+   "Showed the first color film",
+   "Charged admission to watch moving pictures",
+   "Demonstrated the first television",
+   "Projected onto smoke"
+  ],
+  "answer": 1,
+  "why": "It was a paid screening: one franc a seat, a bill of 10 short films.",
+  "section": "history"
+ },
+ {
+  "q": "What makes a liquid light show?",
+  "options": [
+   "Lasers through fog",
+   "Colored oil, water and dye between glass dishes on an overhead projector",
+   "A wall of LED tiles",
+   "Slides from a single carousel"
+  ],
+  "answer": 1,
+  "why": "Operators squeezed colored liquids between glass dishes on an overhead projector and played them by hand like an instrument.",
+  "section": "lightshow"
+ },
+ {
+  "q": "What did Resolume's founders say VJing was done with in 1998?",
+  "options": [
+   "VHS tapes and an MX50 video mixer",
+   "Laptops and MIDI controllers",
+   "Overhead projectors",
+   "LED walls"
+  ],
+  "answer": 0,
+  "why": "VJing \"was done with VHS tapes and an mx50 video mixer\" - no tempo changes, no reverse, only the mixer's built-in effects.",
+  "section": "vj"
+ },
+ {
+  "q": "What does an LED processor do?",
+  "options": [
+   "Cools the tiles",
+   "Slices the video and sends each tile its share",
+   "Makes the LEDs brighter",
+   "Records the show"
+  ],
+  "answer": 1,
+  "why": "The processor splits the picture and sends each tile its part over network cable to a receiver card inside it.",
+  "section": "led"
+ },
+ {
+  "q": "What does pixel pitch measure?",
+  "options": [
+   "How bright a screen is",
+   "The distance between pixel centers",
+   "How fast the picture refreshes",
+   "The size of the whole wall"
+  ],
+  "answer": 1,
+  "why": "Pitch is the spacing between pixels in millimeters; smaller pitch means you can stand closer.",
+  "section": "led"
+ },
+ {
+  "q": "Where did the Disney Haunted Mansion put a filmed face in 1969?",
+  "options": [
+   "On a blank sculpted head",
+   "On the ceiling",
+   "On a water screen",
+   "On a TV set"
+  ],
+  "answer": 0,
+  "why": "Projecting a filmed face onto a blank head is projection mapping before the name existed.",
+  "section": "projection"
+ },
+ {
+  "q": "What was ILM's StageCraft \"Volume\" built for?",
+  "options": [
+   "Concert tours",
+   "The Mandalorian",
+   "A theme park ride",
+   "A stadium scoreboard"
+  ],
+  "answer": 1,
+  "why": "Its first version was a 20-foot-high, 270-degree LED wall with an LED ceiling around the set.",
+  "section": "xr"
+ },
+ {
+  "q": "Which screen debuted at Dodger Stadium on July 8, 1980?",
+  "options": [
+   "Sony Jumbotron",
+   "Mitsubishi Diamond Vision",
+   "Daktronics ProStar",
+   "Barco Dlite"
+  ],
+  "answer": 1,
+  "why": "Diamond Vision switched on for the All-Star Game; the Jumbotron name came from Sony in 1985.",
+  "section": "jumbotron"
+ },
+ {
+  "q": "Where did Sony's first Jumbotron screen appear?",
+  "options": [
+   "Times Square",
+   "The Tsukuba Expo in 1985",
+   "Dodger Stadium",
+   "The Super Bowl"
+  ],
+  "answer": 1,
+  "why": "Sony built it for the Tsukuba International Exposition '85 near Tokyo.",
+  "section": "jumbotron"
+ },
+ {
+  "q": "What flash rate do broadcasters and web standards cap large flashing areas at?",
+  "options": [
+   "Three per second",
+   "Ten per second",
+   "Twenty-five per second",
+   "One per minute"
+  ],
+  "answer": 0,
+  "why": "Broadcasters and web standards cap flashing at three per second over large parts of the screen.",
+  "section": "flicker"
+ }
+]

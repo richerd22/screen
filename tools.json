@@ -1,0 +1,146 @@
+[
+ {
+  "name": "ArKaos VJ",
+  "year": "1996",
+  "maker": "ArKaos",
+  "kind": "VJ software",
+  "what": "VJ program first built for MIDI sync, later extended with DMX control.",
+  "source_url": "https://pro.arkaos.com/node/111"
+ },
+ {
+  "name": "ArKaos MediaMaster",
+  "year": "c. 2006",
+  "maker": "ArKaos",
+  "kind": "media server",
+  "what": "Rewritten from scratch after about 10 years of ArKaos VJ; first built for fixture control from DMX lighting desks.",
+  "source_url": "https://pro.arkaos.com/node/111"
+ },
+ {
+  "name": "VJamm",
+  "year": "1997",
+  "maker": "Coldcut",
+  "kind": "VJ software",
+  "what": "Coldcut's own software for playing audiovisual samples live, run on two Windows NT laptops on the 1997 tour.",
+  "source_url": "https://coldcut.net/museum"
+ },
+ {
+  "name": "Resolume Avenue",
+  "year": "1998",
+  "maker": "Resolume (Edwin de Koning, Bart van der Ploeg)",
+  "kind": "VJ software",
+  "what": "Performance software for VJs, AV performers and video artists; development began in 1998 in the Netherlands.",
+  "source_url": "https://resolume.com/company"
+ },
+ {
+  "name": "Resolume Arena",
+  "year": "n.d.",
+  "maker": "Resolume",
+  "kind": "media server",
+  "what": "Extends Avenue with projection mapping, projector blending and SMPTE timecode sync.",
+  "source_url": "https://resolume.com/"
+ },
+ {
+  "name": "Resolume Wire",
+  "year": "n.d.",
+  "maker": "Resolume",
+  "kind": "generative tool",
+  "what": "Node-based patching environment for building effects, mixers and video generators.",
+  "source_url": "https://resolume.com/"
+ },
+ {
+  "name": "VDMX",
+  "year": "1998",
+  "maker": "VIDVOX",
+  "kind": "VJ software",
+  "what": "Mac real-time video mixer, now VDMX6; VIDVOX copyright dates from 1998; VIDVOX also makes the HAP codec and ISF.",
+  "source_url": "https://vidvox.net/"
+ },
+ {
+  "name": "Hippotizer",
+  "year": "2000",
+  "maker": "Green Hippo",
+  "kind": "media server",
+  "what": "Touring media server line, now in its fourth generation; Green Hippo was formed in 2000.",
+  "source_url": "https://www.ac-et.com/brand/green-hippo/"
+ },
+ {
+  "name": "Catalyst",
+  "year": "2001",
+  "maker": "High End Systems, then SAMSC Designs",
+  "kind": "media server",
+  "what": "Media server launched by High End Systems in 2001, sold back to developer Richard Bleasdale in 2007.",
+  "source_url": "https://www.livedesignonline.com/gearlighting/hes-sells-catalyst-back-its-inventor"
+ },
+ {
+  "name": "TouchDesigner",
+  "year": "2002",
+  "maker": "Derivative",
+  "kind": "generative tool",
+  "what": "Node-based visual development platform; first generation 2002 to 2007, rebuilt as TouchDesigner 077 in 2008.",
+  "source_url": "https://derivative.ca/about-derivative"
+ },
+ {
+  "name": "d3 / disguise Designer",
+  "year": "by 2008",
+  "maker": "United Visual Artists, then d3 Technologies / disguise",
+  "kind": "media server",
+  "what": "C++ software that simulates shows in 3D before they are built and then runs them; company renamed disguise in 2017.",
+  "source_url": "https://spectrum.ieee.org/ash-nehru-everything-is-illuminated"
+ },
+ {
+  "name": "Pandoras Box",
+  "year": "by 2015",
+  "maker": "coolux, then Christie, then twoloox",
+  "kind": "media server",
+  "what": "Real-time compositing media server from Cologne; Christie bought coolux in 2015, and twoloox signed to buy the line in 2025.",
+  "source_url": "https://displaydaily.com/christie-acquires-coolux/"
+ },
+ {
+  "name": "Modul8",
+  "year": "by 2005",
+  "maker": "GarageCube",
+  "kind": "VJ software",
+  "what": "Mac live video mixing application created by Mapping Festival founder Boris Edelstein; version 2.0 announced June 2005.",
+  "source_url": "https://www.mactech.com/2005/06/13/modul8-v2-0/"
+ },
+ {
+  "name": "MadMapper",
+  "year": "2010",
+  "maker": "1024 Architecture and GarageCube",
+  "kind": "mapping tool",
+  "what": "Mapping software for video, LED, DMX lighting and lasers; MiniMad hardware player sold alongside.",
+  "source_url": "https://docs.madmapper.com/madmapper/6/about-madmapper"
+ },
+ {
+  "name": "Notch",
+  "year": "by 2017",
+  "maker": "10bit FX",
+  "kind": "generative tool",
+  "what": "Real-time 3D motion design tool originally designed for live event visuals; Notch Playback runs inside media servers.",
+  "source_url": "https://www.cgchannel.com/2019/02/sneak-peek-real-time-ray-tracing-in-notch-builder"
+ },
+ {
+  "name": "Panasonic WJ-MX50",
+  "year": "n.d.",
+  "maker": "Panasonic",
+  "kind": "video mixer",
+  "what": "Four-input A/B mixer with frame synchronizers and 287 wipe-pattern combinations; Resolume's founders recall it as the VJ mixer of 1998.",
+  "source_url": "https://www.manualsdir.com/manuals/652668/panasonic-wj-mx50.html?page=3"
+ },
+ {
+  "name": "Edirol V-4",
+  "year": "by 2004",
+  "maker": "Roland (Edirol)",
+  "kind": "video mixer",
+  "what": "Four-input video mixer with BPM display, Tap button and MIDI; reviewed at $1,195 in 2004.",
+  "source_url": "https://www.videomaker.com/article/9990-video-mixer-review-edirol-v-4/"
+ },
+ {
+  "name": "Pioneer SVM-1000",
+  "year": "2008",
+  "maker": "Pioneer DJ",
+  "kind": "video mixer",
+  "what": "Audio and video mixer released alongside the DVJ decks; produced until 2012.",
+  "source_url": "https://blog.pioneerdj.com/?p=4086"
+ }
+]

@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How a screen makes light | The Screen</title><meta name="description" content="Every screen in a venue, from a phone to a stadium wall, builds its picture from red, green and blue light, mixed in tiny points called pixels. What separates them is how that light is made (a tube, a lamp through a chip, a laser on a phosphor, a diode), how bright it gets in nits or lumens, how fin"><link rel="canonical" href="https://screen.cold.fyi/basics/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050608"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="How a screen makes light | The Screen"><meta property="og:description" content="Every screen in a venue, from a phone to a stadium wall, builds its picture from red, green and blue light, mixed in tiny points called pixels. What separates them is how that light is made (a tube, a lamp through a chip, a laser on a phosphor, a diode), how bright it gets in nits or lumens, how fin"><meta property="og:url" content="https://screen.cold.fyi/basics/">
+<meta property="og:image" content="https://screen.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('screen-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How a screen makes light", "description": "Every screen in a venue, from a phone to a stadium wall, builds its picture from red, green and blue light, mixed in tiny points called pixels. What separates them is how that light is made (a tube, a lamp through a chip, a laser on a phosphor, a diode), how bright it gets in nits or lumens, how fin", "url": "https://screen.cold.fyi/basics/", "inLanguage": "en", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "image": "https://screen.cold.fyi/og.png", "author": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}, "isPartOf": {"@type": "CreativeWork", "name": "The Screen: how screens and show visuals work", "url": "https://screen.cold.fyi/"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "The Screen", "item": "https://screen.cold.fyi/"}, {"@type": "ListItem", "position": 2, "name": "How a screen makes light", "item": "https://screen.cold.fyi/basics/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is pixel pitch?", "acceptedAnswer": {"@type": "Answer", "text": "Pixel pitch is the distance in millimeters from the center of one pixel to the center of the next. A smaller number means a denser, sharper screen up close."}}, {"@type": "Question", "name": "How far away should I stand from an LED wall?", "acceptedAnswer": {"@type": "Answer", "text": "Makers disagree. Daktronics says about 3 feet per millimeter of pitch, Barco says 2 meters per millimeter, and Planar's 10x rule gives 10 feet per millimeter."}}, {"@type": "Question", "name": "What is the difference between nits and lumens?", "acceptedAnswer": {"@type": "Answer", "text": "Nits measure how bright a surface looks, in candelas per square meter, and are used for LED walls and TVs. Lumens measure the total light a source puts out and are used for projectors."}}, {"@type": "Question", "name": "What is laser phosphor?", "acceptedAnswer": {"@type": "Answer", "text": "A projector light source where blue lasers strike a yellow phosphor wheel to make white light. RGB laser projectors use separate red, green and blue lasers instead."}}]}</script><style>@font-face{font-family:'Big Shoulders Display';font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/big-shoulders-display-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Silkscreen';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/silkscreen-latin-400-normal.woff2) format('woff2')}/* The Screen: a black LED wall at full brightness - SMPTE bar colors as accents, Big Shoulders Display (stadium scoreboard lettering) and Silkscreen pixel type. The hub's instrument is a wall you drive. */
+:root{
+  color-scheme:dark;
+  --bg:#050608; --paper:#0d1014; --paper2:#161a20; --ink:#eef2f5; --muted:#98a2ad; --line:rgba(238,242,245,.13); --beam:#00e0e8; --beam-ink:#02161a; --red:#ff2bd6; --blue:#f5e400; --link:#5ff0f5; --hl:#06343a; --case:#020304; --case2:#0a0c10; --etch:#a9b3be; --glow:rgba(0,224,232,0);
+  --f-display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",sans-serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}}
+:root[data-theme="light"]{color-scheme:light;
+  --bg:#eef0f3; --paper:#f8f9fb; --paper2:#dfe3e8; --ink:#0b0e12; --muted:#56606b; --line:rgba(11,14,18,.15); --beam:#0062d6; --beam-ink:#ffffff; --red:#c4148f; --blue:#8a7a00; --link:#0055bb; --hl:#cfe6ff; --glow:rgba(0,0,0,0)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:800 clamp(3.4rem,11vw,7.6rem)/.86 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;margin:0 0 1.2rem}
+.title span{display:block;color:var(--beam);position:relative;width:max-content;max-width:100%}
+.title span::after{content:none}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.wall{max-width:36rem;width:100%;margin:0 auto}
+.wfr{position:relative;background:#000;border:10px solid #15181d;border-radius:4px;box-shadow:0 0 0 1px #262b33,0 30px 60px rgba(0,0,0,.5);line-height:0}
+#led{display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated}
+.wtag{position:absolute;right:.5rem;bottom:-1.9rem;font:400 .62rem/1 "Silkscreen",var(--f-mono);letter-spacing:.06em;color:var(--muted)}
+.wctl{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;justify-content:center;margin-top:2.6rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.seg button,.tile{font:400 .66rem/1 "Silkscreen",var(--f-mono);letter-spacing:.04em;background:var(--paper2);color:var(--ink);border:0;border-right:1px solid var(--line);padding:.7rem .62rem;cursor:pointer;min-height:2.6rem}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--beam);color:var(--beam-ink)}
+.tile{border:1px solid var(--line);border-radius:3px}.tile[aria-pressed=true]{background:var(--red);color:#fff}
+.wctl input{width:9.5rem;font:400 .74rem/1 "Silkscreen",var(--f-mono);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:.7rem .6rem;text-align:center;text-transform:uppercase;min-height:2.6rem}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:800 3.6em/.8 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:800 1.6rem/1 var(--f-display);text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:800 1.2rem/1.1 var(--f-display);text-transform:uppercase;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:800 clamp(1.8rem,4.6vw,3rem)/1 var(--f-display);text-transform:uppercase;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:800 1.35rem/1.1 var(--f-display);text-transform:uppercase;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+.title span{text-shadow:none}
+.hero{background-image:linear-gradient(90deg,#c0c0c0 0 14.28%,#c0c000 0 28.57%,#00c0c0 0 42.85%,#00c000 0 57.14%,#c000c0 0 71.42%,#c00000 0 85.71%,#0000c0 0);background-repeat:no-repeat;background-size:100% 10px;background-position:0 100%;padding-bottom:3.4rem}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+</head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Screen</a></span><button class="theme-btn" id="theme-btn" type="button">House lights</button></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Cue list</p><ol><li><a href="/basics/" aria-current=page class=on><span class="tn">01</span><span class="tt">How a screen makes light</span><span class="td">12 min</span></a></li><li><a href="/history/"><span class="tn">02</span><span class="tt">Magic lanterns to the movie screen</span><span class="td">9 min</span></a></li><li><a href="/lightshow/"><span class="tn">03</span><span class="tt">The liquid light show</span><span class="td">14 min</span></a></li><li><a href="/vj/"><span class="tn">04</span><span class="tt">VJs and the software</span><span class="td">11 min</span></a></li><li><a href="/content/"><span class="tn">05</span><span class="tt">Who makes the visuals</span><span class="td">10 min</span></a></li><li><a href="/stage/"><span class="tn">06</span><span class="tt">Screens on tour</span><span class="td">9 min</span></a></li><li><a href="/projection/"><span class="tn">07</span><span class="tt">Projection mapping</span><span class="td">9 min</span></a></li><li><a href="/led/"><span class="tn">08</span><span class="tt">LED walls</span><span class="td">9 min</span></a></li><li><a href="/xr/"><span class="tn">09</span><span class="tt">Virtual production and XR stages</span><span class="td">10 min</span></a></li><li><a href="/jumbotron/"><span class="tn">10</span><span class="tt">The Jumbotron and the stadium screen</span><span class="td">10 min</span></a></li><li><a href="/flicker/"><span class="tn">11</span><span class="tt">Flicker, strobes and safety</span><span class="td">10 min</span></a></li><li><a href="/shows/"><span class="tn">DB</span><span class="tt">Screen moments</span><span class="td"></span></a></li><li><a href="/tech/"><span class="tn">DB</span><span class="tt">Screen technologies</span><span class="td"></span></a></li><li><a href="/tools/"><span class="tn">DB</span><span class="tt">VJ tools</span><span class="td"></span></a></li><li><a href="/studios/"><span class="tn">DB</span><span class="tt">Visual studios</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main">
+<p class="readmeta"><span class="tn">01</span> · about 12 min · updated December 2026</p>
+<h1>How a screen makes light</h1>
+<nav class="intoc" aria-label="On this page"><p class="k">In this chapter</p><ol><li><a href="#how-does-a-screen-make-color">How does a screen make color?</a></li><li><a href="#what-is-pixel-pitch-and-how-is-it-different-from-resolution">What is pixel pitch, and how is it different from resolution?</a></li><li><a href="#how-far-away-should-you-stand-from-an-led-wall">How far away should you stand from an LED wall?</a></li><li><a href="#what-is-the-difference-between-nits-and-lumens">What is the difference between nits and lumens?</a></li><li><a href="#what-do-refresh-rate-and-scan-rate-mean-on-an-led-screen">What do refresh rate and scan rate mean on an LED screen?</a></li><li><a href="#what-is-color-gamut-and-what-do-rec-709-dci-p3-and-rec-2020-mean">What is color gamut, and what do Rec. 709, DCI-P3 and Rec. 2020 mean?</a></li><li><a href="#what-does-contrast-ratio-mean-and-why-do-the-numbers-lie">What does contrast ratio mean, and why do the numbers lie?</a></li><li><a href="#how-did-projectors-get-from-candles-to-lasers">How did projectors get from candles to lasers?</a></li><li><a href="#how-do-plasma-oled-microled-and-e-paper-make-light">How do plasma, OLED, MicroLED and e-paper make light?</a></li></ol></nav>
+<article><p class="short"><strong>The short version:</strong> Every screen in a venue, from a phone to a stadium wall, builds its picture from red, green and blue light, mixed in tiny points called pixels. What separates them is how that light is made (a tube, a lamp through a chip, a laser on a phosphor, a diode), how bright it gets in nits or lumens, how fine the grid is, and how fast it switches. Those numbers decide where a screen works, how close you can stand, and whether a camera will see it the way your eye does.</p>
+<h3 id="how-does-a-screen-make-color">How does a screen make color?<a class="anchor" href="#how-does-a-screen-make-color" aria-label="Link to this">#</a></h3>
+<p>A screen makes color by adding light, not by mixing pigment. Equal parts green and red read as yellow, green and blue as cyan, red and blue as magenta, and equal red, green and blue together stimulate all three kinds of cone cell in the eye and register as white.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup> Epson's first LCD projector, the VPJ-700 from January 1989, built its picture by "combining red, green, and blue beams of light" from three separate liquid crystal panels.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> Diamond Vision's 1980 stadium board put red, green, blue and a second green inside each pixel.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup> An LED wall does the same thing with tiny diodes, which is why full-color LED video had to wait until blue and green LEDs became widely available in the 1990s.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> The three researchers who got bright blue light out of a semiconductor in the early 1990s, after three decades of trying, shared the 2014 Nobel Prize in Physics for it.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<h3 id="what-is-pixel-pitch-and-how-is-it-different-from-resolution">What is pixel pitch, and how is it different from resolution?<a class="anchor" href="#what-is-pixel-pitch-and-how-is-it-different-from-resolution" aria-label="Link to this">#</a></h3>
+<p>Pixel pitch is the distance in millimeters from the center of one pixel to the center of the next.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> Resolution is how many pixels there are in total. On a TV the two are welded together by the size of the glass, but on an LED wall they come apart: you choose a pitch, then build the wall as wide as the budget allows, and the resolution falls out of the math. Barco's example is a 4K picture, 3,840 by 2,160 pixels, which needs fewer modules at 1.5 mm than at 2.5 mm because each module packs in more pixels.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> A smaller pitch means more pixels per square meter and a sharper picture up close; a bigger pitch costs less and holds up fine from the back of an arena.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup> Outdoor signage can sit at 8.33 mm,<sup class="fn"><a href="#src-8" data-n="8">8</a></sup> while indoor MicroLED walls such as Planar's DirectLight Ultra go down to 0.7 mm.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup></p>
+<h3 id="how-far-away-should-you-stand-from-an-led-wall">How far away should you stand from an LED wall?<a class="anchor" href="#how-far-away-should-you-stand-from-an-led-wall" aria-label="Link to this">#</a></h3>
+<p>Makers publish rules of thumb, and they do not agree. Daktronics says the optimal viewing distance in feet is about three times the pitch in millimeters, so a 10 mm screen looks best from about 30 feet.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> Barco works in meters and doubles the pitch, which puts the same 10 mm screen at 20 meters, roughly 66 feet.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup> Planar offers a quick "10x rule" (pitch times 10 gives feet) and a stricter "visual acuity distance" of pitch times 3,438, in millimeters, the point at which a viewer with 20/20 vision stops seeing individual pixels.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Pitch</th>
+<th>Daktronics (3x, feet)</th>
+<th>Barco (2x, meters)</th>
+<th>Planar 10x rule (feet)</th>
+<th>Planar visual acuity distance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 mm</td>
+<td>about 3 ft</td>
+<td>2 m</td>
+<td>10 ft</td>
+<td>11 ft 3 in (3.44 m)</td>
+</tr>
+<tr>
+<td>3 mm</td>
+<td>about 9 ft</td>
+<td>6 m</td>
+<td>30 ft</td>
+<td>33 ft 10 in (10.31 m)</td>
+</tr>
+<tr>
+<td>10 mm</td>
+<td>about 30 ft</td>
+<td>20 m</td>
+<td>100 ft</td>
+<td>112 ft 10 in (34.38 m)</td>
+</tr>
+</tbody>
+</table>
+<p>Barco and Planar describe their figures the same way, as the point where individual pixels disappear into a smooth picture, and still land far apart.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-6" data-n="6">6</a></sup> Barco adds that control rooms reading small text may need even more distance than its formula gives.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<h3 id="what-is-the-difference-between-nits-and-lumens">What is the difference between nits and lumens?<a class="anchor" href="#what-is-the-difference-between-nits-and-lumens" aria-label="Link to this">#</a></h3>
+<p>Nits measure how bright a surface looks; lumens measure how much light a source throws. A nit is one candela per square meter, a lumen is the total visible light a source produces, and lux is lumens landing on a square meter.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> That is why LED walls and TVs, which emit their own light, are rated in nits, and projectors, whose light depends on how big a screen it is spread across, are rated in lumens. ANSI lumens, defined by the American National Standards Institute, measure what the projector itself puts out, and BenQ notes they usually come in around 30 percent of the lumens of the light source inside.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup> Cinema specs still quote the foot-lambert, one candela per square foot.<sup class="fn"><a href="#src-11" data-n="11">11</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-12" data-n="12">12</a></sup></p>
+<p>The SMPTE digital cinema standard, approved April 18, 2006, sets a theater's white at 48 nits (14 foot-lamberts).<sup class="fn"><a href="#src-12" data-n="12">12</a></sup> The ITU's high dynamic range standard asks for a reference monitor that peaks at 1,000 nits or more.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> A virtual production tile like ROE's Black Pearl BP2V2 is calibrated to 1,500 nits,<sup class="fn"><a href="#src-14" data-n="14">14</a></sup> a touring outdoor tile like ROE's CB5 MKII to 6,000,<sup class="fn"><a href="#src-15" data-n="15">15</a></sup> and LG's GSEG083 outdoor signage to 7,000.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup> On the projector side, Epson's 1989 VPJ-700 managed about 100 lumens,<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> and Panasonic's large-venue PT-RQ50K is rated at 50,000.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup></p>
+<h3 id="what-do-refresh-rate-and-scan-rate-mean-on-an-led-screen">What do refresh rate and scan rate mean on an LED screen?<a class="anchor" href="#what-do-refresh-rate-and-scan-rate-mean-on-an-led-screen" aria-label="Link to this">#</a></h3>
+<p>Refresh rate is how many times per second the diodes are redrawn, and scan rate (or scan ratio) is how many rows of pixels share one driver chip. A 1:16 panel lights one row in every 16 at any instant, and the eye stitches the passes together into a whole picture.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> A lower ratio gives each driver fewer rows and leaves time for a higher refresh rate or more brightness steps.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup> The BP2V2, built for film sets, is a 1:8 scan panel with a 7,680 Hz refresh rate and 16-bit grayscale.<sup class="fn"><a href="#src-14" data-n="14">14</a></sup></p>
+<p>LEDs also dim by switching, not by turning down. Changing the current shifts an LED's color, so displays dim with pulse-width modulation: the diodes flick on and off, and the eye averages the pulses into a steady, dimmer glow.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup> DXOMARK puts OLED phone dimming at about 50 to 500 Hz, and measured a Galaxy Note20 Ultra with a 120 Hz screen refresh whose dimming pulsed at 240 Hz.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup> Refresh rate on a spec sheet and the rate at which the light actually blinks are two different numbers, which matters the moment a camera points at the screen (more on that in <a href="/led/">the LED chapter</a>).</p>
+<h3 id="what-is-color-gamut-and-what-do-rec-709-dci-p3-and-rec-2020-mean">What is color gamut, and what do Rec. 709, DCI-P3 and Rec. 2020 mean?<a class="anchor" href="#what-is-color-gamut-and-what-do-rec-709-dci-p3-and-rec-2020-mean" aria-label="Link to this">#</a></h3>
+<p>Color gamut is the range of colors a screen can show, usually drawn as a triangle on the CIE chart of everything the eye can see. Christie puts the three common standards side by side: Rec. 709, built for HDTV, covers 35.9 percent of visible colors; DCI-P3, the cinema standard, covers 53.6 percent; and Rec. 2020, published by the ITU in 2012 for ultra-high-definition TV, covers 75.8 percent.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> The ITU's HDR standard, BT.2100 from July 2016, specifies single-wavelength primaries: red at 630 nm, green at 532 nm, blue at 467 nm.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> Christie says pure red, green and blue laser projection reaches about 98 percent of Rec. 2020,<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> and Barco says RGB laser can reach it where laser phosphor cannot.<sup class="fn"><a href="#src-20" data-n="20">20</a></sup></p>
+<p>HDR is the brightness half of the same story. BT.2100 defines two ways to encode it, PQ and HLG, at 10 or 12 bits per color, with frame sizes up to 7,680 by 4,320 and frame rates up to 120 Hz; the PQ curve runs all the way to 10,000 nits.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup></p>
+<h3 id="what-does-contrast-ratio-mean-and-why-do-the-numbers-lie">What does contrast ratio mean, and why do the numbers lie?<a class="anchor" href="#what-does-contrast-ratio-mean-and-why-do-the-numbers-lie" aria-label="Link to this">#</a></h3>
+<p>Contrast ratio is the brightest white a screen can show divided by its darkest black. Epson's first LCD projector promised 100:1 or better in 1989.<sup class="fn"><a href="#src-2" data-n="2">2</a></sup> Outdoors, the real enemy is the sun: ambient light washes out the black, which is why LED makers add louvers and matte black coatings, and Daktronics shows two displays with the same listed contrast ratio performing very differently.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup> Indoors, the room takes its cut. RealD measured a sample cinema's system contrast at 600:1 with a projector rated 1,100:1, and Barco put a projector rated 1,000,000:1 at about 714:1 in the auditorium, once light scattering and reflecting around the room is counted.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup></p>
+<h3 id="how-did-projectors-get-from-candles-to-lasers">How did projectors get from candles to lasers?<a class="anchor" href="#how-did-projectors-get-from-candles-to-lasers" aria-label="Link to this">#</a></h3>
+<p>Projection started with a flame behind painted glass. The Magic Lantern Society traces a drawing of a projected devil to about 1420 and a working lantern in Christiaan Huygens's hands by November 1659, lit by candles and later by limelight, arc lamps and mineral oil lamps.<sup class="fn"><a href="#src-23" data-n="23">23</a></sup> Television went big almost at once: RCA's Harold Law showed a 10-foot CRT-projected image in 1937, and by 1951 about 100 theaters had television projection, roughly three quarters of it from RCA.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup> For bigger rooms, the Swiss Eidophor shone a xenon lamp through a thin film of oil that an electron beam rippled into an image; later models filled screens of about 40 by 50 feet with more than 10,000 lumens and threw the picture more than 650 feet.<sup class="fn"><a href="#src-25" data-n="25">25</a></sup> Three-tube CRT projectors such as the 1972 Advent VideoBeam and Sony's VPH series carried video projection for decades; by the 1998 InfoComm show only six were left in the computer-resolution categories.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup></p>
+<p>Projectors fall into a few families:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>How it makes the picture</th>
+<th>Dated milestone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CRT (three-tube)</td>
+<td>Red, green and blue picture tubes, each with its own lens</td>
+<td>Advent VideoBeam, 1972<sup class="fn"><a href="#src-24" data-n="24">24</a></sup></td>
+</tr>
+<tr>
+<td>Oil-film light valve (Eidophor)</td>
+<td>Electron beam ripples an oil film; schlieren optics turn ripples into light</td>
+<td>Gretag production from 1958<sup class="fn"><a href="#src-24" data-n="24">24</a></sup></td>
+</tr>
+<tr>
+<td>3LCD</td>
+<td>Light split into red, green, blue, each through its own transmissive LCD panel</td>
+<td>Epson VPJ-700, January 1989<sup class="fn"><a href="#src-2" data-n="2">2</a></sup></td>
+</tr>
+<tr>
+<td>DLP</td>
+<td>Up to two million micromirrors per chip tilt thousands of times a second<sup class="fn"><a href="#src-26" data-n="26">26</a></sup></td>
+<td>Larry Hornbeck's DMD, 1987<sup class="fn"><a href="#src-27" data-n="27">27</a></sup></td>
+</tr>
+<tr>
+<td>LCoS (JVC D-ILA)</td>
+<td>Liquid crystal over mirror-like pixel electrodes on a silicon chip</td>
+<td>D-ILA production began 1997<sup class="fn"><a href="#src-28" data-n="28">28</a></sup></td>
+</tr>
+<tr>
+<td>Laser phosphor</td>
+<td>Blue lasers hit a yellow phosphor wheel to make white</td>
+<td>Barco large-venue laser phosphor range, March 2017<sup class="fn"><a href="#src-29" data-n="29">29</a></sup></td>
+</tr>
+<tr>
+<td>RGB laser</td>
+<td>Separate red, green and blue lasers</td>
+<td>Barco began laser development in 2010, RGB first<sup class="fn"><a href="#src-20" data-n="20">20</a></sup></td>
+</tr>
+</tbody>
+</table>
+<p>The DLP chip is the one Hornbeck invented at Texas Instruments, and on June 18, 1999, he sat in a Burbank theater for <em>Star Wars: Episode I - The Phantom Menace</em> projected through it, which he called "the first digital exhibition of a major motion picture."<sup class="fn"><a href="#src-27" data-n="27">27</a></sup> That June, two 12,000-lumen ILA light-valve projectors from Hughes-JVC showed the film to paying audiences in Los Angeles and New York.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup> Single-chip DLP can show nearly 17 million colors and three-chip DLP about 35 trillion.<sup class="fn"><a href="#src-26" data-n="26">26</a></sup> Casio introduced its first laser and LED hybrid projector in 2010,<sup class="fn"><a href="#src-30" data-n="30">30</a></sup> and Barco lays out the tradeoff plainly: laser phosphor typically lands around 15,000 to 25,000 lumens and fades to half brightness after about 30,000 hours, while RGB laser reaches up to about 60,000 lumens and holds 80 percent over a similar life.<sup class="fn"><a href="#src-20" data-n="20">20</a></sup></p>
+<section class="mod" id="tech"><div class="mod-head"><p class="kick">The panel</p><h3>23 screen technologies</h3><p>Years and makers as each source states them.</p></div><div class="tools"><label class="sr" for="te-q">Search</label><input id="te-q" type="search" placeholder="DLP, LED, plasma, laser..." autocomplete="off"><span class="cnt" id="te-cnt"></span></div><div class="tbl"><table class="dc"><thead><tr><th>Technology</th><th>How it makes light</th><th>Used for</th></tr></thead><tbody id="te-list"><tr data-k="" data-s="magic lantern christiaan huygens (working lantern by november 1659) 1659 a flame, later limelight, arc or oil lamp, shines through a painted glass slide and a lens onto a wall or screen. lantern shows, phantasmagoria, lectures"><td class="nm">Magic lantern<br><span class="ex">Christiaan Huygens (working lantern by November 1659) · 1659</span></td><td>A flame, later limelight, arc or oil lamp, shines through a painted glass slide and a lens onto a wall or screen.</td><td>Lantern shows, phantasmagoria, lectures <a class="s" href="https://magiclantern.org.uk/history/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="pepper&#x27;s ghost royal polytechnic institution, london (pepper) 1862 a brightly lit figure hidden below the stage is reflected in a sheet of plate glass the audience cannot see. theater illusions; first staged in dickens&#x27;s the haunted man"><td class="nm">Pepper&#x27;s ghost<br><span class="ex">Royal Polytechnic Institution, London (Pepper) · 1862</span></td><td>A brightly lit figure hidden below the stage is reflected in a sheet of plate glass the audience cannot see.</td><td>Theater illusions; first staged in Dickens&#x27;s The Haunted Man <a class="s" href="https://recordsandarchives.westminster.ac.uk/ghosts-and-pantos-at-the-rpi" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="scophony mechanical projection scophony 1930s a spinning drum at 39,690 rpm and light-modulating cells build a 441-line television image. theater television screens up to 9 by 12 feet"><td class="nm">Scophony mechanical projection<br><span class="ex">Scophony · 1930s</span></td><td>A spinning drum at 39,690 rpm and light-modulating cells build a 441-line television image.</td><td>Theater television screens up to 9 by 12 feet <a class="s" href="https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="crt projector (theater) rca 1948 a 15-inch cathode ray tube at 80 kv is projected through a schmidt mirror. theater television; about 100 installs by 1951"><td class="nm">CRT projector (theater)<br><span class="ex">RCA · 1948</span></td><td>A 15-inch cathode ray tube at 80 kV is projected through a Schmidt mirror.</td><td>Theater television; about 100 installs by 1951 <a class="s" href="https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="eidophor gretag (from fritz fischer&#x27;s zurich design) 1958 an electron beam ripples a thin oil film; schlieren bars and slits turn the ripples into light from a xenon lamp. very large screens, up to about 40 by 50 feet"><td class="nm">Eidophor<br><span class="ex">Gretag (from Fritz Fischer&#x27;s Zurich design) · 1958</span></td><td>An electron beam ripples a thin oil film; schlieren bars and slits turn the ripples into light from a xenon lamp.</td><td>Very large screens, up to about 40 by 50 feet <a class="s" href="https://earlytelevision.org/yanczer_eidophor.html" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="talaria light valve general electric 1958 an oil-film light valve projector; the three-valve 3lv version reached about 7,000 lumens. large-screen projection, pilot-training simulators"><td class="nm">Talaria light valve<br><span class="ex">General Electric · 1958</span></td><td>An oil-film light valve projector; the three-valve 3LV version reached about 7,000 lumens.</td><td>Large-screen projection, pilot-training simulators <a class="s" href="https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="plasma display panel university of illinois (bitzer, slottow, willson) 1964 each pixel is a tiny gas discharge cell that glows like a neon sign and holds its state. plato terminals, later flat-panel televisions"><td class="nm">Plasma display panel<br><span class="ex">University of Illinois (Bitzer, Slottow, Willson) · 1964</span></td><td>Each pixel is a tiny gas discharge cell that glows like a neon sign and holds its state.</td><td>PLATO terminals, later flat-panel televisions <a class="s" href="https://ece.illinois.edu/about/history/hall-of-fame/plasmas" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="three-tube crt video projector advent (videobeam), sony (vph series) 1972 separate red, green and blue picture tubes, each with its own lens, converge on the screen. home theater, boardrooms, events"><td class="nm">Three-tube CRT video projector<br><span class="ex">Advent (VideoBeam), Sony (VPH series) · 1972</span></td><td>Separate red, green and blue picture tubes, each with its own lens, converge on the screen.</td><td>Home theater, boardrooms, events <a class="s" href="https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="diamond vision mitsubishi electric 1980 a matrix of small crt lighting tubes, each a pixel with red, green, blue and green sub-pixels. stadium video boards"><td class="nm">Diamond Vision<br><span class="ex">Mitsubishi Electric · 1980</span></td><td>A matrix of small CRT lighting tubes, each a pixel with red, green, blue and green sub-pixels.</td><td>Stadium video boards <a class="s" href="https://ethw.org/Milestones:Outdoor_large-scale_color_display_system%2C_1980" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="oled eastman kodak (ching tang, steven van slyke) 1987 thin organic layers emit light directly, with no backlight. phones, tvs, monitors"><td class="nm">OLED<br><span class="ex">Eastman Kodak (Ching Tang, Steven Van Slyke) · 1987</span></td><td>Thin organic layers emit light directly, with no backlight.</td><td>Phones, TVs, monitors <a class="s" href="https://rochester.edu/newscenter/?p=70712" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="dlp (dmd) texas instruments (larry hornbeck) 1987 up to two million micromirrors, each narrower than a human hair, tilt thousands of times a second. cinema, rental and office projectors"><td class="nm">DLP (DMD)<br><span class="ex">Texas Instruments (Larry Hornbeck) · 1987</span></td><td>Up to two million micromirrors, each narrower than a human hair, tilt thousands of times a second.</td><td>Cinema, rental and office projectors <a class="s" href="https://lemelson.mit.edu/resources/larry-hornbeck" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="3lcd projector seiko epson (vpj-700) 1989 three transmissive polysilicon lcd panels, one each for red, green and blue, recombined into one picture. video and data projection"><td class="nm">3LCD projector<br><span class="ex">Seiko Epson (VPJ-700) · 1989</span></td><td>Three transmissive polysilicon LCD panels, one each for red, green and blue, recombined into one picture.</td><td>Video and data projection <a class="s" href="https://corporate-origin.epson.biz/en/about/history/milestone-products/1989-1-vpj700.html" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="led video wall (touring) saco technologies (u2 popmart) 1997 led modules on 22 folding columns of aluminum tubes, spaced about 95 mm apart, eight leds per pixel. stadium concert tours"><td class="nm">LED video wall (touring)<br><span class="ex">SACO Technologies (U2 PopMart) · 1997</span></td><td>LED modules on 22 folding columns of aluminum tubes, spaced about 95 mm apart, eight LEDs per pixel.</td><td>Stadium concert tours <a class="s" href="https://www.livedesignonline.com/u2-s-super-popmart-willie-williams-pushes-a-kitxchy-cart-full-pop-culture-icons-band-s-mega-tour" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="d-ila (lcos) jvc (now jvckenwood) 1997 liquid crystal sits over mirror-like pixel electrodes on a silicon chip with cmos drive circuits. 4k and 8k projectors"><td class="nm">D-ILA (LCoS)<br><span class="ex">JVC (now JVCKENWOOD) · 1997</span></td><td>Liquid crystal sits over mirror-like pixel electrodes on a silicon chip with CMOS drive circuits.</td><td>4K and 8K projectors <a class="s" href="https://www.jvckenwood.com/en/technology/dila-device/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="e-paper (electrophoretic) e ink (mit media lab spin-out) 1997 microcapsules of charged white and black particles in oil move under an electric field; emits no light. e-readers, signage"><td class="nm">E-paper (electrophoretic)<br><span class="ex">E Ink (MIT Media Lab spin-out) · 1997</span></td><td>Microcapsules of charged white and black particles in oil move under an electric field; emits no light.</td><td>E-readers, signage <a class="s" href="https://www.sciencefriday.com/articles/how-electronic-ink-was-invented/" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="rental led tile barco (dlite) 1998 a robust led tile aimed at fixed outdoor installs that also served rental, though heavy for it. outdoor screens, rental"><td class="nm">Rental LED tile<br><span class="ex">Barco (Dlite) · 1998</span></td><td>A robust LED tile aimed at fixed outdoor installs that also served rental, though heavy for it.</td><td>Outdoor screens, rental <a class="s" href="https://www.barco.com/en/news/news-insights/2021-11-30-the-history-of-led" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="laser and led hybrid projector casio 2010 a lamp-free light source combining laser and led. education and business projection"><td class="nm">Laser and LED hybrid projector<br><span class="ex">Casio · 2010</span></td><td>A lamp-free light source combining laser and LED.</td><td>Education and business projection <a class="s" href="https://projectors.casio.co.uk/blog/2020-celebrating-10-years-of-lampfree" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="laser phosphor projector barco and others 2017 blue lasers, sometimes with red, strike a yellow phosphor wheel to create white light. large venues, events, cinema"><td class="nm">Laser phosphor projector<br><span class="ex">Barco and others · 2017</span></td><td>Blue lasers, sometimes with red, strike a yellow phosphor wheel to create white light.</td><td>Large venues, events, cinema <a class="s" href="https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="rgb laser projector barco and others 2010s separate red, green and blue lasers; barco puts rgb models at up to about 60,000 lumens. cinema, large venues"><td class="nm">RGB laser projector<br><span class="ex">Barco and others · 2010s</span></td><td>Separate red, green and blue lasers; Barco puts RGB models at up to about 60,000 lumens.</td><td>Cinema, large venues <a class="s" href="https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="smd led tile roe visual (black pearl bp2v2) 2020s surface-mounted rgb led packages (smd 1515) at 2.84 mm pitch, 1,500 nits, 7,680 hz refresh. virtual production, indoor stages"><td class="nm">SMD LED tile<br><span class="ex">ROE Visual (Black Pearl BP2V2) · 2020s</span></td><td>Surface-mounted RGB LED packages (SMD 1515) at 2.84 mm pitch, 1,500 nits, 7,680 Hz refresh.</td><td>Virtual production, indoor stages <a class="s" href="https://www.roevisual.com/products/black-pearl-2v2" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="cob led various 2020s many tiny led chips mounted directly on one board and sealed under resin or silicone. fine-pitch indoor walls"><td class="nm">COB LED<br><span class="ex">Various · 2020s</span></td><td>Many tiny LED chips mounted directly on one board and sealed under resin or silicone.</td><td>Fine-pitch indoor walls <a class="s" href="https://www.avixa.org/explore/articles/chip-on-board" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="microled samsung (the wall) 2018 micrometer-scale self-emitting leds with no color filter or backlight, in modular panels. large premium displays"><td class="nm">MicroLED<br><span class="ex">Samsung (The Wall) · 2018</span></td><td>Micrometer-scale self-emitting LEDs with no color filter or backlight, in modular panels.</td><td>Large premium displays <a class="s" href="https://news.samsung.com/us/samsung-the-wall-microled-146-inch-tv-ces2018" rel="noopener" target="_blank">source</a></td></tr><tr data-k="" data-s="transparent led mesh saco technologies (v-thru) 2015 lightweight, semi-transparent led panels with open space between pixels. concert stages; u2&#x27;s 2015 tour"><td class="nm">Transparent LED mesh<br><span class="ex">SACO Technologies (V-Thru) · 2015</span></td><td>Lightweight, semi-transparent LED panels with open space between pixels.</td><td>Concert stages; U2&#x27;s 2015 tour <a class="s" href="https://prnewswire.com/news-releases/saco-delivers-innovative-see-through-led-video-screens-for-the-u2-innocence--experience-tour-2015-507096891.html" rel="noopener" target="_blank">source</a></td></tr></tbody></table></div></section>
+<h3 id="how-do-plasma-oled-microled-and-e-paper-make-light">How do plasma, OLED, MicroLED and e-paper make light?<a class="anchor" href="#how-do-plasma-oled-microled-and-e-paper-make-light" aria-label="Link to this">#</a></h3>
+<p>Each one lights or shapes the pixel itself instead of shining a lamp through it. Plasma came first, invented at the University of Illinois in 1964 by Donald Bitzer, H. Gene Slottow and student Robert Willson for the PLATO teaching network; each pixel "glowed like a little neon sign" and stayed lit until it was told to change.<sup class="fn"><a href="#src-31" data-n="31">31</a></sup> OLED, which needs none of the backlight an LCD depends on, traces to Ching Tang's 1987 paper at Eastman Kodak, with Steven Van Slyke as co-inventor.<sup class="fn"><a href="#src-32" data-n="32">32</a></sup> Samsung's "The Wall," shown January 7, 2018, builds the picture from micrometer-scale LEDs that serve as their own light, with no color filter and no backlight, in bezel-less modules that join into larger shapes.<sup class="fn"><a href="#src-33" data-n="33">33</a></sup> E-paper goes the other way and emits nothing: E Ink's microcapsules, first made to move on January 23, 1997, hold charged white and black particles in oil that an electric field pulls to the surface.<sup class="fn"><a href="#src-34" data-n="34">34</a></sup> And one trick uses no screen at all: Pepper's ghost, introduced at London's Royal Polytechnic Institution on Christmas Eve 1862 in a staging of Dickens's <em>The Haunted Man</em>, reflects a brightly lit figure hidden below the stage in a sheet of plate glass the audience cannot see.<sup class="fn"><a href="#src-35" data-n="35">35</a></sup></p></article>
+<section class="qa"><h2>Quick answers</h2><dl><dt>What is pixel pitch?</dt><dd>Pixel pitch is the distance in millimeters from the center of one pixel to the center of the next. A smaller number means a denser, sharper screen up close.</dd><dt>How far away should I stand from an LED wall?</dt><dd>Makers disagree. Daktronics says about 3 feet per millimeter of pitch, Barco says 2 meters per millimeter, and Planar&#x27;s 10x rule gives 10 feet per millimeter.</dd><dt>What is the difference between nits and lumens?</dt><dd>Nits measure how bright a surface looks, in candelas per square meter, and are used for LED walls and TVs. Lumens measure the total light a source puts out and are used for projectors.</dd><dt>What is laser phosphor?</dt><dd>A projector light source where blue lasers strike a yellow phosphor wheel to make white light. RGB laser projectors use separate red, green and blue lasers instead.</dd></dl></section>
+<p class="fix"><a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi%20-%20basics">Spot a mistake? Tell us.</a></p>
+<nav class="pn"><span></span><a class="nx" href="/history/"><span>Next</span>Magic lanterns to the movie screen</a></nav>
+<section class="refs"><h2>Sources for this chapter</h2><ol><li id="src-1" value="1"><a href="https://micro.magnet.fsu.edu/primer/java/scienceopticsu/primarycolors/additiveprimaries" rel="noopener" target="_blank">Molecular Expressions (Florida State University): Primary Additive Colors</a></li><li id="src-2" value="2"><a href="https://corporate-origin.epson.biz/en/about/history/milestone-products/1989-1-vpj700.html" rel="noopener" target="_blank">Seiko Epson: VPJ-700 - Introduced the first Epson LCD projector for sale</a></li><li id="src-3" value="3"><a href="https://ethw.org/Milestones:Outdoor_large-scale_color_display_system%2C_1980" rel="noopener" target="_blank">IEEE / ETHW: Milestones - Outdoor Large-Scale Color Display System, 1980</a></li><li id="src-4" value="4"><a href="https://www.barco.com/en/news/news-insights/2021-11-30-the-history-of-led" rel="noopener" target="_blank">Barco: The history of LED</a></li><li id="src-5" value="5"><a href="https://www.nobelprize.org/prizes/physics/2014/press-release/" rel="noopener" target="_blank">The Nobel Prize: Press release - The Nobel Prize in Physics 2014</a></li><li id="src-6" value="6"><a href="https://www.planar.com/blog/2025/1/14/what-is-pixel-pitch-and-why-does-it-matter" rel="noopener" target="_blank">Planar: What is Pixel Pitch and Why Does It Matter?</a></li><li id="src-7" value="7"><a href="https://www.barco.com/en/news/2020-03-11-ledtalks-what-is-pixelpitch" rel="noopener" target="_blank">Barco: About pixel pitch and viewing distance for LED walls</a></li><li id="src-8" value="8"><a href="https://lg.com/ae/business/led-signage/lg-gseg083-gr" rel="noopener" target="_blank">LG: GSEG083-GR outdoor LED signage</a></li><li id="src-9" value="9"><a href="https://www.planar.com/products/led-video-walls/planar-directlight-ultra/planar-directlight-ultra-specifications" rel="noopener" target="_blank">Planar: Planar DirectLight Ultra Series specifications</a></li><li id="src-10" value="10"><a href="https://www.daktronics.com/en-us/support/kb/000030569" rel="noopener" target="_blank">Daktronics: LED Displays - How to Determine Optimal Viewing Distance?</a></li><li id="src-11" value="11"><a href="https://www.benq.com/en-us/knowledge-center/knowledge/the-different-units-of-brightness-for-projectors-lumens-lux-foot-lamberts-nits-and-ansi-lumens.html" rel="noopener" target="_blank">BenQ: The Different Units of Brightness for Projectors. Lumens, Lux, Foot-Lamberts, Nits, and ANSI Lumens</a></li><li id="src-12" value="12"><a href="https://pub.smpte.org/doc/st431-1/20060418-pub/st0431-1-2006.pdf" rel="noopener" target="_blank">SMPTE: SMPTE 431-1-2006 D-Cinema Quality - Screen Luminance Level, Chromaticity and Uniformity</a></li><li id="src-13" value="13"><a href="https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-0-201607-S!!PDF-E.pdf" rel="noopener" target="_blank">ITU: Recommendation ITU-R BT.2100-0 - Image parameter values for high dynamic range television for use in production and international programme exchange</a></li><li id="src-14" value="14"><a href="https://www.roevisual.com/products/black-pearl-2v2" rel="noopener" target="_blank">ROE Visual: Black Pearl 2V2</a></li><li id="src-15" value="15"><a href="https://europe.4wall.com/rentals/9759078/5-77mm-roe-cb5-mkii" rel="noopener" target="_blank">4Wall Entertainment: ROE CB5 MKII 5.77mm LED Panel - Rental, Outdoor IP65, 600x1200mm</a></li><li id="src-16" value="16"><a href="https://docs.connect.panasonic.com/projector/products/rq50k/" rel="noopener" target="_blank">Panasonic Connect: PT-RQ50K Large Venue 3-Chip DLP Projector</a></li><li id="src-17" value="17"><a href="https://www.planar.com/blog/2023/4/4/lower-scan-means-higher-performance-for-on-camera-led" rel="noopener" target="_blank">Planar: Lower Scan Means Higher Performance for On-Camera LED</a></li><li id="src-18" value="18"><a href="https://www.dxomark.com/flicker-the-display-affliction/" rel="noopener" target="_blank">DXOMARK: Flicker, the display affliction</a></li><li id="src-19" value="19"><a href="https://christiedigital.com/spotlight/whats-rec-2020" rel="noopener" target="_blank">Christie: Understanding Rec. 2020</a></li><li id="src-20" value="20"><a href="https://www.barco.com/en/news/2017-04-13-10-frequently-asked-questions-faq-on-laser-phosphor-and" rel="noopener" target="_blank">Barco: 10 Frequently Asked Questions (FAQ) on laser phosphor and RGB laser</a></li><li id="src-21" value="21"><a href="https://www.daktronics.com/blog/the-power-of-brightness-contrast" rel="noopener" target="_blank">Daktronics: The Power of Brightness + Contrast</a></li><li id="src-22" value="22"><a href="https://displaydaily.com/measuring-cinema-contrast-an-update/" rel="noopener" target="_blank">Display Daily (Chris Chinnock): Measuring Cinema Contrast - an Update</a></li><li id="src-23" value="23"><a href="https://magiclantern.org.uk/history/" rel="noopener" target="_blank">The Magic Lantern Society: A history of the Magic Lantern</a></li><li id="src-24" value="24"><a href="https://archive.informationdisplay.org/id-archive/2008/may/the-evolution-of-projection-displays-part-i-from" rel="noopener" target="_blank">Information Display (Matthew S. Brennesholtz): The Evolution of Projection Displays. Part I - From Mechanical Scanners to Microdisplays</a></li><li id="src-25" value="25"><a href="https://earlytelevision.org/yanczer_eidophor.html" rel="noopener" target="_blank">Early Television Museum: The Eidophor Television System</a></li><li id="src-26" value="26"><a href="https://lemelson.mit.edu/resources/larry-hornbeck" rel="noopener" target="_blank">Lemelson-MIT: Larry Hornbeck</a></li><li id="src-27" value="27"><a href="https://spectrum.ieee.org/chip-hall-of-fame-texas-instruments-digital-micromirror-device" rel="noopener" target="_blank">IEEE Spectrum: Chip Hall of Fame - Texas Instruments Digital Micromirror Device</a></li><li id="src-28" value="28"><a href="https://www.jvckenwood.com/en/technology/dila-device/" rel="noopener" target="_blank">JVCKENWOOD: D-ILA Device Technology</a></li><li id="src-29" value="29"><a href="https://www.barco.com/en/about/this-is-barco/timeline" rel="noopener" target="_blank">Barco: Barco timeline</a></li><li id="src-30" value="30"><a href="https://projectors.casio.co.uk/blog/2020-celebrating-10-years-of-lampfree" rel="noopener" target="_blank">Casio Projectors: 2020 - Celebrating 10 years of Lampfree</a></li><li id="src-31" value="31"><a href="https://ece.illinois.edu/about/history/hall-of-fame/plasmas" rel="noopener" target="_blank">University of Illinois Electrical and Computer Engineering: Plasma Display</a></li><li id="src-32" value="32"><a href="https://rochester.edu/newscenter/?p=70712" rel="noopener" target="_blank">University of Rochester NewsCenter: Researcher honored as Thomson Reuters Citation Laureate</a></li><li id="src-33" value="33"><a href="https://news.samsung.com/us/samsung-the-wall-microled-146-inch-tv-ces2018" rel="noopener" target="_blank">Samsung Newsroom: Samsung Unveils &quot;The Wall,&quot; the World&#x27;s First Modular MicroLED 146-inch TV</a></li><li id="src-34" value="34"><a href="https://www.sciencefriday.com/articles/how-electronic-ink-was-invented/" rel="noopener" target="_blank">Science Friday: How Electronic Ink Was Invented</a></li><li id="src-35" value="35"><a href="https://recordsandarchives.westminster.ac.uk/ghosts-and-pantos-at-the-rpi" rel="noopener" target="_blank">University of Westminster Records and Archives: Ghosts and Pantos at the RPI</a></li></ol></section>
+</main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any company, artist, venue or brand named here. Shows, visuals and product names belong to their owners. General information, not legal advice.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 324 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=screen.cold.fyi">hello@thirdpolararch.com</a></p><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : !window.matchMedia("(prefers-color-scheme: light)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "House lights" : "Lights down"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("screen-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["sh", "#shows"], ["te", "#tech"], ["to", "#tools"], ["st", "#studios"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the LED wall: content, pixel pitch, type and a dead tile */
+  var wl = $("wall");
+  if (wl) {
+    var cv = $("led"), cx = cv.getContext("2d"), tag = $("w-tag"), wd = $("w-word"), tl = $("w-tile");
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var src = "bars", pitch = 3.9, dead = false, t0 = 0, raf = 0, txt = "SCREEN";
+    var BARS = [[192,192,192],[192,192,0],[0,192,192],[0,192,0],[192,0,192],[192,0,0],[0,0,192]];
+    var FONT = document.createElement("canvas"), fx = FONT.getContext("2d");
+    function cell() { return { "10": 16, "6": 11, "3.9": 7, "2.6": 5 }[String(pitch)] || 7; }
+    function glyphs(cols, rows) {
+      FONT.width = cols; FONT.height = rows; fx.clearRect(0, 0, cols, rows);
+      fx.fillStyle = "#fff"; fx.textAlign = "center"; fx.textBaseline = "middle";
+      var size = rows * 0.78; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif";
+      while (fx.measureText(txt).width > cols * 0.92 && size > 4) { size -= 1; fx.font = "800 " + size + "px 'Big Shoulders Display', 'Arial Narrow', sans-serif"; }
+      fx.fillText(txt || " ", cols / 2, rows / 2 + 1);
+      return fx.getImageData(0, 0, cols, rows).data;
+    }
+    function color(x, y, cols, rows, t, g) {
+      if (src === "bars") { var b = BARS[Math.min(6, Math.floor(x / cols * 7))]; return y > rows * 0.78 ? (x < cols / 7 ? [0, 33, 76] : x < cols * 2 / 7 ? [240, 240, 240] : x < cols * 3 / 7 ? [50, 0, 106] : [12, 12, 12]) : b; }
+      if (src === "plasma") { var v = Math.sin(x / 6 + t) + Math.sin(y / 5 - t * 1.3) + Math.sin((x + y) / 9 + t * 0.7); return [128 + 127 * Math.sin(v * 1.6), 128 + 127 * Math.sin(v * 1.6 + 2.1), 128 + 127 * Math.sin(v * 1.6 + 4.2)]; }
+      if (src === "type") { var k = (y * cols + x) * 4, on = g[k + 3] > 90; var h = (x / cols + t * 0.08) % 1; return on ? [255 * Math.abs(Math.sin(h * 6.28)), 224, 232 * Math.abs(Math.cos(h * 3.14))] : [6, 8, 10]; }
+      var on2 = Math.floor(t * 4) % 2 === 0; return on2 ? [150, 154, 158] : [24, 26, 28];
+    }
+    function draw(t) {
+      var W = cv.width, H = cv.height, c = cell(), cols = Math.floor(W / c), rows = Math.floor(H / c);
+      var g = src === "type" ? glyphs(cols, rows) : null;
+      cx.fillStyle = "#000"; cx.fillRect(0, 0, W, H);
+      var ox = (W - cols * c) / 2, oy = (H - rows * c) / 2, r = c * 0.36;
+      var tileC = Math.max(4, Math.round(cols / 6)), tileR = Math.max(3, Math.round(rows / 4)), tx = Math.floor(cols * 0.58), ty = Math.floor(rows * 0.22);
+      for (var y = 0; y < rows; y++) for (var x = 0; x < cols; x++) {
+        if (dead && x >= tx && x < tx + tileC && y >= ty && y < ty + tileR) continue;
+        var p = color(x, y, cols, rows, t, g);
+        cx.fillStyle = "rgb(" + (p[0] | 0) + "," + (p[1] | 0) + "," + (p[2] | 0) + ")";
+        cx.beginPath(); cx.arc(ox + x * c + c / 2, oy + y * c + c / 2, r, 0, 6.2832); cx.fill();
+      }
+      tag.textContent = "P" + pitch + " · " + cols + " x " + rows + " PIXELS" + (dead ? " · TILE DOWN" : "");
+    }
+    function loop(ts) { draw(ts / 1000); raf = requestAnimationFrame(loop); }
+    function go() {
+      cancelAnimationFrame(raf);
+      if (still || src === "bars") { draw(src === "strobe" ? 0.2 : 1.3); return; }
+      raf = requestAnimationFrame(loop);
+    }
+    function seg(id, fn) {
+      var g = $(id);
+      g.addEventListener("click", function (e) {
+        var b = e.target.closest("button"); if (!b) return;
+        [].forEach.call(g.querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        fn(b.getAttribute("data-v")); go();
+      });
+    }
+    seg("w-src", function (v) { src = v; });
+    seg("w-pitch", function (v) { pitch = v; });
+    wd.addEventListener("input", function () { txt = wd.value.toUpperCase().slice(0, 14); src = "type";
+      [].forEach.call($("w-src").querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-v") === "type")); }); go(); });
+    tl.addEventListener("click", function () { dead = !dead; tl.setAttribute("aria-pressed", String(dead)); tl.textContent = dead ? "Swap the tile" : "Drop a tile"; go(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
+    document.addEventListener("visibilitychange", function () { if (document.hidden) cancelAnimationFrame(raf); else go(); });
+  }
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+})();
+</script></body></html>

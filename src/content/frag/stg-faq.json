@@ -1,0 +1,52 @@
+[
+ {
+  "q": "How big is the screen inside the Sphere in Las Vegas?",
+  "a": "About 160,000 square feet of LED at 16K by 16K resolution, rising 240 feet. The outside Exosphere adds 580,000 square feet of LED.",
+  "section": "stage"
+ },
+ {
+  "q": "What does IMAG mean at a concert?",
+  "a": "Image magnification: live close-ups of the performers shown on screens beside the stage or farther back in the crowd.",
+  "section": "stage"
+ },
+ {
+  "q": "How big was U2's PopMart screen?",
+  "a": "50 by 150 feet, built from LED modules supplied by Montreal's SACO. The tour opened in Las Vegas in April 1997.",
+  "section": "stage"
+ },
+ {
+  "q": "What is the largest projection mapping in the world?",
+  "a": "Guinness lists 30,662 square meters on One Za'abeel in Dubai as the largest temporary architectural display and 13,904.956 square meters on the Tokyo Metropolitan Government building as the largest permanent one, both set in February 2024.",
+  "section": "projection"
+ },
+ {
+  "q": "How does projection mapping work?",
+  "a": "Designers build a virtual model of the surface, often from a 3D point cloud, make content to fit it, then warp and blend several projectors on site so the image lines up with the architecture.",
+  "section": "projection"
+ },
+ {
+  "q": "How big was The Mandalorian's LED volume?",
+  "a": "ILM describes a 20-foot-high, 270-degree LED wall with an LED ceiling around a 75-foot-diameter performance space.",
+  "section": "xr"
+ },
+ {
+  "q": "Why do LED walls cause moire on camera?",
+  "a": "The camera sensor's grid and the LED pixel grid interfere when they nearly line up. Crews often keep the background slightly soft to hide it.",
+  "section": "xr"
+ },
+ {
+  "q": "What is an XR stage?",
+  "a": "An LED stage with tracked cameras and a real-time engine that adds graphics in front of and behind a performer for broadcast, used on shows such as the 2020 MTV VMAs.",
+  "section": "xr"
+ },
+ {
+  "q": "How long does it take to plan a projection mapping show?",
+  "a": "Projects have been done in a week, but ambitious ones take a year or more. Christie's sample schedule starts six months out, with the site survey and virtual model at four months and equipment arriving two days before the show.",
+  "section": "projection"
+ },
+ {
+  "q": "Can an LED volume replace film lights?",
+  "a": "Not entirely. The wall acts like a large softbox rather than a point source, so crews add conventional lights for hard sunlight and often use the wall as fill with on-set lights as the key.",
+  "section": "xr"
+ }
+]
