@@ -1,0 +1,125 @@
+{
+ "name": "The Screen",
+ "titles": {
+  "content": "Who makes concert visuals, and how",
+  "history": "Screens before cinema: magic lanterns to Todd-AO",
+  "stage": "Giant screens on tour: Zoo TV, PopMart, the Sphere",
+  "vj": "What a VJ is, and the software VJs use",
+  "led": "LED walls explained: pixel pitch, processors, moiré",
+  "lightshow": "Liquid light shows: the Fillmore, Joshua, UFO",
+  "flicker": "Flicker, strobes and photosensitive epilepsy",
+  "basics": "How screens make light and color: nits, pitch, gamut"
+ },
+ "noticed": [
+  [
+   "The stage screen is striped on my phone",
+   "/led/#why-do-led-walls-flicker-or-show-moir-on-phone-and-camera-video"
+  ],
+  [
+   "I can see the dots",
+   "/basics/#how-far-away-should-you-stand-from-an-led-wall"
+  ],
+  [
+   "The kiss cam found us",
+   "/jumbotron/#where-did-the-kiss-cam-come-from"
+  ],
+  [
+   "The strobes made me feel ill",
+   "/flicker/#can-strobe-lights-at-concerts-and-festivals-cause-seizures"
+  ],
+  [
+   "The desert behind him isn't real",
+   "/xr/#what-is-virtual-production"
+  ],
+  [
+   "The building is moving",
+   "/projection/#how-does-projection-mapping-work"
+  ],
+  [
+   "Blobs of color on the ceiling",
+   "/lightshow/#what-is-a-liquid-light-show"
+  ],
+  [
+   "Who's playing the visuals?",
+   "/vj/#what-does-vj-stand-for"
+  ],
+  [
+   "It's too bright to look at",
+   "/flicker/#how-bright-is-too-bright-for-a-big-screen-at-night"
+  ],
+  [
+   "A cartoon put kids in the hospital",
+   "/flicker/#what-happened-with-the-pok-mon-episode-in-1997"
+  ],
+  [
+   "The whole stadium is a screen",
+   "/jumbotron/#what-is-the-biggest-screen-in-a-stadium"
+  ],
+  [
+   "The singer's face, 60 feet tall",
+   "/stage/#what-is-imag-at-a-concert"
+  ]
+ ],
+ "headings": {},
+ "also": {
+  "led": {
+   "why-do-led-walls-flicker-or-show-moir-on-phone-and-camera-video": "lines camera video wavy stripes"
+  }
+ },
+ "nextdoor": {
+  "history": [
+   {
+    "at": "how-did-cinema-projectors-make-light-from-carbon-arc-to-digital",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/rare/#what-did-projectors-use-before-light-bulbs",
+    "text": "The light used to be an electric arc you had to feed"
+   },
+   {
+    "at": "who-invented-the-magic-lantern",
+    "name": "The Ghost Light",
+    "url": "https://ghostlight.cold.fyi/gaslight/#how-did-limelight-work",
+    "text": "How did limelight work?"
+   }
+  ],
+  "stage": [
+   {
+    "at": "how-big-is-the-sphere-screen-in-las-vegas",
+    "name": "The Neon",
+    "url": "https://neon.cold.fyi/vegas/#how-many-leds-are-on-the-sphere",
+    "text": "How many LEDs are on the Sphere?"
+   }
+  ],
+  "flicker": [
+   {
+    "at": "can-strobe-lights-at-concerts-and-festivals-cause-seizures",
+    "name": "The Mirror Ball",
+    "url": "https://mirrorball.cold.fyi/light/#can-a-mirror-ball-trigger-a-seizure",
+    "text": "Can a mirror ball trigger a seizure?"
+   }
+  ],
+  "xr": [
+   {
+    "at": "how-did-movies-fake-backgrounds-before-led-walls",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/rear/#isn-t-rear-projection-also-a-special-effect",
+    "text": "The road behind the car is a movie too"
+   }
+  ],
+  "lightshow": [
+   {
+    "at": "who-did-the-light-shows-at-ufo-and-for-pink-floyd",
+    "name": "The Beam",
+    "url": "https://beam.cold.fyi/planetarium/#where-did-laser-floyd-and-laser-zeppelin-come-from",
+    "text": "Where did Laser Floyd and Laser Zeppelin come from?"
+   }
+  ],
+  "content": [
+   {
+    "at": "what-does-a-media-server-programmer-do",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/digital/#is-there-still-a-projectionist",
+    "text": "Is there still a projectionist?"
+   }
+  ]
+ }
+}
